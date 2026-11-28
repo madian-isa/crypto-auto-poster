@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "count": 34,
+  "count": 35,
   "posted_symbols_today": [
     "PORTALUSDT",
     "HAEDALUSDT",
@@ -35,6 +35,7 @@
     "LISTAUSDT",
     "UNIUSDT",
     "PEPEUSDT",
-    "MITOUSDT"
+    "MITOUSDT",
+    "SUIUSDT"
   ]
 }
