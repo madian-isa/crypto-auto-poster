@@ -91824,6 +91824,23 @@
       "technical_analysis": "Price sits under EMA9/21/50, confirming bearish framework. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC remains bearish on both 4‑hour and daily charts, down about 0.19% in 24 h, and the overall market is broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 5402,
+      "created_at": "2026-11-29T08:11:11.050406+00:00",
+      "symbol": "LISTAUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $LISTA Preparing to Surge Higher",
+      "entry_low": 0.1026,
+      "entry_high": 0.1038,
+      "stop_loss": 0.0978,
+      "take_profit": 0.114,
+      "support": 0.0978,
+      "resistance": 0.104,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑ and 50‑EMA, confirming an upward bias. RSI at 62 and stochastic K above D show continued buying pressure, while ADX above 30 signals a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC remains in a bearish 4H and 1D trend, with price below its short‑term EMAs and market breadth broadly negative (76.8% red).",
+      "result": "PENDING"
     }
   ]
 }
