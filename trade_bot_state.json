@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "count": 14,
+  "count": 15,
   "posted_symbols_today": [
     "WLFIUSDT",
     "PORTALUSDT",
@@ -15,6 +15,7 @@
     "LISTAUSDT",
     "SENTUSDT",
     "ZECUSDT",
-    "METUSDT"
+    "METUSDT",
+    "ROBOUSDT"
   ]
 }
