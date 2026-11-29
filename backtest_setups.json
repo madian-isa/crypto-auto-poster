@@ -92113,6 +92113,23 @@
       "technical_analysis": "FOGO trades at 0.00162, above its 9‑, 21‑ and 50‑EMA and the MACD line sits over its signal with a positive histogram, confirming upward momentum. ADX at 47 signals a strong trend, while RSI 81 and Stochastic 80 show overbought conditions but do not outweigh the bullish price action. The pair respects 0.00154 support and 0.00169 resistance, favoring a long",
       "market_context": "BTC is up 1.75% on the 4‑hour chart, showing mixed short‑term momentum, while the broader market is broadly positive with 79.9% green",
       "result": "PENDING"
+    },
+    {
+      "id": 5419,
+      "created_at": "2026-11-29T21:11:05.215219+00:00",
+      "symbol": "BTCUSDT",
+      "direction": "SHORT",
+      "title": "$BTC Breaks Below Critical Support: Further Drop Expected",
+      "entry_low": 60170.0,
+      "entry_high": 60220.0,
+      "stop_loss": 62330.0,
+      "take_profit": 55925.0,
+      "support": 59580.0,
+      "resistance": 60189.81,
+      "news_line": "",
+      "technical_analysis": "ADX at 30 confirms a firm trend. Stochastic is overbought with K (72) below D (80), hinting at a downside turn. Order‑book imbalance of –34% favors sellers. Overall momentum remains weak, and the structure leans short. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is up 1.1% on the day, market breadth is broadly positive with 71% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
