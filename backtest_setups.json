@@ -91875,6 +91875,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21, EMA50 and EMA200, confirming bearish trend. MACD histogram is negative and MACD line is under its signal, adding downside pressure. RSI at 33.8 and Stochastic K around 31 signal oversold momentum but still favoring further decline. Bollinger lower band sits above price, indicating continued weakness.",
       "market_context": "BTC is in a bearish 4H and 1D trend, and the broader market is broadly negative with 82.7% red assets, supporting a",
       "result": "PENDING"
+    },
+    {
+      "id": 5405,
+      "created_at": "2026-11-29T09:50:47.099298+00:00",
+      "symbol": "METUSDT",
+      "direction": "SHORT",
+      "title": "$MET Open Interest Drops Rapidly: Long Squeeze Underway",
+      "entry_low": 0.1655,
+      "entry_high": 0.1665,
+      "stop_loss": 0.1725,
+      "take_profit": 0.153,
+      "support": 0.161,
+      "resistance": 0.1721,
+      "news_line": "",
+      "technical_analysis": "RSI at 16.5 and Stochastic K/D below 12 signal deep oversold conditions, while ADX above 60 confirms a strong trend. Price sits under EMA9, EMA21, EMA50 and EMA200, and MACD histogram stays negative. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, with the broader market showing 86% red breadth and a 1.6% drop, underscoring",
+      "result": "PENDING"
     }
   ]
 }
