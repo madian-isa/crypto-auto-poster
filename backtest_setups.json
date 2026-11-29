@@ -92011,6 +92011,23 @@
       "technical_analysis": "MACD histogram is positive (+0.00052) with the MACD line above its signal, confirming upward momentum. EMA9, EMA21, EMA50 and EMA200 are all aligned below price, indicating a bullish trend. ADX at 44.4 shows a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is up 1.05% in 24h, showing a mixed 4h trend and bearish daily outlook, while overall market breadth is broadly positive",
       "result": "PENDING"
+    },
+    {
+      "id": 5413,
+      "created_at": "2026-11-29T16:01:10.752279+00:00",
+      "symbol": "ESPUSDT",
+      "direction": "LONG",
+      "title": "Spot Inflows Surge for $ESP as Futures Open Interest Rises",
+      "entry_low": 0.0708,
+      "entry_high": 0.0712,
+      "stop_loss": 0.0685,
+      "take_profit": 0.076,
+      "support": 0.06866,
+      "resistance": 0.07254,
+      "news_line": "",
+      "technical_analysis": "ESP is trading above its EMA9, EMA21, EMA50 and EMA200, confirming bullish alignment. RSI sits at 65, while MACD shows a positive histogram and the line sits above its signal, indicating upward momentum. Stochastic K at 67 backs the rise, and ADX above 40 signals a strong trend. The price respects the 0.06866 support and heads toward the 0.07254 resistance.",
+      "market_context": "BTC is modestly higher (+0.77%) with a mixed 4‑hour trend, while the broader market shows a 63% green breadth, supporting the upside",
+      "result": "PENDING"
     }
   ]
 }
