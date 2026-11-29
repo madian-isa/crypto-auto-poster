@@ -91807,6 +91807,23 @@
       "technical_analysis": "All major EMAs sit above the 0.000907 price, confirming a downtrend. MACD line remains under its signal with a negative histogram, while RSI at 39 and Stochastic K at 20 signal weakening momentum. ADX above 30 shows the trend is strong. The pair is trading near the 1‑hour resistance zone, favoring short pressure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 0.55% over 24 h. Overall market breadth is broadly negative with 77",
       "result": "PENDING"
+    },
+    {
+      "id": 5401,
+      "created_at": "2026-11-29T07:30:59.607943+00:00",
+      "symbol": "BLURUSDT",
+      "direction": "SHORT",
+      "title": "$BLUR Fails Resistance Retest: Bearish Extension Imminent",
+      "entry_low": 0.00605,
+      "entry_high": 0.0061,
+      "stop_loss": 0.0063,
+      "take_profit": 0.005625,
+      "support": 0.00559,
+      "resistance": 0.00611,
+      "news_line": "",
+      "technical_analysis": "Price sits under EMA9/21/50, confirming bearish framework. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC remains bearish on both 4‑hour and daily charts, down about 0.19% in 24 h, and the overall market is broadly negative",
+      "result": "PENDING"
     }
   ]
 }
