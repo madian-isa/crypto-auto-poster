@@ -91909,6 +91909,23 @@
       "technical_analysis": "RSI 66 and MACD histogram positive confirm upward momentum. Price sits above EMA9/21/50 and has broken the 0.00341 resistance, aligning with bullish EMA hierarchy. ADX 27 shows a strong trend, while volume surged 43%. Stochastic near 95 indicates overbought but momentum remains firm. Bollinger bands are tight, price touching the upper band, reinforcing the current push.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 1.6% over 24h, with market breadth broadly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 5407,
+      "created_at": "2026-11-29T10:50:56.280623+00:00",
+      "symbol": "WCTUSDT",
+      "direction": "SHORT",
+      "title": "$WCT Resistance Test Fails: Bearish Momentum Building Fast",
+      "entry_low": 0.0264,
+      "entry_high": 0.0266,
+      "stop_loss": 0.02744,
+      "take_profit": 0.02462,
+      "support": 0.02556,
+      "resistance": 0.02792,
+      "news_line": "",
+      "technical_analysis": "MACD sits below its signal with a negative histogram, and price is under the 9‑, 21‑, 50‑ and 200‑EMA chain, confirming bearish momentum. Overall the market context is bearish, reinforcing the short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is down 1.26% on the 4‑h and 1‑d charts, both in bearish EMA alignment. Overall crypto market breadth is heavily negative",
+      "result": "PENDING"
     }
   ]
 }
