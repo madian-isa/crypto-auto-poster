@@ -92232,6 +92232,23 @@
       "technical_analysis": "Price sits below the lower Bollinger Band and all EMAs, but the bullish MACD and extreme oversold readings point to a near‑term bounce off the 0.0135 support on the chart. Resistance lies near 0.0165 for the pair. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is up 1.6% in 24 h, while the broader market shows a 74.6% green breadth, indicating overall bullish sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 5426,
+      "created_at": "2026-11-30T01:30:56.943873+00:00",
+      "symbol": "EULUSDT",
+      "direction": "LONG",
+      "title": "$EUL Higher Low Structure Confirmed: Long Entry Level Reached",
+      "entry_low": 0.88,
+      "entry_high": 0.89,
+      "stop_loss": 0.84,
+      "take_profit": 0.975,
+      "support": 0.732,
+      "resistance": 0.99,
+      "news_line": "",
+      "technical_analysis": "MACD shows a positive histogram (+0.016) and the line sits above the signal, indicating bullish momentum. ADX at 37 confirms a strong trend. Price sits well above the EMA9/21/50 cluster, while the order‑book shows a 9.3% bid imbalance. Despite an RSI of 87, the overall setup favors a long bias.",
+      "market_context": "BTC is up 1.3% on the day and 72.7% of the market is green, indicating a broadly positive environment.",
+      "result": "PENDING"
     }
   ]
 }
