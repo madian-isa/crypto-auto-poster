@@ -92470,6 +92470,23 @@
       "technical_analysis": "RSI at 24 signals deep oversold conditions while price sits just beneath the lower Bollinger Band, hinting at a potential near‑term bounce. A 20 % bid‑side order‑book imbalance adds buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC remains in a bearish trend on both 4 h and daily charts despite a broader market that is broadly positive, with",
       "result": "PENDING"
+    },
+    {
+      "id": 5440,
+      "created_at": "2026-11-30T11:21:00.219047+00:00",
+      "symbol": "FOGOUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $FOGO as Volume Spikes Upward",
+      "entry_low": 0.00155,
+      "entry_high": 0.00158,
+      "stop_loss": 0.0015,
+      "take_profit": 0.001695,
+      "support": 0.0015,
+      "resistance": 0.00169,
+      "news_line": "",
+      "technical_analysis": "Price sits above the EMA9‑EMA200 cluster, confirming bullish momentum. MACD line is above its signal with a positive histogram, while RSI at 59.6 and Stochastic K/D in the mid‑60s show strength without overbought pressure. ADX above 40 signals a strong trend, supporting a long bias near the 0.00157 support zone.",
+      "market_context": "BTC is in a short‑term bearish trend on 4h and daily charts, yet overall market sentiment is broadly positive with BTC up",
+      "result": "PENDING"
     }
   ]
 }
