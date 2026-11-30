@@ -92249,6 +92249,23 @@
       "technical_analysis": "MACD shows a positive histogram (+0.016) and the line sits above the signal, indicating bullish momentum. ADX at 37 confirms a strong trend. Price sits well above the EMA9/21/50 cluster, while the order‑book shows a 9.3% bid imbalance. Despite an RSI of 87, the overall setup favors a long bias.",
       "market_context": "BTC is up 1.3% on the day and 72.7% of the market is green, indicating a broadly positive environment.",
       "result": "PENDING"
+    },
+    {
+      "id": 5427,
+      "created_at": "2026-11-30T02:21:05.606334+00:00",
+      "symbol": "MARSCOINUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $MARSCOIN",
+      "entry_low": 0.0315,
+      "entry_high": 0.0325,
+      "stop_loss": 0.03072,
+      "take_profit": 0.03456,
+      "support": 0.0299,
+      "resistance": 0.0346,
+      "news_line": "",
+      "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. MACD line is above its signal with a positive histogram, and ADX at 38.6 signals a firm trend. Order‑book shows a 10.9% bid imbalance, while RSI and Stoch are overbought but momentum remains aggressive, favoring further upside toward the 0.0346 resistance.",
+      "market_context": "BTC is up 1.21% on the day, keeping a bullish tone while the broader market shows a 65% green breadth, supporting risk‑on",
+      "result": "PENDING"
     }
   ]
 }
