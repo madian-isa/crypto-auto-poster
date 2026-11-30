@@ -92521,6 +92521,23 @@
       "technical_analysis": "VANA is trading just below the upper Bollinger band at $0.576, above the EMA9/21/50 cluster and the EMA200, indicating bullish alignment. MACD histogram remains positive, RSI at 68 and Stochastic near 92 signal strong upward momentum, while ADX above 30 confirms a firm trend. Immediate resistance sits near $0.58 on the 1‑hour chart, suggesting continued buying pressure.",
       "market_context": "BTC shows a modest 0.8% rise, keeping the broader market broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 5443,
+      "created_at": "2026-11-30T13:01:14.479903+00:00",
+      "symbol": "FFUSDT",
+      "direction": "LONG",
+      "title": "Spot Inflows Surge for $FF as Futures Open Interest Rises",
+      "entry_low": 0.08281,
+      "entry_high": 0.08297,
+      "stop_loss": 0.0795744,
+      "take_profit": 0.0895212,
+      "support": 0.08281,
+      "resistance": 0.09132,
+      "news_line": "",
+      "technical_analysis": "RSI at 23.9 signals oversold conditions while price sits just below the lower Bollinger Band, hinting at a near‑term bounce. A strong 80% bid‑side order‑book imbalance adds buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is on a bullish 1‑day move, and the broader market shows 82% green sentiment, providing a supportive backdrop for upside momentum",
+      "result": "PENDING"
     }
   ]
 }
