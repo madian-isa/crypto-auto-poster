@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "count": 9,
+  "count": 10,
   "posted_symbols_today": [
     "ROBOUSDT",
     "WLFIUSDT",
@@ -10,6 +10,7 @@
     "PORTALUSDT",
     "KORUBUSDT",
     "HYPEUSDT",
-    "INITUSDT"
+    "INITUSDT",
+    "YBUSDT"
   ]
 }
