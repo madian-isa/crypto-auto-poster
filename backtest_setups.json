@@ -93439,6 +93439,23 @@
       "technical_analysis": "Stochastic K at 9 signals a potential rebound, and the order‑book shows a 9 % bid imbalance. These factors favor a cautious long setup near the 9.048‑9.072 zone. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a 1‑day bullish trend despite a bearish 4‑hour picture, and the broader market shows a 62 % green breadth",
       "result": "PENDING"
+    },
+    {
+      "id": 5497,
+      "created_at": "2026-12-01T23:10:59.927033+00:00",
+      "symbol": "PEPEUSDT",
+      "direction": "SHORT",
+      "title": "Technical Signals Turn Negative as $PEPE Selling Pressure Rises",
+      "entry_low": 3.48e-06,
+      "entry_high": 3.52e-06,
+      "stop_loss": 3.64e-06,
+      "take_profit": 3.22e-06,
+      "support": 3.42e-06,
+      "resistance": 3.52e-06,
+      "news_line": "",
+      "technical_analysis": "Short bias dominates: price sits below EMA9/21/50/200, confirming a downtrend, while MACD remains negative. RSI at 35 and Stochastic K at 7 indicate oversold conditions but also momentum exhaustion. Overall, the market pressure points downward. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 4H and 1D trend, while overall market breadth is mixed with a slight bullish tilt in BTC's",
+      "result": "PENDING"
     }
   ]
 }
