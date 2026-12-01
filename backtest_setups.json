@@ -93065,6 +93065,23 @@
       "technical_analysis": "RSI at 60.9 and MACD histogram (+0.00042) show bullish momentum, while ADX 33.5 confirms a strong trend. Price sits above EMA9/21/50/200, and the order‑book shows an 8.9% bid‑side imbalance. With 1H support at 0.1052 and resistance at 0.1098, the indicators favor a long bias. Overall, the setup points to upward price pressure.",
       "market_context": "BTC up 2.7% in 24h, market breadth 81.6% green, indicating broadly positive sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 5475,
+      "created_at": "2026-12-01T09:51:00.175507+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $ETH as Volume Spikes Upward",
+      "entry_low": 1689.54,
+      "entry_high": 1696.26,
+      "stop_loss": 1630.41,
+      "take_profit": 1817.88,
+      "support": 1689.54,
+      "resistance": 1709.06,
+      "news_line": "",
+      "technical_analysis": "Price sits above the EMA9, EMA21, EMA50 and EMA200, confirming a clear uptrend. MACD histogram is positive and MACD line exceeds its signal, adding bullish momentum. RSI at 65.6 and Stochastic near 90 indicate overbought conditions but still support upward bias. ADX around 24 shows a moderate trend strength. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "Bitcoin is up 3.1% on the day, and the overall market is broadly positive with 83% of assets in green, providing a",
+      "result": "PENDING"
     }
   ]
 }
