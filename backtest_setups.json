@@ -92844,6 +92844,23 @@
       "technical_analysis": "MACD sits below its signal with a negative histogram, and price is under the EMA9, EMA21, EMA50 and EMA200, confirming bearish momentum. ADX at 52.7 shows a strong trend. While RSI and Stochastic are oversold, the dominant signals point to downside pressure toward the 1‑hour support around 0.0067 in the near term.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, trading near $59.3k, while the broader market breadth is positive with 68.7% green",
       "result": "PENDING"
+    },
+    {
+      "id": 5462,
+      "created_at": "2026-12-01T02:11:07.939860+00:00",
+      "symbol": "QTUMUSDT",
+      "direction": "LONG",
+      "title": "Bullish Divergence Flashed on $QTUM Daily Chart Structure",
+      "entry_low": 0.696,
+      "entry_high": 0.704,
+      "stop_loss": 0.672,
+      "take_profit": 0.756,
+      "support": 0.661,
+      "resistance": 0.755,
+      "news_line": "",
+      "technical_analysis": "QTUM is trading at $0.707, comfortably above the EMA9, EMA21 and EMA50, confirming an uptrend. MACD is positive with a rising histogram, while ADX above 60 signals strong momentum. RSI at 67 indicates strength without extreme overbought. Order‑book shows a 79 % bid imbalance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is bearish on the daily chart, yet overall market breadth stays broadly positive, with about 80 % of assets in green.",
+      "result": "PENDING"
     }
   ]
 }
