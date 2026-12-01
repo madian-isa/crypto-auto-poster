@@ -93082,6 +93082,23 @@
       "technical_analysis": "Price sits above the EMA9, EMA21, EMA50 and EMA200, confirming a clear uptrend. MACD histogram is positive and MACD line exceeds its signal, adding bullish momentum. RSI at 65.6 and Stochastic near 90 indicate overbought conditions but still support upward bias. ADX around 24 shows a moderate trend strength. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "Bitcoin is up 3.1% on the day, and the overall market is broadly positive with 83% of assets in green, providing a",
       "result": "PENDING"
+    },
+    {
+      "id": 5476,
+      "created_at": "2026-12-01T10:41:03.626549+00:00",
+      "symbol": "REUSDT",
+      "direction": "SHORT",
+      "title": "$RE Breaks Below Critical Support: Further Drop Expected",
+      "entry_low": 0.2105,
+      "entry_high": 0.2115,
+      "stop_loss": 0.219,
+      "take_profit": 0.195,
+      "support": 0.2076,
+      "resistance": 0.2109,
+      "news_line": "",
+      "technical_analysis": "Short bias dominates REU. Price sits below EMA9, EMA21, EMA50 and EMA200, while MACD line remains under its signal and the histogram is negative, confirming downtrend. ADX at 46 signals a strong trend. Stochastic K at 8 shows oversold conditions but does not outweigh the bearish momentum. Immediate resistance sits near 0.2109, with support at 0.2076.",
+      "market_context": "BTC is up 2.7% and the overall market is broadly positive, yet REU’s indicators point to continued downside pressure.",
+      "result": "PENDING"
     }
   ]
 }
