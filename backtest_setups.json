@@ -92810,6 +92810,23 @@
       "technical_analysis": "The price sits above the 9‑, 21‑, 50‑ and 200‑EMA, showing a clear bullish slope. RSI at 63.8 confirms upward momentum while ADX above 50 signals a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, while overall market breadth stays broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 5460,
+      "created_at": "2026-12-01T00:51:05.457268+00:00",
+      "symbol": "VANAUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $VANA Continue Its Breakout?",
+      "entry_low": 0.686,
+      "entry_high": 0.69,
+      "stop_loss": 0.662,
+      "take_profit": 0.74,
+      "support": 0.533,
+      "resistance": 0.793,
+      "news_line": "",
+      "technical_analysis": "RSI at 58 and ADX 53.6 confirm solid momentum. The order‑book shows a 25% bid imbalance, while MACD remains near neutral. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 1% today, while overall market breadth remains broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
