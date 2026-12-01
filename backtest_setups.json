@@ -93405,6 +93405,23 @@
       "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. RSI at 59.8 shows room above neutral, while ADX 28 indicates a solid trend. Stochastic K/D in the high 80s points to bullish momentum. Order‑book shows a 19% bid‑side imbalance, supporting upside bias. Current price near the 133.5 resistance, but the bullish structure suggests a potential breakout.",
       "market_context": "BTC is up 2.4% in 24 h, keeping the broader market broadly positive with 83.6% of assets in green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5495,
+      "created_at": "2026-12-01T22:01:16.541098+00:00",
+      "symbol": "SNDKBUSDT",
+      "direction": "LONG",
+      "title": "$SNDKB Buying Pressure Rises as Bulls Test Key Resistance",
+      "entry_low": 92.08,
+      "entry_high": 92.2,
+      "stop_loss": 88.8,
+      "take_profit": 98.82,
+      "support": 90.1,
+      "resistance": 92.04,
+      "news_line": "",
+      "technical_analysis": "MACD line (0.51) exceeds its signal (0.22) and the histogram stays positive. RSI at 56.9 is modestly bullish, while ADX (17.9) shows a weak trend. Order‑book imbalance favors bids, supporting a LONG bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is up 2.25% on the day, and the overall market breadth is broadly positive, providing supportive background for bullish moves in",
+      "result": "PENDING"
     }
   ]
 }
