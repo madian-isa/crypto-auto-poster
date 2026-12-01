@@ -93116,6 +93116,23 @@
       "technical_analysis": "All key indicators point bullish. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, while MACD is positive with a rising histogram. ADX at 29 confirms a strong trend. RSI at 66 and Stochastic near 90 show upward momentum, and volume is up 73 %. The next barrier lies at the 1‑hour resistance around 70.12.",
       "market_context": "BTC is up 2.7 % on the day, keeping a bullish tone while the overall market shows a broadly positive breadth (78.6",
       "result": "PENDING"
+    },
+    {
+      "id": 5478,
+      "created_at": "2026-12-01T11:11:02.511359+00:00",
+      "symbol": "NVDABUSDT",
+      "direction": "LONG",
+      "title": "High R-Multiple Long Trade Setup Forming on $NVDAB",
+      "entry_low": 152.5,
+      "entry_high": 154.5,
+      "stop_loss": 147.0,
+      "take_profit": 166.5,
+      "support": 151.5,
+      "resistance": 159.08,
+      "news_line": "",
+      "technical_analysis": "The EMA9‑21‑50‑200 stack sits below price, MACD line is above signal with a positive histogram, ADX above 25 confirms a strong trend, and RSI near 70 together with Stochastic over 90 show bullish momentum but approaching overbought. Price respects the 151.5‑159.1 zone, favoring upside. Current volume surge and order‑book imbalance suggest caution, yet the overall alignment points to further upside.",
+      "market_context": "BTC is bullish on the 24h with a 2.76% rise, while its 4h trend is mixed and 1d trend bearish, indicating the",
+      "result": "PENDING"
     }
   ]
 }
