@@ -93014,6 +93014,23 @@
       "technical_analysis": "MACD line sits above its signal, giving a bullish crossover, while the EMA200 underpins price at 0.0591. Overall the indicators lean toward a modest upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "Bitcoin is up 1.15% over 24 h, keeping the broader market broadly positive with about 74% of assets in green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5472,
+      "created_at": "2026-12-01T08:31:11.109366+00:00",
+      "symbol": "UNIUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $UNI 4-Hour Timeframe",
+      "entry_low": 4.94,
+      "entry_high": 4.95,
+      "stop_loss": 4.733,
+      "take_profit": 5.369,
+      "support": 4.733,
+      "resistance": 5.023,
+      "news_line": "",
+      "technical_analysis": "RSI at 65 and Stochastic K/D above 80 show strong bullish momentum. MACD histogram is positive and the MACD line sits above its signal, confirming upward pressure. Price trades above the EMA9‑EMA200 cluster, while ADX around 27 indicates a firm trend. With buying‑side order‑book imbalance, the setup favors a long move toward the 5.02 resistance.",
+      "market_context": "BTC is up about 2% on the day, keeping the broader market broadly positive with 75% of assets showing green momentum.",
+      "result": "PENDING"
     }
   ]
 }
