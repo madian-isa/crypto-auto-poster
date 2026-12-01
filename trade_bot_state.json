@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "count": 11,
+  "count": 12,
   "posted_symbols_today": [
     "EULUSDT",
     "VANAUSDT",
@@ -12,6 +12,7 @@
     "ZECUSDT",
     "NEARUSDT",
     "BERAUSDT",
-    "PUMPUSDT"
+    "PUMPUSDT",
+    "BEAMXUSDT"
   ]
 }
