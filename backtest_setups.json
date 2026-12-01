@@ -92997,6 +92997,23 @@
       "technical_analysis": "RSI at 58 and Stochastic K above D signal moderate buying pressure. ADX above 40 confirms a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is marginally bullish (+0.94%) and the broader market is 72.5 % green, providing a generally positive backdrop.",
       "result": "PENDING"
+    },
+    {
+      "id": 5471,
+      "created_at": "2026-12-01T07:31:08.263256+00:00",
+      "symbol": "YBUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $YB",
+      "entry_low": 0.0637,
+      "entry_high": 0.064,
+      "stop_loss": 0.0614,
+      "take_profit": 0.06875,
+      "support": 0.0622,
+      "resistance": 0.0656,
+      "news_line": "",
+      "technical_analysis": "MACD line sits above its signal, giving a bullish crossover, while the EMA200 underpins price at 0.0591. Overall the indicators lean toward a modest upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "Bitcoin is up 1.15% over 24 h, keeping the broader market broadly positive with about 74% of assets in green.",
+      "result": "PENDING"
     }
   ]
 }
