@@ -93099,6 +93099,23 @@
       "technical_analysis": "Short bias dominates REU. Price sits below EMA9, EMA21, EMA50 and EMA200, while MACD line remains under its signal and the histogram is negative, confirming downtrend. ADX at 46 signals a strong trend. Stochastic K at 8 shows oversold conditions but does not outweigh the bearish momentum. Immediate resistance sits near 0.2109, with support at 0.2076.",
       "market_context": "BTC is up 2.7% and the overall market is broadly positive, yet REU’s indicators point to continued downside pressure.",
       "result": "PENDING"
+    },
+    {
+      "id": 5477,
+      "created_at": "2026-12-01T10:51:06.079136+00:00",
+      "symbol": "HYPEUSDT",
+      "direction": "LONG",
+      "title": "$HYPE Volume Expansion Signals High Conviction Upward Move",
+      "entry_low": 68.8,
+      "entry_high": 69.0,
+      "stop_loss": 66.2,
+      "take_profit": 74.3,
+      "support": 68.56,
+      "resistance": 70.12,
+      "news_line": "",
+      "technical_analysis": "All key indicators point bullish. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, while MACD is positive with a rising histogram. ADX at 29 confirms a strong trend. RSI at 66 and Stochastic near 90 show upward momentum, and volume is up 73 %. The next barrier lies at the 1‑hour resistance around 70.12.",
+      "market_context": "BTC is up 2.7 % on the day, keeping a bullish tone while the overall market shows a broadly positive breadth (78.6",
+      "result": "PENDING"
     }
   ]
 }
