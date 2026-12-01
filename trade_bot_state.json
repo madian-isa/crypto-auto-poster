@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "count": 26,
+  "count": 27,
   "posted_symbols_today": [
     "EULUSDT",
     "VANAUSDT",
@@ -27,6 +27,7 @@
     "NBISBUSDT",
     "CBRSBUSDT",
     "SNXXBUSDT",
-    "BTCUSDT"
+    "BTCUSDT",
+    "SOLUSDT"
   ]
 }
