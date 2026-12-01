@@ -92861,6 +92861,23 @@
       "technical_analysis": "QTUM is trading at $0.707, comfortably above the EMA9, EMA21 and EMA50, confirming an uptrend. MACD is positive with a rising histogram, while ADX above 60 signals strong momentum. RSI at 67 indicates strength without extreme overbought. Order‑book shows a 79 % bid imbalance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is bearish on the daily chart, yet overall market breadth stays broadly positive, with about 80 % of assets in green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5463,
+      "created_at": "2026-12-01T03:41:05.652514+00:00",
+      "symbol": "MANTRAUSDT",
+      "direction": "LONG",
+      "title": "$MANTRA Holds Moving Average Support: High Probability Long Setup",
+      "entry_low": 0.00214,
+      "entry_high": 0.00218,
+      "stop_loss": 0.0020736,
+      "take_profit": 0.0023328,
+      "support": 0.00214,
+      "resistance": 0.0029,
+      "news_line": "",
+      "technical_analysis": "MANTRA is trading just above the 9‑EMA at 0.0022, with all higher EMAs also below price, confirming an uptrend. MACD line sits above its signal, adding bullish momentum. RSI at 60 signals strength without overbought pressure, while ADX above 40 confirms a strong trend. Price rests near the 1‑hour support at 0.00214, suggesting room to the upside.",
+      "market_context": "Bitcoin is up 0.36% on the day, keeping the broader market broadly positive with over 80% of assets in green.",
+      "result": "PENDING"
     }
   ]
 }
