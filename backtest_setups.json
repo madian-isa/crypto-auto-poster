@@ -92827,6 +92827,23 @@
       "technical_analysis": "RSI at 58 and ADX 53.6 confirm solid momentum. The order‑book shows a 25% bid imbalance, while MACD remains near neutral. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 1% today, while overall market breadth remains broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 5461,
+      "created_at": "2026-12-01T01:51:04.471103+00:00",
+      "symbol": "ACTUSDT",
+      "direction": "SHORT",
+      "title": "$ACT Distribution Phase Ends: Downside Target Zone Set",
+      "entry_low": 0.00712,
+      "entry_high": 0.00714,
+      "stop_loss": 0.0074,
+      "take_profit": 0.00659,
+      "support": 0.0067,
+      "resistance": 0.00714,
+      "news_line": "",
+      "technical_analysis": "MACD sits below its signal with a negative histogram, and price is under the EMA9, EMA21, EMA50 and EMA200, confirming bearish momentum. ADX at 52.7 shows a strong trend. While RSI and Stochastic are oversold, the dominant signals point to downside pressure toward the 1‑hour support around 0.0067 in the near term.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, trading near $59.3k, while the broader market breadth is positive with 68.7% green",
+      "result": "PENDING"
     }
   ]
 }
