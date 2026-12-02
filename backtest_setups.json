@@ -94017,6 +94017,23 @@
       "technical_analysis": "RSI at 70.6 and Stochastic K at 91 indicate the coin is deep in overbought territory, while price sits above the upper Bollinger band. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 1.8% over 24 h, and the overall market shows 69.3% red assets",
       "result": "PENDING"
+    },
+    {
+      "id": 5531,
+      "created_at": "2026-12-02T18:21:09.047506+00:00",
+      "symbol": "APEUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $APE Preparing to Surge Higher",
+      "entry_low": 0.0717,
+      "entry_high": 0.0719,
+      "stop_loss": 0.069,
+      "take_profit": 0.0774,
+      "support": 0.0717,
+      "resistance": 0.0719,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑ and 21‑EMA and the 200‑EMA, while MACD shows a positive histogram and the line sits above the signal. RSI at 56.6 is mildly bullish and Stochastic K is 88, indicating strong upward momentum. Order‑book imbalance favors bids. The pair respects a near‑term support at 0.0717 and faces resistance around 0.0719.",
+      "market_context": "BTC remains bearish on 4H and 1D timeframes, down about 1.4% in 24h, with market breadth broadly negative.",
+      "result": "PENDING"
     }
   ]
 }
