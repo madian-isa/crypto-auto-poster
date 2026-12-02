@@ -93711,6 +93711,23 @@
       "technical_analysis": "The price sits above EMA9, EMA21, EMA50 and EMA200, confirming an upward bias. MACD line is above its signal with a positive histogram, while ADX at 50 signals a strong trend. RSI at 58.7 shows bullish momentum, and the order‑book shows a 9% bid‑side imbalance. Together they point to buying pressure toward the 0.01467‑0.01689 resistance zone.",
       "market_context": "BTC is slightly bearish, down 0.9% over 24h, and the overall market has more red than green assets, but RESOL shows its",
       "result": "PENDING"
+    },
+    {
+      "id": 5513,
+      "created_at": "2026-12-02T08:50:49.738251+00:00",
+      "symbol": "HYPEUSDT",
+      "direction": "SHORT",
+      "title": "$HYPE Volume Decreases on Rally: Weak Buyers Exposed",
+      "entry_low": 67.3,
+      "entry_high": 67.45,
+      "stop_loss": 70.0,
+      "take_profit": 62.125,
+      "support": 66.25,
+      "resistance": 67.69,
+      "news_line": "",
+      "technical_analysis": "MACD sits below its signal with a negative histogram, while RSI is neutral at 46.5 and Stochastic K remains under 35, suggesting limited upward momentum. Price is just under the 1‑hour resistance at 67.69 and below EMA21, aligning with a bearish bias. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a bearish 1‑day trend and the broader market shows a largely negative breadth, reinforcing the short‑biased outlook for HYPEUSDT.",
+      "result": "PENDING"
     }
   ]
 }
