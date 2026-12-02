@@ -93881,6 +93881,23 @@
       "technical_analysis": "MACD line is negative and below its signal, and ADX at 16 shows a weak trend. Stochastic K at 26 points to oversold conditions, reinforcing downside pressure near the 72.86 resistance level. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, with price around $59,834 below its 20‑ and 50‑EMA. Overall crypto market breadth",
       "result": "PENDING"
+    },
+    {
+      "id": 5523,
+      "created_at": "2026-12-02T14:40:55.742984+00:00",
+      "symbol": "MUBUSDT",
+      "direction": "LONG",
+      "title": "Buyers Defend Key Demand Zone: $MUB Ready for Extension",
+      "entry_low": 712.9,
+      "entry_high": 715.0,
+      "stop_loss": 688.0,
+      "take_profit": 765.85,
+      "support": 712.9,
+      "resistance": 730.46,
+      "news_line": "",
+      "technical_analysis": "Price sits just above the 9‑ and 21‑EMA at ~713, with EMA50 and EMA200 also in bullish order, indicating an uptrend. RSI at 52.7 shows modest buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 1.66% over 24 h, with market breadth tilted red (55.6%).",
+      "result": "PENDING"
     }
   ]
 }
