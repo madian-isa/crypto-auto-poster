@@ -93524,6 +93524,23 @@
       "technical_analysis": "The MACD histogram is negative and the MACD line sits below its signal, confirming bearish momentum. Price remains under the EMA9 (0.738) and EMA21 (0.724), while ADX at 44.6 shows a strong trend. Stochastic is oversold (K 18, D 29) but does not outweigh the down‑trend bias overall in the current market context.",
       "market_context": "BTC is bearish on 4H and 1D charts but shows a modest 0.76% rise over 24 h, keeping overall market mixed.",
       "result": "PENDING"
+    },
+    {
+      "id": 5502,
+      "created_at": "2026-12-02T02:01:15.107976+00:00",
+      "symbol": "ACEUSDT",
+      "direction": "LONG",
+      "title": "Bullish Divergence Flashed on $ACE Daily Chart Structure",
+      "entry_low": 0.087,
+      "entry_high": 0.0875,
+      "stop_loss": 0.084,
+      "take_profit": 0.09375,
+      "support": 0.083,
+      "resistance": 0.0918,
+      "news_line": "",
+      "technical_analysis": "ACE is trading at 0.0916, comfortably above its EMA9 (0.0881), EMA21 (0.0857) and EMA50 (0.0832), confirming an uptrend. MACD is positive with a 0.00037 histogram, RSI sits at 62, and ADX 53 signals strong momentum. Order‑book shows a 13.8% bid bias, all pointing bullish. The price is near the upper Bollinger band, reinforcing the bullish bias.",
+      "market_context": "BTC remains in a short‑term bearish alignment on 4‑hour and daily charts, yet shows a modest 0.55% gain today, indicating mixed broader",
+      "result": "PENDING"
     }
   ]
 }
