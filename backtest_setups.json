@@ -93983,6 +93983,23 @@
       "technical_analysis": "MACD histogram is negative and the line sits well below its signal, while price trades under EMA9 (564.5) and EMA21 (564.8), indicating bearish momentum. RSI at 45.9 is neutral, Stochastic K at 22.5 shows oversold conditions, and ADX 17 suggests a weak trend. The downside bias aligns with the 1‑hour support at 562.86 and resistance at 568.82.",
       "market_context": "BTC is in a bearish daily trend, down 1.1% over 24 h, and the broader market shows a largely negative breadth (69.8%",
       "result": "PENDING"
+    },
+    {
+      "id": 5529,
+      "created_at": "2026-12-02T17:20:57.357741+00:00",
+      "symbol": "SAHARAUSDT",
+      "direction": "LONG",
+      "title": "$SAHARA Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 0.0049,
+      "entry_high": 0.00496,
+      "stop_loss": 0.00475,
+      "take_profit": 0.00529,
+      "support": 0.00452,
+      "resistance": 0.00598,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑ and 50‑EMA, with the EMA200 also higher, confirming an uptrend. MACD line is above its signal and the histogram is positive, while RSI at 57.6 shows room above neutral. ADX of 28 signals a strong trend. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is in a bearish 4H and 1D trend, down 2.1% over 24 h, and overall market breadth is broadly negative (68.7%",
+      "result": "PENDING"
     }
   ]
 }
