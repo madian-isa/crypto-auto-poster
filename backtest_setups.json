@@ -93796,6 +93796,23 @@
       "technical_analysis": "Price sits well above all EMA levels (9‑21‑50‑200) and MACD line sits above its signal with a positive histogram, indicating bullish momentum. Stochastic K is above D, supporting upside. Despite an extreme RSI, the confluence of EMA alignment, MACD and stochastic points to further upward movement toward the 0.001 resistance.",
       "market_context": "BTC is in a broader bearish trend on both 4H and 1D, down 2.68% today, and overall market breadth is negative, which",
       "result": "PENDING"
+    },
+    {
+      "id": 5518,
+      "created_at": "2026-12-02T11:20:51.528425+00:00",
+      "symbol": "NVDABUSDT",
+      "direction": "SHORT",
+      "title": "$NVDAB Open Interest Drops Rapidly: Long Squeeze Underway",
+      "entry_low": 153.2,
+      "entry_high": 153.26,
+      "stop_loss": 158.6,
+      "take_profit": 142.49,
+      "support": 152.76,
+      "resistance": 153.26,
+      "news_line": "",
+      "technical_analysis": "MACD sits below its signal with a -0.48 histogram, indicating bearish momentum. Price is under the 9‑, 21‑and 50‑EMA, while RSI at 39 and Stochastic K/D around 10/12 show oversold conditions but no strong upward push. ADX 24 confirms a moderate trend. The pair respects a tight 152.76‑153.26 range, biasing short.",
+      "market_context": "BTC is in a bearish 4H and 1D trend, down 2.5% over 24h, with market breadth showing 80.9% red. Overall sentiment is",
+      "result": "PENDING"
     }
   ]
 }
