@@ -94119,6 +94119,23 @@
       "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, confirming bearish momentum. Price trades under all EMA lines and a strong ask‑side order‑book imbalance adds pressure. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 1.78% on the day, and overall crypto market breadth is broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 5537,
+      "created_at": "2026-12-02T22:31:11.565733+00:00",
+      "symbol": "TRXUSDT",
+      "direction": "SHORT",
+      "title": "$TRX Lower High Pattern Confirmed: Short Target in View",
+      "entry_low": 0.2915,
+      "entry_high": 0.2916,
+      "stop_loss": 0.303212,
+      "take_profit": 0.268226,
+      "support": 0.2912,
+      "resistance": 0.2916,
+      "news_line": "",
+      "technical_analysis": "All key EMAs sit above the current 0.2913 price, indicating a downtrend. MACD histogram is negative and the signal line sits higher, confirming bearish momentum. RSI at 47.4 and a low Stochastic K of 15 suggest room for further downside, while ADX below 20 shows a weak trend. Order‑book imbalance also tilts slightly toward sellers.",
+      "market_context": "Bitcoin remains in a bearish 4‑hour and daily trend, with price down around 1.5% and market breadth broadly negative, reinforcing the downside",
+      "result": "PENDING"
     }
   ]
 }
