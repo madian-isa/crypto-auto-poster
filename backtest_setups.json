@@ -93813,6 +93813,23 @@
       "technical_analysis": "MACD sits below its signal with a -0.48 histogram, indicating bearish momentum. Price is under the 9‑, 21‑and 50‑EMA, while RSI at 39 and Stochastic K/D around 10/12 show oversold conditions but no strong upward push. ADX 24 confirms a moderate trend. The pair respects a tight 152.76‑153.26 range, biasing short.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 2.5% over 24h, with market breadth showing 80.9% red. Overall sentiment is",
       "result": "PENDING"
+    },
+    {
+      "id": 5519,
+      "created_at": "2026-12-02T12:01:15.147842+00:00",
+      "symbol": "ANIMEUSDT",
+      "direction": "LONG",
+      "title": "High R-Multiple Long Trade Setup Forming on $ANIME",
+      "entry_low": 0.0023,
+      "entry_high": 0.00235,
+      "stop_loss": 0.0022,
+      "take_profit": 0.002575,
+      "support": 0.002243,
+      "resistance": 0.003028,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming a clear uptrend. MACD histogram remains positive and ADX at 35 shows strong momentum. Order‑book imbalance shows 68 % buying pressure. Despite RSI at 82, the bullish EMA stack and MACD outweigh overbought signals, favoring further upside toward the 0.003028 resistance level.",
+      "market_context": "Bitcoin remains in a bearish 4‑hour and daily trend, down about 2 % over 24 h, while the broader market is broadly",
+      "result": "PENDING"
     }
   ]
 }
