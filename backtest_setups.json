@@ -94085,6 +94085,23 @@
       "technical_analysis": "Short bias is supported by price trading below the 9‑ and 21‑EMA, a negative MACD histogram and MACD line under its signal. The pair sits near the 1‑hour resistance at 0.05953, with support at 0.05892 overall momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC remains bearish on the 4‑h and daily charts, with price down 1.5% and market breadth broadly negative (70.7% red).",
       "result": "PENDING"
+    },
+    {
+      "id": 5535,
+      "created_at": "2026-12-02T21:01:19.055048+00:00",
+      "symbol": "ZROUSDT",
+      "direction": "LONG",
+      "title": "Bullish Divergence Flashed on $ZRO Daily Chart Structure",
+      "entry_low": 1.054,
+      "entry_high": 1.058,
+      "stop_loss": 1.018,
+      "take_profit": 1.132,
+      "support": 1.053,
+      "resistance": 1.086,
+      "news_line": "",
+      "technical_analysis": "RSI at 37.8 and Stochastic K at 25 suggest oversold conditions, while MACD hovers near the signal line, hinting at a possible bounce. Order‑book shows an 8.6% bid‑side imbalance, reinforcing buying pressure. With price near the 1‑hour support zone, the setup leans bullish toward the next resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "Bitcoin is in a bearish trend on both 4‑hour and daily frames, and the broader market is broadly negative with 76.9% red",
+      "result": "PENDING"
     }
   ]
 }
