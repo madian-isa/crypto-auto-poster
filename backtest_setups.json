@@ -94068,6 +94068,23 @@
       "technical_analysis": "Short bias dominates on LTC/USDT. Price sits below the EMA9, EMA21, EMA50 and EMA200, confirming a bearish structure. Order‑book shows a 17% bid‑side imbalance, supporting the short outlook. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, with market breadth showing 75% red assets, reinforcing the overall down pressure on",
       "result": "PENDING"
+    },
+    {
+      "id": 5534,
+      "created_at": "2026-12-02T20:51:08.801335+00:00",
+      "symbol": "DOGEUSDT",
+      "direction": "SHORT",
+      "title": "Bears Retake Control as $DOGE Fails to Hold Moving Averages",
+      "entry_low": 0.059,
+      "entry_high": 0.0594,
+      "stop_loss": 0.06148,
+      "take_profit": 0.05464,
+      "support": 0.05892,
+      "resistance": 0.05953,
+      "news_line": "",
+      "technical_analysis": "Short bias is supported by price trading below the 9‑ and 21‑EMA, a negative MACD histogram and MACD line under its signal. The pair sits near the 1‑hour resistance at 0.05953, with support at 0.05892 overall momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC remains bearish on the 4‑h and daily charts, with price down 1.5% and market breadth broadly negative (70.7% red).",
+      "result": "PENDING"
     }
   ]
 }
