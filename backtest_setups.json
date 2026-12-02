@@ -93626,6 +93626,23 @@
       "technical_analysis": "Short bias dominates: price sits below EMA9 (114.57) and EMA21 (113.58), while MACD histogram is negative and MACD line is under its signal. ADX at 37 shows a strong trend, and the order book shows a 30% ask imbalance. Overall the setup points to further downside pressure. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish daily trend, down 0.44% over 24 h, and the broader market is broadly negative with 68% red",
       "result": "PENDING"
+    },
+    {
+      "id": 5508,
+      "created_at": "2026-12-02T05:51:02.535996+00:00",
+      "symbol": "BARDUSDT",
+      "direction": "SHORT",
+      "title": "$BARD Loses Key Demand Zone: Next Support Level Unprotected",
+      "entry_low": 0.0735,
+      "entry_high": 0.0738,
+      "stop_loss": 0.0764,
+      "take_profit": 0.06815,
+      "support": 0.0702,
+      "resistance": 0.0739,
+      "news_line": "",
+      "technical_analysis": "RSI at 71.7 and Stochastic K near 93 signal strong overbought pressure. Price sits above the upper Bollinger Band, indicating a short‑term exhaustion. Immediate resistance sits around 0.0739. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is in a bearish trend on both 4H and 1D charts, down 1.15% over 24 h, while overall market breadth is",
+      "result": "PENDING"
     }
   ]
 }
