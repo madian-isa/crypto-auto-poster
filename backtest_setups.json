@@ -93728,6 +93728,23 @@
       "technical_analysis": "MACD sits below its signal with a negative histogram, while RSI is neutral at 46.5 and Stochastic K remains under 35, suggesting limited upward momentum. Price is just under the 1‑hour resistance at 67.69 and below EMA21, aligning with a bearish bias. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish 1‑day trend and the broader market shows a largely negative breadth, reinforcing the short‑biased outlook for HYPEUSDT.",
       "result": "PENDING"
+    },
+    {
+      "id": 5514,
+      "created_at": "2026-12-02T09:01:12.586613+00:00",
+      "symbol": "BTCUSDT",
+      "direction": "SHORT",
+      "title": "$BTC Fails Resistance Retest: Bearish Extension Imminent",
+      "entry_low": 60080.0,
+      "entry_high": 60120.0,
+      "stop_loss": 62504.0,
+      "take_profit": 55292.0,
+      "support": 59679.06,
+      "resistance": 60301.43,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is deep negative, stochastic is below 50 and falling, and EMA9 sits under EMA21, all pointing bearish. Price sits below EMA200 and the 1H resistance at 60301, reinforcing downside pressure toward the 59679 support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is down 1.43% on the day, the broader market is broadly negative with 66.9% red assets. Order‑book imbalance shows more sell",
+      "result": "PENDING"
     }
   ]
 }
