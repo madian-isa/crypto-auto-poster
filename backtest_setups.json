@@ -94272,6 +94272,23 @@
       "technical_analysis": "Price sits just above the 1H/4H support (0.0293) and below the lower Bollinger band, suggesting a near‑term bounce. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC remains in a bearish trend on both 4H and 1D frames, and overall market breadth is broadly negative, reinforcing caution despite",
       "result": "PENDING"
+    },
+    {
+      "id": 5546,
+      "created_at": "2026-12-03T05:51:07.864885+00:00",
+      "symbol": "BARDUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Continuation Pattern Confirmed on $BARD Chart Structure",
+      "entry_low": 0.0705,
+      "entry_high": 0.0707,
+      "stop_loss": 0.0732,
+      "take_profit": 0.0654,
+      "support": 0.0682,
+      "resistance": 0.0707,
+      "news_line": "",
+      "technical_analysis": "All major EMAs sit above the 0.0702 price, confirming a downtrend. MACD is negative with a bearish histogram, while ADX at 35 signals a strong trend. Stochastic K at 23 and RSI near 44 point to weakening momentum. The pair respects the 0.0707 resistance, suggesting short pressure and may test lower support around 0.0682.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 4.6% in 24 h, with the broader market showing 77.6% red and",
+      "result": "PENDING"
     }
   ]
 }
