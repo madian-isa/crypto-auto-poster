@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "count": 18,
+  "count": 19,
   "posted_symbols_today": [
     "MEMEUSDT",
     "MARSCOINUSDT",
@@ -19,6 +19,7 @@
     "BTCUSDT",
     "MSTRBUSDT",
     "HYPEUSDT",
-    "ETHUSDT"
+    "ETHUSDT",
+    "NEARUSDT"
   ]
 }
