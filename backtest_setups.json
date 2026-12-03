@@ -94425,6 +94425,23 @@
       "technical_analysis": "RSI at 18.93 and Stochastic K at 2.96 signal deep oversold, but price sits well below EMA9‑200 hierarchy (75.7‑82.8) and MACD histogram remains negative, confirming bearish momentum. ADX above 30 shows a strong trend. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC remains in a broad bearish downtrend, down 13.3% on 24h, reinforcing negative market sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 5555,
+      "created_at": "2026-12-03T12:51:05.083612+00:00",
+      "symbol": "HYPEUSDT",
+      "direction": "SHORT",
+      "title": "$HYPE Prepares for Breakdown: Downside Risk Escalates",
+      "entry_low": 59.8,
+      "entry_high": 60.2,
+      "stop_loss": 62.1,
+      "take_profit": 55.8,
+      "support": 57.16,
+      "resistance": 65.16,
+      "news_line": "",
+      "technical_analysis": "RSI at 22.8 and Stochastic K below 4 signal deep oversold conditions, but MACD remains negative with a widening histogram and ADX above 30 confirms a strong downtrend. Price sits beneath the EMA9/21/50/200 cluster and below the lower Bollinger band, favoring short pressure toward the 57.2 support. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a bearish 4H and 1D trend, and the broader crypto market shows 87% red assets, reinforcing the downside bias",
+      "result": "PENDING"
     }
   ]
 }
