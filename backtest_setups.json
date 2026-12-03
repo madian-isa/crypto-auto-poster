@@ -94680,6 +94680,23 @@
       "technical_analysis": "RSI at 76.9 and Stochastic K at 93.6 signal overbought conditions, while price sits above the Bollinger upper band and the order‑book shows a 33% ask‑side imbalance. ADX above 30 confirms a strong trend, and the pair is near its 24‑hour high resistance. These factors point to downside pressure. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish trend on both 4H and 1D frames, down 9.2% in 24 h, and the broader crypto market",
       "result": "PENDING"
+    },
+    {
+      "id": 5570,
+      "created_at": "2026-12-03T23:10:57.502075+00:00",
+      "symbol": "SOXSBUSDT",
+      "direction": "SHORT",
+      "title": "$SOXSB Breaks Below Critical Support: Further Drop Expected",
+      "entry_low": 40.5,
+      "entry_high": 40.68,
+      "stop_loss": 42.02,
+      "take_profit": 37.73,
+      "support": 37.8,
+      "resistance": 40.68,
+      "news_line": "",
+      "technical_analysis": "RSI at 35 and Stochastic K under 7 signal deep oversold, yet price sits well below EMA9 (40.04) and all longer EMAs, confirming a downtrend. MACD line remains under its signal with a negative histogram, and ADX around 21 shows a moderate bearish trend. The pair respects the 1H/4H resistance at 40.68 and support at 37.8.",
+      "market_context": "BTC remains in a broad bearish environment, down 9.4% on 24h, with both 4H and 1D trends negative, reflecting overall market weakness.",
+      "result": "PENDING"
     }
   ]
 }
