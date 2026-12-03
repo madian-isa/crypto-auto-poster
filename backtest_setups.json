@@ -94595,6 +94595,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD line remains under its signal with a negative histogram, while ADX at 34 shows a strong trend. RSI at 34 and Stochastic K at 25 signal oversold conditions but still bearish bias. Order‑book shows a 22% bid imbalance, supporting short pressure.",
       "market_context": "BTC is in a broad 4‑hour and daily bearish trend, down 13.9% today, and overall market breadth is 82.9% red, indicating a",
       "result": "PENDING"
+    },
+    {
+      "id": 5565,
+      "created_at": "2026-12-03T20:01:16.370751+00:00",
+      "symbol": "ENAUSDT",
+      "direction": "SHORT",
+      "title": "$ENA Open Interest Drops Rapidly: Long Squeeze Underway",
+      "entry_low": 0.0975,
+      "entry_high": 0.0976,
+      "stop_loss": 0.101,
+      "take_profit": 0.09065,
+      "support": 0.0967,
+      "resistance": 0.1038,
+      "news_line": "",
+      "technical_analysis": "RSI at 38.5 and Stochastic below 50 signal weakening momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down ~14 % with broadly negative market breadth (84 % red).",
+      "result": "PENDING"
     }
   ]
 }
