@@ -94289,6 +94289,23 @@
       "technical_analysis": "All major EMAs sit above the 0.0702 price, confirming a downtrend. MACD is negative with a bearish histogram, while ADX at 35 signals a strong trend. Stochastic K at 23 and RSI near 44 point to weakening momentum. The pair respects the 0.0707 resistance, suggesting short pressure and may test lower support around 0.0682.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 4.6% in 24 h, with the broader market showing 77.6% red and",
       "result": "PENDING"
+    },
+    {
+      "id": 5547,
+      "created_at": "2026-12-03T06:31:19.457890+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "$ZEC Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 735.0,
+      "entry_high": 739.0,
+      "stop_loss": 766.0,
+      "take_profit": 679.0,
+      "support": 715.56,
+      "resistance": 784.65,
+      "news_line": "",
+      "technical_analysis": "RSI at 23 and Stochastic K below 4 signal deep oversold conditions, but price sits well under EMA9, EMA21 and EMA50, and MACD histogram remains negative, confirming bearish momentum. ADX above 30 shows a strong trend. With the 1H resistance at 784.65 and support near 715.56, the indicators favor a short bias.",
+      "market_context": "BTC remains in a bearish 4H and daily trend, down 4.4% on the day, while market breadth is 75.7% red, indicating broadly",
+      "result": "PENDING"
     }
   ]
 }
