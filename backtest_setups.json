@@ -94187,6 +94187,23 @@
       "technical_analysis": "The indicators lean toward a short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC remains in a bearish 4H and daily trend, down about 0.9%, and the broader crypto market is broadly negative with 69",
       "result": "PENDING"
+    },
+    {
+      "id": 5541,
+      "created_at": "2026-12-03T01:21:05.370815+00:00",
+      "symbol": "EULUSDT",
+      "direction": "SHORT",
+      "title": "$EUL Loses Key Demand Zone: Next Support Level Unprotected",
+      "entry_low": 1.002,
+      "entry_high": 1.006,
+      "stop_loss": 1.042,
+      "take_profit": 0.928,
+      "support": 0.952,
+      "resistance": 1.024,
+      "news_line": "",
+      "technical_analysis": "The price sits below EMA9, EMA21 and EMA50, confirming a down‑trend. RSI at 39.9 and ADX around 15 signal weak momentum and near‑oversold conditions. MACD line remains negative despite a tiny positive histogram, keeping bearish bias. Order‑book shows a bid‑side imbalance, but the overall structure points to further downside pressure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 0.8% in 24 h, with market breadth broadly negative (66% red).",
+      "result": "PENDING"
     }
   ]
 }
