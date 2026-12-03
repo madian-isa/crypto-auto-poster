@@ -94323,6 +94323,23 @@
       "technical_analysis": "RSI at 17.34 and Stochastic K/D below 10 signal deep oversold conditions, while price sits under the 9‑, 21‑ and 50‑EMA and below the lower Bollinger Band. MACD line is under its signal with a negative histogram, and ADX around 22 shows a weak trend. Indicators collectively point to further downside pressure.",
       "market_context": "BTC is bearish on both 4H and 1D timeframes, down about 4% today, and overall market breadth is broadly negative with 76%",
       "result": "PENDING"
+    },
+    {
+      "id": 5549,
+      "created_at": "2026-12-03T07:40:51.497337+00:00",
+      "symbol": "ASTERUSDT",
+      "direction": "SHORT",
+      "title": "Strong Rejection at Trendline Resistance: $ASTER Short Entry",
+      "entry_low": 0.452,
+      "entry_high": 0.456,
+      "stop_loss": 0.47216,
+      "take_profit": 0.41768,
+      "support": 0.4051,
+      "resistance": 0.4746,
+      "news_line": "",
+      "technical_analysis": "All signs point to continued downside. Price sits below EMA9‑200, MACD line stays under its signal with a negative histogram, and ADX at 30.7 confirms a strong trend. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC remains bearish on lower timeframes, down 5.9% in 24h, and the overall market breadth is broadly negative (22.4% green vs 77.6%",
+      "result": "PENDING"
     }
   ]
 }
