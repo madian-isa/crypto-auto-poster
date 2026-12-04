@@ -1,12 +1,13 @@
 {
   "date": "2026-12-04",
-  "count": 6,
+  "count": 7,
   "posted_symbols_today": [
     "ZECUSDT",
     "STRKUSDT",
     "ALGOUSDT",
     "ASTERUSDT",
     "MEMEUSDT",
-    "BTCUSDT"
+    "BTCUSDT",
+    "CKBUSDT"
   ]
 }
