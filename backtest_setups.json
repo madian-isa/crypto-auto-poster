@@ -95054,6 +95054,23 @@
       "technical_analysis": "ETH is holding above the 9‑ and 21‑EMA, while the MACD line sits above its signal and the histogram is positive, indicating bullish momentum. Stochastic K (46) crossing above D (33) supports upside bias, and the order‑book shows an 11% bid imbalance. With support at 1,567.66, the setup overall leans long.",
       "market_context": "BTC remains in a bearish 4‑h and daily trend, trading around $51.9k, while overall market breadth is broadly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 5592,
+      "created_at": "2026-12-04T13:41:00.563934+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "SHORT",
+      "title": "$SOL Distribution Phase Ends: Downside Target Zone Set",
+      "entry_low": 66.05,
+      "entry_high": 66.2,
+      "stop_loss": 68.77,
+      "take_profit": 60.835,
+      "support": 66.24,
+      "resistance": 68.32,
+      "news_line": "",
+      "technical_analysis": "RSI at 40 and Stochastic K under 10 signal oversold conditions, yet price sits below EMA9‑200, confirming bearish momentum. MACD histogram remains negative and ADX at 16 shows a weak trend. The pair broke the 1‑hour support at 66.24, aligning with sell‑side order‑book imbalance, favoring a short bias toward the next support.",
+      "market_context": "BTC shows bearish alignment on 4‑hour and daily EMAs despite a 1.37% 24‑hour rise, reflecting mixed broader market sentiment.",
+      "result": "PENDING"
     }
   ]
 }
