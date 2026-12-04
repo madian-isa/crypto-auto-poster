@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "count": 31,
+  "count": 32,
   "posted_symbols_today": [
     "ZECUSDT",
     "STRKUSDT",
@@ -32,6 +32,7 @@
     "APEUSDT",
     "NBISBUSDT",
     "FILUSDT",
-    "PORTALUSDT"
+    "PORTALUSDT",
+    "DOGEUSDT"
   ]
 }
