@@ -95020,6 +95020,23 @@
       "technical_analysis": "Short bias dominates as price sits below EMA9, EMA21, EMA50 and EMA200. MACD line stays under its signal with a negative histogram, while RSI at 46.6 and Stochastic K near 30 signal weakening momentum. ADX at 13.8 confirms a soft trend, supporting downside pressure. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is bearish on both 4H and 1D timeframes, down 3.3% over 24h, while the broader market shows more red assets (57.9%",
       "result": "PENDING"
+    },
+    {
+      "id": 5590,
+      "created_at": "2026-12-04T12:21:03.120713+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $NEAR Higher Timeframes",
+      "entry_low": 3.249,
+      "entry_high": 3.256,
+      "stop_loss": 3.138,
+      "take_profit": 3.4815,
+      "support": 3.249,
+      "resistance": 3.34,
+      "news_line": "",
+      "technical_analysis": "Price is anchored at the 1‑hour support 3.249 while EMA200 (3.139) lies beneath, offering a firm floor. EMA9/21 sit above price, but the bullish oscillator and low ADX support a modest rebound in the near term. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC remains in a bearish 4h and daily trend, down 0.98% over 24h, while overall market breadth is mixed (58.9% green, 41.1%",
+      "result": "PENDING"
     }
   ]
 }

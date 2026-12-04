@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "count": 18,
+  "count": 19,
   "posted_symbols_today": [
     "ZECUSDT",
     "STRKUSDT",
@@ -19,6 +19,7 @@
     "BNBUSDT",
     "BIGTIMEUSDT",
     "ACTUSDT",
-    "HYPEUSDT"
+    "HYPEUSDT",
+    "NEARUSDT"
   ]
 }
