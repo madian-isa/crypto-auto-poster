@@ -95156,6 +95156,23 @@
       "technical_analysis": "MACD sits below its signal with a negative histogram, and price is under the EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. ADX at 38.9 shows strong momentum. RSI at 31.7 and Stochastic K at 25.5 suggest oversold conditions, but the bearish EMA alignment and MACD dominate, pointing to further downside.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, down ~5% on the day, while overall market breadth is largely red (88%",
       "result": "PENDING"
+    },
+    {
+      "id": 5598,
+      "created_at": "2026-12-04T18:20:52.637919+00:00",
+      "symbol": "FRHCBUSDT",
+      "direction": "SHORT",
+      "title": "Strong Rejection at Trendline Resistance: $FRHCB Short Entry",
+      "entry_low": 131.5,
+      "entry_high": 133.4,
+      "stop_loss": 138.5,
+      "take_profit": 120.35,
+      "support": 125.87,
+      "resistance": 133.43,
+      "news_line": "",
+      "technical_analysis": "All major EMAs sit well above the current 126.63 price, confirming a downtrend. MACD is deep in negative territory with a –5.6 histogram, while ADX at 36.6 signals a strong trend. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC remains bearish on the 4‑hour and daily charts, down 4.2% with broad market weakness, reinforcing the overall downside sentiment.",
+      "result": "PENDING"
     }
   ]
 }
