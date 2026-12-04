@@ -95190,6 +95190,23 @@
       "technical_analysis": "RSI at 22.9 and Stochastic K under 2 signal deep oversold conditions, yet MACD remains negative and price sits below the 9‑, 21‑ and 50‑EMA, confirming bearish momentum. ADX above 45 shows a strong downtrend. Order‑book imbalance favors bids, but the dominant indicators point to a short bias near the 0.0422 support.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 3.8% today, and the overall market is broadly negative with 86.9%",
       "result": "PENDING"
+    },
+    {
+      "id": 5600,
+      "created_at": "2026-12-04T20:21:08.081895+00:00",
+      "symbol": "NBISBUSDT",
+      "direction": "SHORT",
+      "title": "Overbought Indicators Signal Impending Correction for $NBISB",
+      "entry_low": 103.2,
+      "entry_high": 103.27,
+      "stop_loss": 107.0,
+      "take_profit": 95.705,
+      "support": 102.82,
+      "resistance": 104.78,
+      "news_line": "",
+      "technical_analysis": "The short‑term EMAs (9, 21, 50) sit above the 103.24 price, while the 200‑EMA remains below, indicating a near‑term downtrend. MACD is negative and below its signal, RSI at 42 and Stochastic around 36 point to weakening momentum. Order‑book shows a 17 % ask bias and volume has dropped sharply.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 8 % over 24 h, and the broader market is 91.5 %",
+      "result": "PENDING"
     }
   ]
 }
