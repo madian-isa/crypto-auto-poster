@@ -94833,6 +94833,23 @@
       "technical_analysis": "CKB is trading above its 9‑, 21‑, 50‑ and 200‑EMA, confirming a clear uptrend. RSI at 62.8 shows solid momentum, while MACD line sits above its signal with a positive histogram. ADX above 40 signals a strong trend, and the order‑book shows a 6.9 % bid‑side imbalance. These factors favor a long bias.",
       "market_context": "BTC remains in a broad bearish downtrend, down 12 % over 24 h, with both 4H and daily trends negative. The crypto",
       "result": "PENDING"
+    },
+    {
+      "id": 5579,
+      "created_at": "2026-12-04T04:11:09.710878+00:00",
+      "symbol": "MSTRBUSDT",
+      "direction": "SHORT",
+      "title": "$MSTRB Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 70.65,
+      "entry_high": 70.7,
+      "stop_loss": 73.46,
+      "take_profit": 65.105,
+      "support": 70.17,
+      "resistance": 73.46,
+      "news_line": "",
+      "technical_analysis": "Price is just above the 70.53 support but stays well under all EMA lines (9‑200), confirming a downtrend. ADX above 30 signals a strong trend. Order‑book shows a 13% bid imbalance, yet broader market remains bearish, supporting a short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 4h and 1d trend, down 12.4% on the day, and the overall market is broadly negative with",
+      "result": "PENDING"
     }
   ]
 }
