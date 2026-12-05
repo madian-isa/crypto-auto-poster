@@ -95564,6 +95564,23 @@
       "technical_analysis": "RSI at 18.7 and Stochastic K/D below 10 signal deep oversold levels, yet MACD stays negative with a bearish histogram and price is under EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. ADX at 49 reflects strong trend strength, pointing to short bias near the 159‑173 range. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a pronounced bearish trend, down 15.7% on the day, and market breadth shows 94% red, adding further downside pressure",
       "result": "PENDING"
+    },
+    {
+      "id": 5622,
+      "created_at": "2026-12-05T12:10:55.357467+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "title": "High Volume Selling Sweep Breaks $ETH Market Structure",
+      "entry_low": 1378.0,
+      "entry_high": 1379.0,
+      "stop_loss": 1430.0,
+      "take_profit": 1275.5,
+      "support": 1300.0,
+      "resistance": 1419.6,
+      "news_line": "",
+      "technical_analysis": "EMA9, EMA21, EMA50 and EMA200 are all above price, confirming a strong downtrend. ADX at 46 signals a vigorous trend, while RSI at 29 shows the asset is oversold. MACD remains below zero, reinforcing bearish pressure. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "Bitcoin is in a bearish 4H and 1D trend, and the broader market is broadly negative with 94% of assets red. This",
+      "result": "PENDING"
     }
   ]
 }
