@@ -95547,6 +95547,23 @@
       "technical_analysis": "All key indicators point upward. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming a strong uptrend. MACD histogram is positive and the signal line is below zero, while the order book shows a 23 % bid‑side imbalance. ADX at 24.7 signals a solid trend. Momentum overall favors a long bias.",
       "market_context": "BTC is in a bearish 4H and daily trend, down ~14.5 % over 24 h, and the broader market is broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 5621,
+      "created_at": "2026-12-05T11:51:02.576742+00:00",
+      "symbol": "BCHUSDT",
+      "direction": "SHORT",
+      "title": "$BCH Derivative Data Shows Heavy Long Liquidations Incoming",
+      "entry_low": 162.5,
+      "entry_high": 163.5,
+      "stop_loss": 168.8,
+      "take_profit": 151.4,
+      "support": 159.3,
+      "resistance": 173.2,
+      "news_line": "",
+      "technical_analysis": "RSI at 18.7 and Stochastic K/D below 10 signal deep oversold levels, yet MACD stays negative with a bearish histogram and price is under EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. ADX at 49 reflects strong trend strength, pointing to short bias near the 159‑173 range. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a pronounced bearish trend, down 15.7% on the day, and market breadth shows 94% red, adding further downside pressure",
+      "result": "PENDING"
     }
   ]
 }
