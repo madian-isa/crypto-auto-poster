@@ -95513,6 +95513,23 @@
       "technical_analysis": "Price sits below EMA21, EMA50 and EMA200, confirming a bearish framework. ADX at 39.9 indicates a strong downtrend. MACD is marginally negative. With price near the 1‑hour resistance of 2.87 USDT, short pressure is favored and may test lower support soon. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish",
       "market_context": "BTC is bearish on both 4H and 1D timeframes, down about 12% in 24h, while overall market breadth is broadly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 5619,
+      "created_at": "2026-12-05T10:21:01.823207+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "$ZEC Lower High Pattern Confirmed: Short Target in View",
+      "entry_low": 828.0,
+      "entry_high": 836.0,
+      "stop_loss": 865.28,
+      "take_profit": 765.44,
+      "support": 775.0,
+      "resistance": 859.16,
+      "news_line": "",
+      "technical_analysis": "Price is beneath EMA9 (839), EMA21 (864) and EMA50 (866), confirming bearish bias. MACD stays below its signal with a negative histogram, while ADX at 30.8 indicates a strong downtrend. RSI at 35 and Stochastic K at 15 show oversold conditions but momentum remains weak. Order‑book shows a modest bid‑side imbalance.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 12% today, and overall crypto market breadth is 93% red, indicating",
+      "result": "PENDING"
     }
   ]
 }
