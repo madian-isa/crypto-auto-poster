@@ -95700,6 +95700,23 @@
       "technical_analysis": "The RSI at 34.8 and MACD histogram below zero signal bearish momentum. Price sits under EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. ADX at 45 shows a strong trend. Order‑book shows a 26% bid‑side imbalance but price is below the 1‑hour resistance 0.002219, overall favoring a short bias. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 14% over 24 h, and the broader market is broadly negative with",
       "result": "PENDING"
+    },
+    {
+      "id": 5630,
+      "created_at": "2026-12-05T18:30:57.242080+00:00",
+      "symbol": "ACTUSDT",
+      "direction": "SHORT",
+      "title": "$ACT Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.00934,
+      "entry_high": 0.00938,
+      "stop_loss": 0.00971,
+      "take_profit": 0.00866,
+      "support": 0.00868,
+      "resistance": 0.00938,
+      "news_line": "",
+      "technical_analysis": "Price sits just below the 0.00938 resistance while sitting above all EMAs, yet MACD is under its signal with a negative histogram, RSI at 68 and Stochastic K at 75 signal overbought conditions. ADX at 25 confirms a firm trend. Combined, these readings tilt momentum toward a short bias toward the 0.00868 support.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down about 12% in 24 h, while the overall crypto market is broadly",
+      "result": "PENDING"
     }
   ]
 }
