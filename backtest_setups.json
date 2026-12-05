@@ -95360,6 +95360,23 @@
       "technical_analysis": "BNB is trading at 428.6, well beneath EMA9 (447), EMA21 (471) and EMA200 (536), confirming a downtrend. RSI at 19 and Stochastic K at 26 signal oversold conditions but MACD remains negative with a –6.3 histogram, indicating bearish momentum. ADX 43 shows a strong trend. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a broad bearish phase, down 16% on 24h, and the overall market is 94.9% red, reinforcing negative sentiment for",
       "result": "PENDING"
+    },
+    {
+      "id": 5610,
+      "created_at": "2026-12-05T04:10:53.337325+00:00",
+      "symbol": "INJUSDT",
+      "direction": "SHORT",
+      "title": "High Volume Selling Sweep Breaks $INJ Market Structure",
+      "entry_low": 5.06,
+      "entry_high": 5.074,
+      "stop_loss": 5.37,
+      "take_profit": 4.461,
+      "support": 4.769,
+      "resistance": 6.089,
+      "news_line": "",
+      "technical_analysis": "INJ is trading well below its 9‑, 21‑, 50‑ and 200‑EMA, confirming a strong downtrend. MACD sits negative with a bearish histogram, while ADX at 33 signals a firm trend. Both RSI (26) and Stochastic (K≈16) are deep in oversold territory, suggesting further downside pressure toward the 4.77$ support level.",
+      "market_context": "BTC remains in a broad bearish market, down 14% on 24h, with both 4h and daily trends bearish, reinforcing risk‑off sentiment.",
+      "result": "PENDING"
     }
   ]
 }
