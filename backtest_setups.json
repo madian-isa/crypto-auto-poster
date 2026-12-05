@@ -95785,6 +95785,23 @@
       "technical_analysis": "Short bias dominates ADAUSDT. RSI at 43 signals modest weakness and ADX 38 confirms a strong trend. BTC’s broader bearish backdrop reinforces the short outlook. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC down 11.3% on the day, with a bearish 4‑hour and daily trend, and the overall market is broadly negative (93.6% red).",
       "result": "PENDING"
+    },
+    {
+      "id": 5635,
+      "created_at": "2026-12-05T21:01:07.947939+00:00",
+      "symbol": "WLFIUSDT",
+      "direction": "LONG",
+      "title": "$WLFI Volume Expansion Signals High Conviction Upward Move",
+      "entry_low": 0.0071,
+      "entry_high": 0.0072,
+      "stop_loss": 0.006864,
+      "take_profit": 0.007722,
+      "support": 0.0069,
+      "resistance": 0.0075,
+      "news_line": "",
+      "technical_analysis": "RSI at 30.2 and Stochastic K at 30 signal oversold conditions, while MACD histogram is positive, indicating emerging bullish momentum. ADX 56 shows a strong trend, and the order book is bid‑heavy (+9.8% imbalance). Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 11.25% on the day, and the overall market is broadly negative (93.8%",
+      "result": "PENDING"
     }
   ]
 }
