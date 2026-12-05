@@ -95530,6 +95530,23 @@
       "technical_analysis": "Price is beneath EMA9 (839), EMA21 (864) and EMA50 (866), confirming bearish bias. MACD stays below its signal with a negative histogram, while ADX at 30.8 indicates a strong downtrend. RSI at 35 and Stochastic K at 15 show oversold conditions but momentum remains weak. Order‑book shows a modest bid‑side imbalance.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 12% today, and overall crypto market breadth is 93% red, indicating",
       "result": "PENDING"
+    },
+    {
+      "id": 5620,
+      "created_at": "2026-12-05T11:20:59.996838+00:00",
+      "symbol": "MEMEUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $MEME Prepares for Next Wave Up",
+      "entry_low": 0.000504,
+      "entry_high": 0.000508,
+      "stop_loss": 0.000488,
+      "take_profit": 0.000542,
+      "support": 0.000471,
+      "resistance": 0.000564,
+      "news_line": "",
+      "technical_analysis": "All key indicators point upward. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming a strong uptrend. MACD histogram is positive and the signal line is below zero, while the order book shows a 23 % bid‑side imbalance. ADX at 24.7 signals a solid trend. Momentum overall favors a long bias.",
+      "market_context": "BTC is in a bearish 4H and daily trend, down ~14.5 % over 24 h, and the broader market is broadly negative",
+      "result": "PENDING"
     }
   ]
 }
