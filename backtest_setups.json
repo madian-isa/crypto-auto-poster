@@ -95836,6 +95836,23 @@
       "technical_analysis": "The market shows bearish bias: price sits below EMA21, EMA50 and EMA200, while ADX at 39.9 signals a strong trend. Stochastic at 68 indicates overbought conditions, and RSI just under 46 adds downward pressure. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down ~9.8% on the day, with the broader market broadly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 5638,
+      "created_at": "2026-12-05T22:51:01.200967+00:00",
+      "symbol": "HBARUSDT",
+      "direction": "LONG",
+      "title": "$HBAR Outperformance Signal: Buying Momentum Beats Broader Market",
+      "entry_low": 0.0497,
+      "entry_high": 0.0499,
+      "stop_loss": 0.0479,
+      "take_profit": 0.0536,
+      "support": 0.04977,
+      "resistance": 0.05156,
+      "news_line": "",
+      "technical_analysis": "MACD shows a bullish histogram (+0.00059) and the line sits above the signal, while price sits above the 9‑, 21‑ and 50‑EMA, indicating upward momentum. RSI at 66 and ADX 29 confirm a strong trend. However, Stochastic near 98 and price above the Bollinger upper band suggest overbought conditions. Overall bias leans long near the 0.04977 support.",
+      "market_context": "BTC remains in a broader bearish trend, down 5.6% on 24‑h, with market breadth showing 69.5% red.",
+      "result": "PENDING"
     }
   ]
 }
