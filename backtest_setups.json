@@ -95615,6 +95615,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21 and EMA50, confirming bearish trend. MACD line is under its signal with a negative histogram, while RSI at 23 and Stochastic K at 10 signal oversold conditions but still align with downside momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC remains in a bearish 4H and 1D trend, with a 20% drop and a broadly negative market breadth, reinforcing the downside",
       "result": "PENDING"
+    },
+    {
+      "id": 5625,
+      "created_at": "2026-12-05T14:41:03.923732+00:00",
+      "symbol": "ARBUSDT",
+      "direction": "SHORT",
+      "title": "High Conviction Short Opportunity as $ARB Tests Supply Wall",
+      "entry_low": 0.0948,
+      "entry_high": 0.095,
+      "stop_loss": 0.0984,
+      "take_profit": 0.0879,
+      "support": 0.0951,
+      "resistance": 0.1034,
+      "news_line": "",
+      "technical_analysis": "ARBUSDT is trading at $0.0946, well under its EMA9 (0.0982) and EMA21 (0.1033), confirming a downtrend. RSI sits at 31.8 and MACD remains below its signal, while the ADX of 36 signals a strong trend. Overall order‑book imbalance of –14.9 % adds bearish pressure, keeping price near the 1H support level at $0.0951.",
+      "market_context": "BTC remains in a broad bearish downtrend with a 16.7 % 24h drop, and the overall market shows 94 % red assets",
+      "result": "PENDING"
     }
   ]
 }
