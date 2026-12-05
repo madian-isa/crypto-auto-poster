@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "count": 11,
+  "count": 12,
   "posted_symbols_today": [
     "KORUBUSDT",
     "NEARUSDT",
@@ -12,6 +12,7 @@
     "STRKUSDT",
     "BTCUSDT",
     "WLDUSDT",
-    "COMPUSDT"
+    "COMPUSDT",
+    "TIAUSDT"
   ]
 }
