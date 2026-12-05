@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "count": 32,
+  "count": 33,
   "posted_symbols_today": [
     "KORUBUSDT",
     "NEARUSDT",
@@ -33,6 +33,7 @@
     "AAVEUSDT",
     "\u725b\u6765USDT",
     "ADAUSDT",
-    "WLFIUSDT"
+    "WLFIUSDT",
+    "ZKUSDT"
   ]
 }
