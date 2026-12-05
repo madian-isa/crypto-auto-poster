@@ -1,10 +1,11 @@
 {
   "date": "2026-12-05",
-  "count": 4,
+  "count": 5,
   "posted_symbols_today": [
     "KORUBUSDT",
     "NEARUSDT",
     "SOLUSDT",
-    "DOGEUSDT"
+    "DOGEUSDT",
+    "XPLUSDT"
   ]
 }
