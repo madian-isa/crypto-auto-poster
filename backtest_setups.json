@@ -96295,6 +96295,23 @@
       "technical_analysis": "ETH trades at $1,425, above its 9‑ and 21‑EMA and comfortably over the 50‑EMA, while the MACD line sits far above the signal with a strong positive histogram. RSI near 59 and ADX ~27 confirm moderate bullish momentum. The price respects the 1‑hour support at $1,401.9 and faces resistance near $1,454.",
       "market_context": "BTC shows a 7.3% rise, yet its 4‑h and daily trends remain bearish, indicating ETH’s upside is occurring in a broader down",
       "result": "PENDING"
+    },
+    {
+      "id": 5665,
+      "created_at": "2026-12-06T16:21:05.190219+00:00",
+      "symbol": "BCHUSDT",
+      "direction": "SHORT",
+      "title": "Strong Rejection at Trendline Resistance: $BCH Short Entry",
+      "entry_low": 178.0,
+      "entry_high": 178.8,
+      "stop_loss": 185.0,
+      "take_profit": 165.2,
+      "support": 173.3,
+      "resistance": 179.3,
+      "news_line": "",
+      "technical_analysis": "ADX above 34 shows a firm trend, and price sitting below the 200‑EMA adds bearish bias. These factors together point to downside pressure toward the 173‑174 support zone. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "Bitcoin is up 10.6% on the day, keeping the broader market broadly positive, yet BCH shows bearish signals despite the overall rally.",
+      "result": "PENDING"
     }
   ]
 }
