@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "count": 35,
+  "count": 36,
   "posted_symbols_today": [
     "STRKUSDT",
     "ALGOUSDT",
@@ -36,6 +36,7 @@
     "AAVEUSDT",
     "FFUSDT",
     "BTCUSDT",
-    "TAOUSDT"
+    "TAOUSDT",
+    "XRPUSDT"
   ]
 }
