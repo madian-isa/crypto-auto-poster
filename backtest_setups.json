@@ -96210,6 +96210,23 @@
       "technical_analysis": "MACD shows a positive histogram and the line sits above its signal, indicating bullish momentum. Price sits just above EMA50 and EMA9 remains above EMA21, supporting an uptrend. RSI at 57 is neutral, while stochastic is overbought but turning down. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, while the broader crypto market is broadly positive with 88% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5660,
+      "created_at": "2026-12-06T12:31:09.685760+00:00",
+      "symbol": "INJUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $INJ",
+      "entry_low": 5.26,
+      "entry_high": 5.28,
+      "stop_loss": 5.08,
+      "take_profit": 5.65,
+      "support": 5.26,
+      "resistance": 5.373,
+      "news_line": "",
+      "technical_analysis": "The price sits above the 9‑, 21‑ and 50‑EMA, while the MACD line is positive and the histogram expands, signalling bullish momentum. RSI at 62 and ADX around 27 confirm an active uptrend, and volume is up 69 %. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "Bitcoin is up 9.3 % in 24 h, though its 4‑h and daily trends remain bearish, while overall market breadth is broadly",
+      "result": "PENDING"
     }
   ]
 }
