@@ -96244,6 +96244,23 @@
       "technical_analysis": "DOGE is trading above its 9‑, 21‑ and 50‑EMA, with a positive MACD histogram and a bullish order‑book imbalance of +10 %. Today's pair respects a 1‑hour support at 0.04388 and faces resistance near 0.05658. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC shows bearish 4‑h and daily EMA trends while the broader market is broadly positive with 95 % green assets; BTC’s 24",
       "result": "PENDING"
+    },
+    {
+      "id": 5662,
+      "created_at": "2026-12-06T13:50:59.234597+00:00",
+      "symbol": "RAYUSDT",
+      "direction": "LONG",
+      "title": "Spot Inflows Surge for $RAY as Futures Open Interest Rises",
+      "entry_low": 1.24,
+      "entry_high": 1.245,
+      "stop_loss": 1.1928,
+      "take_profit": 1.3419,
+      "support": 1.24,
+      "resistance": 1.2765,
+      "news_line": "",
+      "technical_analysis": "MACD shows a positive line and expanding histogram, while EMA9, EMA21 and EMA50 sit below the price, confirming bullish alignment. ADX around 27 indicates moderate trend strength. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "Bitcoin is up 8.9% on the day, showing bullish momentum, while the broader crypto market remains broadly positive with 93.6% green assets",
+      "result": "PENDING"
     }
   ]
 }
