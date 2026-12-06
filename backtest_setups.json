@@ -96414,6 +96414,23 @@
       "technical_analysis": "RSI at 64 and MACD histogram (+0.48) show bullish momentum. ADX 34 confirms a strong trend, and the order‑book shows a 35% bid imbalance, supporting a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4H and 1D trend, yet overall market breadth is broadly positive with 94.7% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5672,
+      "created_at": "2026-12-06T20:21:00.295897+00:00",
+      "symbol": "FFUSDT",
+      "direction": "SHORT",
+      "title": "$FF Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.07,
+      "entry_high": 0.07022,
+      "stop_loss": 0.07268,
+      "take_profit": 0.06497,
+      "support": 0.06597,
+      "resistance": 0.08185,
+      "news_line": "",
+      "technical_analysis": "RSI at 20.4 and Stochastic K/D around 26/13 signal deep oversold conditions, while ADX at 52 confirms a strong trend. Price sits below EMA9‑200, indicating bearish momentum, and MACD histogram remains negative. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is up 7.4% in 24 h, but the overall market shows 94.7% green breadth, offering a broadly positive backdrop.",
+      "result": "PENDING"
     }
   ]
 }
