@@ -96108,6 +96108,23 @@
       "technical_analysis": "Stochastic is deep in overbought territory and price hugs the 1‑hour resistance at 59.8, favoring a short move. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4H and 1D trend, with a 1.6% drop and overall market breadth showing 64.4% red. The broader",
       "result": "PENDING"
+    },
+    {
+      "id": 5654,
+      "created_at": "2026-12-06T08:41:03.364677+00:00",
+      "symbol": "XVGUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $XVG as Volume Spikes Upward",
+      "entry_low": 0.001515,
+      "entry_high": 0.001519,
+      "stop_loss": 0.00146,
+      "take_profit": 0.001631,
+      "support": 0.001395,
+      "resistance": 0.001668,
+      "news_line": "",
+      "technical_analysis": "XVG is trading at 0.001524, comfortably above its 9‑, 21‑ and 200‑EMA, while the MACD line sits 0.00004 above the signal, confirming bullish momentum. ADX at 44 signals a strong trend. Although RSI 78 and Stochastic 77 indicate overbought conditions, the price respects the 0.001395 support, favoring a long bias toward the 0.001668 resistance.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.79% with a broadly negative market sentiment, reinforcing caution across risk assets.",
+      "result": "PENDING"
     }
   ]
 }
