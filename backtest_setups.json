@@ -96125,6 +96125,23 @@
       "technical_analysis": "XVG is trading at 0.001524, comfortably above its 9‑, 21‑ and 200‑EMA, while the MACD line sits 0.00004 above the signal, confirming bullish momentum. ADX at 44 signals a strong trend. Although RSI 78 and Stochastic 77 indicate overbought conditions, the price respects the 0.001395 support, favoring a long bias toward the 0.001668 resistance.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.79% with a broadly negative market sentiment, reinforcing caution across risk assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5655,
+      "created_at": "2026-12-06T09:40:59.231313+00:00",
+      "symbol": "XECUSDT",
+      "direction": "SHORT",
+      "title": "High Volume Selling Sweep Breaks $XEC Market Structure",
+      "entry_low": 6.15e-06,
+      "entry_high": 6.2e-06,
+      "stop_loss": 6.42e-06,
+      "take_profit": 5.68e-06,
+      "support": 4.8e-06,
+      "resistance": 6.71e-06,
+      "news_line": "",
+      "technical_analysis": "ADX around 30 confirms a strong trend, and order‑book imbalance shows more sell pressure. These factors point to downside momentum toward the 4.8 µUSDT support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is in a bearish trend on both 4‑hour and daily frames, and overall market breadth is mixed, adding further downside bias",
+      "result": "PENDING"
     }
   ]
 }
