@@ -96193,6 +96193,23 @@
       "technical_analysis": "EMA9/21/50 sit below price, but EMA200 remains higher, suggesting longer‑term weakness. Order‑book shows a bid‑side imbalance. Overall momentum points to a short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is up 2.5% on the day and the broader market is broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 5659,
+      "created_at": "2026-12-06T12:11:05.812915+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "$NEAR Liquidation Squeeze: Bears Trapped Near Critical Resistance",
+      "entry_low": 2.912,
+      "entry_high": 2.917,
+      "stop_loss": 2.785,
+      "take_profit": 3.1735,
+      "support": 2.785,
+      "resistance": 3.264,
+      "news_line": "",
+      "technical_analysis": "MACD shows a positive histogram and the line sits above its signal, indicating bullish momentum. Price sits just above EMA50 and EMA9 remains above EMA21, supporting an uptrend. RSI at 57 is neutral, while stochastic is overbought but turning down. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, while the broader crypto market is broadly positive with 88% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
