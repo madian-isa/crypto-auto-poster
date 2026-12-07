@@ -96686,6 +96686,23 @@
       "technical_analysis": "RSI at 68.3 and Stochastic K/D near 88/92 signal overbought conditions. Price sits above the upper Bollinger band, suggesting a pull‑back. Order‑book shows a 12.6 % ask‑side imbalance. Together these readings favor a short outlook near the 48,980 resistance. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC gained 10.2 % in the past 24 h, keeping the broader market broadly positive with 85 % of assets in green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5688,
+      "created_at": "2026-12-07T08:01:17.842963+00:00",
+      "symbol": "SAPIENUSDT",
+      "direction": "LONG",
+      "title": "Buyers Defend Key Demand Zone: $SAPIEN Ready for Extension",
+      "entry_low": 0.0343,
+      "entry_high": 0.0347,
+      "stop_loss": 0.03312,
+      "take_profit": 0.03726,
+      "support": 0.02749,
+      "resistance": 0.04176,
+      "news_line": "",
+      "technical_analysis": "Price sits well above the 9, 21, 50 and 200 EMA, confirming a strong uptrend. MACD shows a positive histogram (0.00057) with the line above its signal, while ADX at 33.5 signals robust momentum. Order‑book imbalance of 29% favors buyers. Despite an RSI of 92, the structure points to further upside toward the 0.04176 resistance.",
+      "market_context": "BTC is up 9.2% with a bullish trend and the broader market is broadly positive, supporting risk‑on sentiment.",
+      "result": "PENDING"
     }
   ]
 }
