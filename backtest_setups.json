@@ -96533,6 +96533,23 @@
       "technical_analysis": "Price sits below the 9‑EMA (0.001483) and 21‑EMA (0.001507) while the MACD line stays under its signal, showing bearish momentum. ADX at 24.9 confirms a moderate trend. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is up 7.8% on the day, driving a broadly positive market with 92.7% of assets green, but CKB shows clear short‑term",
       "result": "PENDING"
+    },
+    {
+      "id": 5679,
+      "created_at": "2026-12-07T01:10:54.671503+00:00",
+      "symbol": "STRKUSDT",
+      "direction": "SHORT",
+      "title": "$STRK Lower High Pattern Confirmed: Short Target in View",
+      "entry_low": 0.054,
+      "entry_high": 0.0548,
+      "stop_loss": 0.057664,
+      "take_profit": 0.047872,
+      "support": 0.03782,
+      "resistance": 0.07056,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, confirming bearish momentum. Price sits under EMA9 and EMA21, with EMA9 still below EMA21, while ADX at 30 signals a strong trend. Stochastic is deep in oversold territory, but the overall indicator mix points to a short bias near the current level.",
+      "market_context": "BTC is up 7% on the day, but its 4‑hour and daily trends remain bearish, while the broader crypto market is broadly",
+      "result": "PENDING"
     }
   ]
 }
