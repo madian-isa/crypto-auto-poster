@@ -96618,6 +96618,23 @@
       "technical_analysis": "EMA9, EMA21 and EMA50 sit below the current price, while RSI at 62 and a 26% bid‑side order‑book imbalance point to buying pressure. The price respects the 0.0485 support and aims toward the 0.0626 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "Bitcoin is up 7.2% in 24 h, keeping the broader market broadly positive with 86% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5684,
+      "created_at": "2026-12-07T05:40:56.581561+00:00",
+      "symbol": "XECUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $XEC",
+      "entry_low": 5.07e-06,
+      "entry_high": 5.1e-06,
+      "stop_loss": 4.89e-06,
+      "take_profit": 5.47e-06,
+      "support": 5.07e-06,
+      "resistance": 5.15e-06,
+      "news_line": "",
+      "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. ADX at 51 shows a strong trend, while RSI at 54 and Stochastic around 25 suggest room for upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC up 8.6% and market breadth broadly positive with 84% green assets, supporting risk‑on sentiment.",
+      "result": "PENDING"
     }
   ]
 }
