@@ -96839,6 +96839,23 @@
       "technical_analysis": "MACD line is above its signal, giving a modest bullish crossover, and order‑book shows a 24.5% bid‑side imbalance. Near the 0.02362 support, momentum hints at a possible bounce upward trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bearish trend on both 4‑hour and daily charts, while the broader market shows mixed breadth with a slight",
       "result": "PENDING"
+    },
+    {
+      "id": 5697,
+      "created_at": "2026-12-07T14:41:00.168795+00:00",
+      "symbol": "SOXLBUSDT",
+      "direction": "SHORT",
+      "title": "Technical Signals Turn Negative as $SOXLB Selling Pressure Rises",
+      "entry_low": 34.0,
+      "entry_high": 34.5,
+      "stop_loss": 35.71,
+      "take_profit": 31.33,
+      "support": 31.61,
+      "resistance": 37.06,
+      "news_line": "",
+      "technical_analysis": "Indicators point to downside pressure. RSI at 27.8 and Stochastic K below 3 signal deep oversold conditions, while MACD remains negative and price sits beneath the 9‑, 21‑, 50‑ and 200‑EMA chain, confirming a bearish trend. The price hugs the lower Bollinger band, reinforcing short bias toward the 31.6 support area now.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend despite a modest 0.015 % 24‑hour gain, and the broader market shows more",
+      "result": "PENDING"
     }
   ]
 }
