@@ -96703,6 +96703,23 @@
       "technical_analysis": "Price sits well above the 9, 21, 50 and 200 EMA, confirming a strong uptrend. MACD shows a positive histogram (0.00057) with the line above its signal, while ADX at 33.5 signals robust momentum. Order‑book imbalance of 29% favors buyers. Despite an RSI of 92, the structure points to further upside toward the 0.04176 resistance.",
       "market_context": "BTC is up 9.2% with a bullish trend and the broader market is broadly positive, supporting risk‑on sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 5689,
+      "created_at": "2026-12-07T09:21:04.738313+00:00",
+      "symbol": "MSTRBUSDT",
+      "direction": "SHORT",
+      "title": "Technical Signals Turn Negative as $MSTRB Selling Pressure Rises",
+      "entry_low": 67.5,
+      "entry_high": 68.0,
+      "stop_loss": 70.46,
+      "take_profit": 62.33,
+      "support": 65.5,
+      "resistance": 68.38,
+      "news_line": "",
+      "technical_analysis": "ADX at 37 signals a strong trend. However, RSI 75 and Stochastic 100 indicate extreme overbought conditions near the 68.38 resistance, favoring a short bias at current levels. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is up 10% on the day, and the broader market shows 86.6% green assets, providing overall bullish sentiment but not enough",
+      "result": "PENDING"
     }
   ]
 }
