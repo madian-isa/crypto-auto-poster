@@ -96805,6 +96805,23 @@
       "technical_analysis": "MACD histogram is negative and the line sits below its signal, while the stochastic shows K below D, both pointing bearish. ADX at 37.5 confirms a strong trend. Price sits just under the 9‑EMA and near the 1‑hour resistance at 0.04992, suggesting downside pressure toward the 0.04827 support level today.",
       "market_context": "BTC is up 5.9% and the broader market is broadly positive, with 77.9% green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5695,
+      "created_at": "2026-12-07T12:11:07.270839+00:00",
+      "symbol": "LTCUSDT",
+      "direction": "LONG",
+      "title": "$LTC Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 34.95,
+      "entry_high": 35.05,
+      "stop_loss": 33.6,
+      "take_profit": 37.8,
+      "support": 34.91,
+      "resistance": 35.68,
+      "news_line": "",
+      "technical_analysis": "RSI at 60 and Stochastic K ≈ 65 support bullish momentum, and ADX ≈ 33 confirms a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is up 5.0% in 24h, though its 4h and 1d trends stay bearish. Market breadth is broadly positive with 74% of",
+      "result": "PENDING"
     }
   ]
 }
