@@ -97060,6 +97060,23 @@
       "technical_analysis": "SOL sits below its 9‑, 21‑, 50‑ and 200‑EMA, confirming a bearish trend. MACD histogram remains negative and the line is under the signal, adding downside pressure. RSI at 37 and a Stochastic K of 4.7 signal oversold conditions but do not offset the EMA/MACD bias. Order‑book shows a 20 % bid imbalance, supporting short pressure.",
       "market_context": "BTC is up 3 % over 24 h, showing bullish momentum, while its 4 h chart is mixed. Overall crypto market shows",
       "result": "PENDING"
+    },
+    {
+      "id": 5710,
+      "created_at": "2026-12-07T23:01:16.046645+00:00",
+      "symbol": "PORTALUSDT",
+      "direction": "SHORT",
+      "title": "$PORTAL Resistance Test Fails: Bearish Momentum Building Fast",
+      "entry_low": 0.01155,
+      "entry_high": 0.0116,
+      "stop_loss": 0.012,
+      "take_profit": 0.010725,
+      "support": 0.00957,
+      "resistance": 0.01183,
+      "news_line": "",
+      "technical_analysis": "The combination points to a short‑bias pullback toward the 0.01119 support zone. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is up 3.7% in 24h, keeping the broader market broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
