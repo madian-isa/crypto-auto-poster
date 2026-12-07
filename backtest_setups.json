@@ -96873,6 +96873,23 @@
       "technical_analysis": "All moving averages sit well above the 94.45 price, MACD remains negative and the histogram is expanding down, confirming bearish momentum. RSI at 22.9 and Stochastic K at 2% signal deep oversold conditions, while ADX 40 shows a strong trend. The price is hugging the lower Bollinger band, suggesting further downside toward the 94.24 support.",
       "market_context": "BTC is in a bearish trend on both 4‑hour and daily charts, trading around $46.4k, while the broader market shows mixed breadth",
       "result": "PENDING"
+    },
+    {
+      "id": 5699,
+      "created_at": "2026-12-07T15:01:21.116083+00:00",
+      "symbol": "ALGOUSDT",
+      "direction": "SHORT",
+      "title": "$ALGO Resistance Test Fails: Bearish Momentum Building Fast",
+      "entry_low": 0.112,
+      "entry_high": 0.113,
+      "stop_loss": 0.117,
+      "take_profit": 0.1035,
+      "support": 0.0983,
+      "resistance": 0.1196,
+      "news_line": "",
+      "technical_analysis": "ALGO is trading below its EMA9, EMA21 and EMA50, while the MACD histogram stays negative. RSI at 31.9 and Stochastic K under 3 signal oversold conditions, but momentum remains bearish. The price sits near the 0.1196 resistance zone, with the next support at 0.0983. Overall, indicators favor a short bias.",
+      "market_context": "BTC shows a 1.5% 24‑hour rise, yet 4‑hour and daily charts remain bearish, indicating mixed broader sentiment.",
+      "result": "PENDING"
     }
   ]
 }
