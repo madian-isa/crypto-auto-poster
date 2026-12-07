@@ -96550,6 +96550,23 @@
       "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, confirming bearish momentum. Price sits under EMA9 and EMA21, with EMA9 still below EMA21, while ADX at 30 signals a strong trend. Stochastic is deep in oversold territory, but the overall indicator mix points to a short bias near the current level.",
       "market_context": "BTC is up 7% on the day, but its 4‑hour and daily trends remain bearish, while the broader crypto market is broadly",
       "result": "PENDING"
+    },
+    {
+      "id": 5680,
+      "created_at": "2026-12-07T02:01:00.858897+00:00",
+      "symbol": "PEPEUSDT",
+      "direction": "SHORT",
+      "title": "High Volume Selling Sweep Breaks $PEPE Market Structure",
+      "entry_low": 3.55e-06,
+      "entry_high": 3.57e-06,
+      "stop_loss": 3.7e-06,
+      "take_profit": 3.28e-06,
+      "support": 3.48e-06,
+      "resistance": 3.58e-06,
+      "news_line": "",
+      "technical_analysis": "RSI at 72.7 and Stochastic K/D around 73 indicate the token is overbought. MACD histogram is negative while the signal line sits above the MACD line, showing weakening momentum. ADX near 49 confirms a strong trend, but price sits just below the 1‑hour resistance at 3.58 µUSDT. The bias leans short.",
+      "market_context": "BTC rallied 7.8% in 24 h while the overall market shows 87.8% green, giving a broadly positive backdrop despite the token’s short",
+      "result": "PENDING"
     }
   ]
 }
