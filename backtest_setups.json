@@ -97043,6 +97043,23 @@
       "technical_analysis": "All major indicators point down. RSI at 23.5 and Stochastic K/D under 20 signal deep oversold conditions, while MACD sits at –12.25 below its –9.99 signal, producing a negative histogram. Price trades beneath the EMA9‑21‑50‑200 chain, confirming bearish bias. ADX at 58 shows a strong trend. The pair sits near the 1‑hour resistance at 368.95, supporting a short outlook.",
       "market_context": "BTC is up 2.2% on the day, keeping a bullish tone, while overall market breadth is mixed (54.5% green). The crypto environment",
       "result": "PENDING"
+    },
+    {
+      "id": 5709,
+      "created_at": "2026-12-07T22:20:58.647059+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "SHORT",
+      "title": "Overbought Indicators Signal Impending Correction for $SOL",
+      "entry_low": 59.6,
+      "entry_high": 59.8,
+      "stop_loss": 61.8,
+      "take_profit": 55.5,
+      "support": 58.35,
+      "resistance": 59.8,
+      "news_line": "",
+      "technical_analysis": "SOL sits below its 9‑, 21‑, 50‑ and 200‑EMA, confirming a bearish trend. MACD histogram remains negative and the line is under the signal, adding downside pressure. RSI at 37 and a Stochastic K of 4.7 signal oversold conditions but do not offset the EMA/MACD bias. Order‑book shows a 20 % bid imbalance, supporting short pressure.",
+      "market_context": "BTC is up 3 % over 24 h, showing bullish momentum, while its 4 h chart is mixed. Overall crypto market shows",
+      "result": "PENDING"
     }
   ]
 }
