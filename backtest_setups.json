@@ -97264,6 +97264,23 @@
       "technical_analysis": "Price sits at the 24‑hour high near resistance, suggesting downside pressure toward the 0.0422 support level. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish daily trend while the 4‑hour chart shows mixed signals, keeping overall market sentiment slightly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 5722,
+      "created_at": "2026-12-08T07:11:02.433143+00:00",
+      "symbol": "INITUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $INIT Preparing to Surge Higher",
+      "entry_low": 0.1247,
+      "entry_high": 0.1253,
+      "stop_loss": 0.12,
+      "take_profit": 0.135,
+      "support": 0.11025,
+      "resistance": 0.13027,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive and the MACD line sits above its signal, confirming upward momentum. EMA9, EMA21, EMA50 and EMA200 are all below price, showing a clear bullish trend. RSI at 68 and ADX above 40 indicate strong buying pressure, while price sits just under the upper Bollinger band near the 0.13027 resistance.",
+      "market_context": "Bitcoin is trading around $47.5k, showing mixed to bearish signals on higher timeframes, with a 1.6% 24‑hour decline, reflecting a slightly risk‑off",
+      "result": "PENDING"
     }
   ]
 }
