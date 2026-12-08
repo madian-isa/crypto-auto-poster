@@ -97196,6 +97196,23 @@
       "technical_analysis": "MACD histogram is positive and MACD line sits above its signal, confirming bullish momentum. Price sits above EMA9/21/50/200, and ADX at 42 signals a strong trend. Order‑book shows a 10% bid‑side imbalance. Despite RSI overbought, the setup points to upward pressure toward the 0.00733 resistance. A break above this level could open further upside.",
       "market_context": "BTC is in a bearish trend on both 4h and 1d frames, down about 0.8% over 24 h, while the broader crypto",
       "result": "PENDING"
+    },
+    {
+      "id": 5718,
+      "created_at": "2026-12-08T05:11:13.462194+00:00",
+      "symbol": "XPLUSDT",
+      "direction": "LONG",
+      "title": "$XPL Holds Moving Average Support: High Probability Long Setup",
+      "entry_low": 0.02605,
+      "entry_high": 0.0264,
+      "stop_loss": 0.025176,
+      "take_profit": 0.028323,
+      "support": 0.02532,
+      "resistance": 0.02643,
+      "news_line": "",
+      "technical_analysis": "XPLUSDT shows bullish momentum with price holding above the 9 and 50 EMAs. The MACD histogram is positive, confirming upward pressure, while RSI at 59.73 suggests room for further gains before overbought levels. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC remains bearish on 4H and 1D timeframes, with the broader market showing mixed sentiment at 58.3% red. This macro headwind could",
+      "result": "PENDING"
     }
   ]
 }
