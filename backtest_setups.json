@@ -97400,6 +97400,23 @@
       "technical_analysis": "Indicators point to bullish momentum. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, while MACD’s histogram is positive and expanding. ADX at 60 confirms a strong trend. Although RSI is overbought, the tight support at 0.1525 holds, suggesting a LONG bias toward the next resistance. A breakout above 0.153 could open further upside toward the 0.1957 zone.",
       "market_context": "BTC is up 1.7% on the day, keeping the broader market broadly positive with 75% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5730,
+      "created_at": "2026-12-08T13:31:14.852007+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "$NEAR Holds Moving Average Support: High Probability Long Setup",
+      "entry_low": 2.97,
+      "entry_high": 2.985,
+      "stop_loss": 2.87,
+      "take_profit": 3.1925,
+      "support": 2.923,
+      "resistance": 2.995,
+      "news_line": "",
+      "technical_analysis": "RSI at 63.6 and MACD histogram positive show bullish momentum. Stochastic around 66 supports the uptrend. ADX at 25 indicates a moderate trend. Overall the technical picture favors a continuation to the upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC rose 1.6% over 24 h, supporting a broadly positive market, though its 4‑hour trend remains bearish.",
+      "result": "PENDING"
     }
   ]
 }
