@@ -97468,6 +97468,23 @@
       "technical_analysis": "RSI at 37.6 and Stochastic K at 12.6 signal oversold conditions, while MACD line sits above its signal with a positive histogram, indicating bullish momentum. The 1‑hour structure shows support at 59.08 and resistance near 59.74, favoring a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 0.7%, while the broader market shows a net positive breadth (60.7%",
       "result": "PENDING"
+    },
+    {
+      "id": 5734,
+      "created_at": "2026-12-08T15:21:12.905546+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "title": "$ETH Loses Key Demand Zone: Next Support Level Unprotected",
+      "entry_low": 1416.5,
+      "entry_high": 1418.5,
+      "stop_loss": 1469.0,
+      "take_profit": 1314.5,
+      "support": 1421.0,
+      "resistance": 1454.21,
+      "news_line": "",
+      "technical_analysis": "All major indicators point bearish. Price sits below EMA9/21/50 and the 200‑EMA, MACD histogram is negative, RSI at 36.6 and Stochastic K near 4 signal oversold but momentum remains down. Bollinger lower band is breached and order‑book shows a 10% ask‑side imbalance. The 1‑hour support at 1421 is broken, reinforcing the downtrend.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 0.55% today, while the overall market shows a mixed breadth with 59.5%",
+      "result": "PENDING"
     }
   ]
 }
