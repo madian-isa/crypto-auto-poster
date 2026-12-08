@@ -97128,6 +97128,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21 and EMA50, showing clear bearish alignment. MACD line is under its signal and both are negative, reinforcing downside pressure. RSI at 37 and Stochastic K at 17 indicate oversold conditions but still under 50, while ADX below 20 signals a weak trend. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish stance on both 4‑hour and daily charts, while the broader market shows mixed breadth with a slight",
       "result": "PENDING"
+    },
+    {
+      "id": 5714,
+      "created_at": "2026-12-08T03:11:07.704145+00:00",
+      "symbol": "STRKUSDT",
+      "direction": "LONG",
+      "title": "$STRK Higher Low Structure Confirmed: Long Entry Level Reached",
+      "entry_low": 0.05937,
+      "entry_high": 0.05954,
+      "stop_loss": 0.05725,
+      "take_profit": 0.063865,
+      "support": 0.06118,
+      "resistance": 0.07056,
+      "news_line": "",
+      "technical_analysis": "Price sits just above the EMA cluster (9‑21‑50) and the EMA200, confirming an uptrend. MACD line is above its signal with a positive histogram, while RSI at 57 shows room above neutral. Stochastic is overbought but still rising, and order‑book imbalance favors bids. The bullish bias aligns with the 0.06118 support and 0.07056 resistance zone.",
+      "market_context": "BTC remains in a bearish 4H and 1D trend, down 0.86% over 24h, with market breadth broadly negative.",
+      "result": "PENDING"
     }
   ]
 }
