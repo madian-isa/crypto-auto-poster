@@ -97315,6 +97315,23 @@
       "technical_analysis": "MACD is negative with the line under the signal and a -0.00012 histogram, confirming bearish momentum. Price sits below EMA9 (0.02946) and EMA21 (0.02939), while ADX at 45.6 signals a strong trend. Stochastic K at 15 reinforces downside pressure, and the order‑book shows a 3.25 % ask‑side imbalance. Resistance sits near 0.0299.",
       "market_context": "Bitcoin is in a bearish daily trend, down 1.2 % over 24 h, while the 4‑hour view is mixed. Overall market breadth",
       "result": "PENDING"
+    },
+    {
+      "id": 5725,
+      "created_at": "2026-12-08T09:11:05.883422+00:00",
+      "symbol": "NMRUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $NMR Continue Its Breakout?",
+      "entry_low": 7.3,
+      "entry_high": 7.45,
+      "stop_loss": 7.05,
+      "take_profit": 8.025,
+      "support": 7.28,
+      "resistance": 7.92,
+      "news_line": "",
+      "technical_analysis": "Price sits at $7.46, comfortably above EMA9, EMA21 and EMA50, confirming a bullish trend. MACD line (0.307) exceeds its signal (0.162) with a positive 0.145 histogram, while ADX at 47 signals a strong move. Order‑book shows a 7.9% bid‑side imbalance. Momentum favors a long bias toward the $7.92 resistance level.",
+      "market_context": "BTC is down 1.76% over 24 h, showing a bearish daily trend while the broader market is mixed (49.4% green, 50.6% red).",
+      "result": "PENDING"
     }
   ]
 }
