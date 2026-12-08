@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "count": 8,
+  "count": 9,
   "posted_symbols_today": [
     "BBUSDT",
     "FFUSDT",
@@ -9,6 +9,7 @@
     "PORTALUSDT",
     "EDENUSDT",
     "ZKUSDT",
-    "XPLUSDT"
+    "XPLUSDT",
+    "MOVRUSDT"
   ]
 }
