@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "count": 25,
+  "count": 26,
   "posted_symbols_today": [
     "BBUSDT",
     "FFUSDT",
@@ -26,6 +26,7 @@
     "ZECUSDT",
     "SOLUSDT",
     "ETHUSDT",
-    "BTCUSDT"
+    "BTCUSDT",
+    "BNBUSDT"
   ]
 }
