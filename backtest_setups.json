@@ -97485,6 +97485,23 @@
       "technical_analysis": "All major indicators point bearish. Price sits below EMA9/21/50 and the 200‑EMA, MACD histogram is negative, RSI at 36.6 and Stochastic K near 4 signal oversold but momentum remains down. Bollinger lower band is breached and order‑book shows a 10% ask‑side imbalance. The 1‑hour support at 1421 is broken, reinforcing the downtrend.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 0.55% today, while the overall market shows a mixed breadth with 59.5%",
       "result": "PENDING"
+    },
+    {
+      "id": 5735,
+      "created_at": "2026-12-08T16:11:05.141150+00:00",
+      "symbol": "BTCUSDT",
+      "direction": "SHORT",
+      "title": "$BTC Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 46850.0,
+      "entry_high": 46930.0,
+      "stop_loss": 48765.6,
+      "take_profit": 43138.8,
+      "support": 46066.66,
+      "resistance": 46977.37,
+      "news_line": "",
+      "technical_analysis": "All EMAs (9,21,50,200) sit above the price, MACD histogram is deep negative and RSI at 37 signals bearish momentum. The price is trading below the lower Bollinger Band, but the order book shows a 27% ask‑side imbalance. With 1‑hour resistance at 46,977 and support at 46,067, the setup leans short.",
+      "market_context": "BTC is down 3.2% over 24 h, and the broader market shows mixed breadth.",
+      "result": "PENDING"
     }
   ]
 }
