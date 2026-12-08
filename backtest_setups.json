@@ -97298,6 +97298,23 @@
       "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming an upward bias. ADX at 63 signals a strong trend, while RSI at 65 shows momentum still intact. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is slightly bearish, down 0.6% in 24 h, with a mixed 4‑hour trend and a clear daily downtrend. Market breadth is",
       "result": "PENDING"
+    },
+    {
+      "id": 5724,
+      "created_at": "2026-12-08T08:11:03.133599+00:00",
+      "symbol": "SAPIENUSDT",
+      "direction": "SHORT",
+      "title": "$SAPIEN Lower High Pattern Confirmed: Short Target in View",
+      "entry_low": 0.02928,
+      "entry_high": 0.0299,
+      "stop_loss": 0.03095,
+      "take_profit": 0.02687,
+      "support": 0.02881,
+      "resistance": 0.0299,
+      "news_line": "",
+      "technical_analysis": "MACD is negative with the line under the signal and a -0.00012 histogram, confirming bearish momentum. Price sits below EMA9 (0.02946) and EMA21 (0.02939), while ADX at 45.6 signals a strong trend. Stochastic K at 15 reinforces downside pressure, and the order‑book shows a 3.25 % ask‑side imbalance. Resistance sits near 0.0299.",
+      "market_context": "Bitcoin is in a bearish daily trend, down 1.2 % over 24 h, while the 4‑hour view is mixed. Overall market breadth",
+      "result": "PENDING"
     }
   ]
 }
