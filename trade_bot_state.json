@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "count": 36,
+  "count": 37,
   "posted_symbols_today": [
     "BBUSDT",
     "FFUSDT",
@@ -37,6 +37,7 @@
     "SAGAUSDT",
     "PEPEUSDT",
     "SPCXBUSDT",
-    "HYPEUSDT"
+    "HYPEUSDT",
+    "SOXLBUSDT"
   ]
 }
