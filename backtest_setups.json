@@ -97570,6 +97570,23 @@
       "technical_analysis": "MACD shows a positive histogram (+0.00054) with the line above its signal, confirming bullish momentum. RSI at 62.7 and Stochastic K at 80 indicate over‑bought but still upward pressure. ADX at 32.6 signals a strong trend. Current price sits above EMA9, EMA21, EMA50 and EMA200, reinforcing a clear uptrend overall.",
       "market_context": "BTC is in a 4‑hour and daily bearish trend, down about 0.9% today, while the overall crypto market breadth remains broadly positive",
       "result": "PENDING"
+    },
+    {
+      "id": 5740,
+      "created_at": "2026-12-08T18:10:56.951944+00:00",
+      "symbol": "XRPUSDT",
+      "direction": "LONG",
+      "title": "Smart Money Flow Increases into $XRP Ahead of Catalysts",
+      "entry_low": 0.7935,
+      "entry_high": 0.7951,
+      "stop_loss": 0.765,
+      "take_profit": 0.8529,
+      "support": 0.7874,
+      "resistance": 0.8039,
+      "news_line": "",
+      "technical_analysis": "With price holding just above the 0.7874 support, momentum leans long toward the 0.8039 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend while the broader market remains broadly positive, with 71 % of assets green.",
+      "result": "PENDING"
     }
   ]
 }
