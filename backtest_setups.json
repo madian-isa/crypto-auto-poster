@@ -97536,6 +97536,23 @@
       "technical_analysis": "EMA9 sits just above price while EMA21, EMA50 and EMA200 lie well below, confirming an overall uptrend. RSI at 63 shows still‑room momentum, and ADX above 55 signals a strong trend. Order‑book shows a 64% bid imbalance, adding buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bearish trend on both 4H and daily charts, down about 1.9%, with price below its 20‑ and 50‑period",
       "result": "PENDING"
+    },
+    {
+      "id": 5738,
+      "created_at": "2026-12-08T17:11:09.636511+00:00",
+      "symbol": "ENAUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $ENA Continue Its Breakout?",
+      "entry_low": 0.0918,
+      "entry_high": 0.092,
+      "stop_loss": 0.088224,
+      "take_profit": 0.099252,
+      "support": 0.0918,
+      "resistance": 0.0933,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive and the line sits above its signal, indicating bullish momentum. Stochastic K at 25 suggests the pair is oversold and may reverse upward. These factors point to a near‑term upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a bearish trend on both 4H and 1D frames, down 2.4% today, while the broader market shows mixed breadth",
+      "result": "PENDING"
     }
   ]
 }
