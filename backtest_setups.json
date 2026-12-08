@@ -97179,6 +97179,23 @@
       "technical_analysis": "MACD shows a positive histogram (+0.0005) with the line above its signal, confirming bullish momentum. Price sits above EMA9, EMA21, EMA50 and EMA200, indicating a clear uptrend. ADX at 61 signals a strong trend, while order‑book imbalance (+18% bids) adds buying pressure. Despite an overbought RSI, the indicators favor a long bias toward the 0.0505 resistance.",
       "market_context": "BTC remains bearish on 4‑hour and daily charts, with the broader market showing a slight tilt toward red (52.6%).",
       "result": "PENDING"
+    },
+    {
+      "id": 5717,
+      "created_at": "2026-12-08T04:50:52.533569+00:00",
+      "symbol": "ZKUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $ZK Higher Timeframes",
+      "entry_low": 0.0068,
+      "entry_high": 0.0069,
+      "stop_loss": 0.00656,
+      "take_profit": 0.00743,
+      "support": 0.0062,
+      "resistance": 0.00733,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive and MACD line sits above its signal, confirming bullish momentum. Price sits above EMA9/21/50/200, and ADX at 42 signals a strong trend. Order‑book shows a 10% bid‑side imbalance. Despite RSI overbought, the setup points to upward pressure toward the 0.00733 resistance. A break above this level could open further upside.",
+      "market_context": "BTC is in a bearish trend on both 4h and 1d frames, down about 0.8% over 24 h, while the broader crypto",
+      "result": "PENDING"
     }
   ]
 }
