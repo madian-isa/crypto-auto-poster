@@ -97349,6 +97349,23 @@
       "technical_analysis": "MACD line sits below its signal with a negative histogram, confirming downward momentum. Price is under the 9‑EMA (0.1056) and 21‑EMA (0.1069), while the 50‑EMA sits just below, signaling short‑term bearish bias. ADX at 30.9 indicates a firm trend. Stochastic K at 15 shows oversold conditions. The 1‑hour resistance at 0.1085 and support at 0.1013 define the swing structure.",
       "market_context": "BTC is bearish on the 24‑hour chart, down 0.9%, while overall market breadth is mixed with 54.8% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5727,
+      "created_at": "2026-12-08T11:01:29.843572+00:00",
+      "symbol": "MARSCOINUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $MARSCOIN 4-Hour Timeframe",
+      "entry_low": 0.0368,
+      "entry_high": 0.037,
+      "stop_loss": 0.0356,
+      "take_profit": 0.0395,
+      "support": 0.0327,
+      "resistance": 0.0411,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive (0.000627) with MACD line above signal, EMA9‑EMA21‑EMA50‑EMA200 are all below price, indicating an uptrend. RSI at 68.9 shows strong momentum but not yet overbought. ADX 52 confirms a strong trend. Price sits near the upper Bollinger band, supported at 0.0374 and facing resistance around 0.0398, favoring a long bias.",
+      "market_context": "BTC is bullish on the 24‑hour chart, up 0.357%, while overall market breadth is broadly positive (65.5% green).",
+      "result": "PENDING"
     }
   ]
 }
