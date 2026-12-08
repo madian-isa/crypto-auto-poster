@@ -97383,6 +97383,23 @@
       "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming an uptrend. MACD line remains above its signal with a positive histogram, while ADX at 34 signals a strong trend. RSI and Stoch are overbought but momentum remains intact, keeping the next resistance at ~0.01173 in focus and may guide price action upward.",
       "market_context": "BTC is in a bullish 24‑hour move, and the broader market shows a largely positive breadth (67.6% green).",
       "result": "PENDING"
+    },
+    {
+      "id": 5729,
+      "created_at": "2026-12-08T12:51:09.159797+00:00",
+      "symbol": "SOMIUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $SOMI Continue Its Breakout?",
+      "entry_low": 0.1525,
+      "entry_high": 0.1527,
+      "stop_loss": 0.146496,
+      "take_profit": 0.164808,
+      "support": 0.1525,
+      "resistance": 0.153,
+      "news_line": "",
+      "technical_analysis": "Indicators point to bullish momentum. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, while MACD’s histogram is positive and expanding. ADX at 60 confirms a strong trend. Although RSI is overbought, the tight support at 0.1525 holds, suggesting a LONG bias toward the next resistance. A breakout above 0.153 could open further upside toward the 0.1957 zone.",
+      "market_context": "BTC is up 1.7% on the day, keeping the broader market broadly positive with 75% green assets.",
+      "result": "PENDING"
     }
   ]
 }
