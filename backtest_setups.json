@@ -98199,6 +98199,23 @@
       "technical_analysis": "Price rests just below the 1‑hour resistance at 62.23 and above the 61.47 intraday support, with EMA21/50 below price but EMA9 above, suggesting a short‑term pull‑back bias. Order‑book shows ask pressure. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC is up 4.99% in the last 24 hours, showing bullish momentum, while overall market breadth is mixed.",
       "result": "PENDING"
+    },
+    {
+      "id": 5777,
+      "created_at": "2026-12-09T21:41:05.757615+00:00",
+      "symbol": "MUBUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $MUB 4-Hour Timeframe",
+      "entry_low": 732.0,
+      "entry_high": 735.0,
+      "stop_loss": 704.16,
+      "take_profit": 792.18,
+      "support": 688.38,
+      "resistance": 739.71,
+      "news_line": "",
+      "technical_analysis": "Price sits at the top of a strong bullish EMA cluster, trading above the 9‑, 21‑, 50‑ and 200‑period EMAs. MACD shows a solid positive histogram (8.7) and the signal line is well below the MACD line. ADX above 40 confirms a vigorous trend. Order‑book imbalance favors bids, supporting upside bias.",
+      "market_context": "Bitcoin is up about 5% in the last 24 hours, keeping a bullish edge while the overall market breadth remains mixed, providing",
+      "result": "PENDING"
     }
   ]
 }
