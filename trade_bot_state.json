@@ -1,12 +1,13 @@
 {
   "date": "2026-12-09",
-  "count": 6,
+  "count": 7,
   "posted_symbols_today": [
     "ENAUSDT",
     "EDENUSDT",
     "STRKUSDT",
     "PORTALUSDT",
     "INITUSDT",
-    "ALGOUSDT"
+    "ALGOUSDT",
+    "CKBUSDT"
   ]
 }
