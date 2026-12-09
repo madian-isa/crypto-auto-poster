@@ -97876,6 +97876,23 @@
       "technical_analysis": "RSI at 73.5 and Stochastic around 74 indicate overbought but momentum remains strong. MACD line sits above its signal with a positive histogram, while ADX above 45 confirms a firm trend. Price sits above the EMA9‑EMA200 cluster and just under the upper Bollinger band, supporting a bullish bias toward the next resistance.",
       "market_context": "BTC up 1.8% in 24h, showing bullish price action, while the overall crypto market remains broadly negative with 63.3% red assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5758,
+      "created_at": "2026-12-09T08:50:56.380793+00:00",
+      "symbol": "SOXLBUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Divergence Spotted on $SOXLB: Downside Targets Ahead",
+      "entry_low": 31.15,
+      "entry_high": 31.23,
+      "stop_loss": 32.4,
+      "take_profit": 28.77,
+      "support": 30.55,
+      "resistance": 33.26,
+      "news_line": "",
+      "technical_analysis": "Indicators point to downside pressure. ADX at 41.7 signals a strong trend, while RSI (37) and Stochastic (K27/D17) sit in the lower zone, suggesting momentum weakening. MACD is negative with a bearish histogram, and price sits beneath EMA9, EMA21, EMA50 and EMA200. Order‑book shows a slight ask‑side imbalance, favoring a short bias.",
+      "market_context": "BTC is up 1.5% and bullish, but the broader market breadth is broadly negative with 69% red assets.",
+      "result": "PENDING"
     }
   ]
 }
