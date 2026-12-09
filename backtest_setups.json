@@ -98216,6 +98216,23 @@
       "technical_analysis": "Price sits at the top of a strong bullish EMA cluster, trading above the 9‑, 21‑, 50‑ and 200‑period EMAs. MACD shows a solid positive histogram (8.7) and the signal line is well below the MACD line. ADX above 40 confirms a vigorous trend. Order‑book imbalance favors bids, supporting upside bias.",
       "market_context": "Bitcoin is up about 5% in the last 24 hours, keeping a bullish edge while the overall market breadth remains mixed, providing",
       "result": "PENDING"
+    },
+    {
+      "id": 5778,
+      "created_at": "2026-12-09T22:01:18.942860+00:00",
+      "symbol": "XRPUSDT",
+      "direction": "LONG",
+      "title": "$XRP Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 0.814,
+      "entry_high": 0.815,
+      "stop_loss": 0.78192,
+      "take_profit": 0.87966,
+      "support": 0.794,
+      "resistance": 0.8344,
+      "news_line": "",
+      "technical_analysis": "Stochastic is bullish above 50, while ADX above 20 signals a developing trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is up 5.6% on the day, keeping the broader market broadly positive with 61.5% green assets.",
+      "result": "PENDING"
     }
   ]
 }
