@@ -1,10 +1,11 @@
 {
   "date": "2026-12-09",
-  "count": 4,
+  "count": 5,
   "posted_symbols_today": [
     "ENAUSDT",
     "EDENUSDT",
     "STRKUSDT",
-    "PORTALUSDT"
+    "PORTALUSDT",
+    "INITUSDT"
   ]
 }
