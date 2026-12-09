@@ -98250,6 +98250,23 @@
       "technical_analysis": "RSI at 30.33 and Stochastic K at 7.24 signal deep oversold conditions, while price sits just above the lower Bollinger band and the 46.48 support level. ADX at 36 confirms a strong trend, and the EMA200 sits close to price, suggesting a potential bounce. Momentum leans bullish toward the 50.45 resistance.",
       "market_context": "BTC rose 5.8% over 24 h, with a mixed 4 h trend and a bearish daily outlook, while overall market breadth remains",
       "result": "PENDING"
+    },
+    {
+      "id": 5780,
+      "created_at": "2026-12-09T23:21:00.281548+00:00",
+      "symbol": "NVDABUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $NVDAB Prepares for Next Wave Up",
+      "entry_low": 134.0,
+      "entry_high": 135.5,
+      "stop_loss": 129.5,
+      "take_profit": 145.25,
+      "support": 132.17,
+      "resistance": 137.6,
+      "news_line": "",
+      "technical_analysis": "MACD is bullish, with the line at 0.94 above the 0.33 signal, and price sits above the 9‑, 21‑ and 50‑period EMAs, confirming upward momentum. ADX at 27 indicates moderate trend strength. Order‑book imbalance shows 7% more bids. The pair trades above the 1H/4H support at 132.17 and below the 137.6 resistance, supporting a long stance.",
+      "market_context": "BTC is up 5.96% in 24 h, keeping the broader market bullish with 59.3% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
