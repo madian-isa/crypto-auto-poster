@@ -97910,6 +97910,23 @@
       "technical_analysis": "FIDA is trading well above its EMA9, EMA21 and EMA50, with price at 0.01261. MACD histogram remains positive and the signal line is below the MACD line, confirming bullish momentum. ADX at 42 signals a strong trend, overall while Stochastic K/D are rising. Resistance sits near 0.01333, support around 0.01134.",
       "market_context": "BTC is up 0.9% on the day, yet the overall market breadth remains broadly negative, with 75% of assets red.",
       "result": "PENDING"
+    },
+    {
+      "id": 5760,
+      "created_at": "2026-12-09T10:11:03.156648+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "SHORT",
+      "title": "Smart Money Distribution Visible on $NEAR On-Chain Data",
+      "entry_low": 2.822,
+      "entry_high": 2.827,
+      "stop_loss": 2.93748,
+      "take_profit": 2.59854,
+      "support": 2.784,
+      "resistance": 2.827,
+      "news_line": "",
+      "technical_analysis": "NEAR is trading below its 9‑, 21‑, 50‑ and 200‑EMA, confirming a downtrend. MACD sits under its signal line with a negative histogram, reinforcing bearish momentum. RSI at 33 and Stochastic K at 5 signal oversold conditions, but the dominant trend cues point to further downside toward the 1‑hour support at 2.784.",
+      "market_context": "BTC posted a 1.9% rise, but overall market breadth remains broadly negative with 73% red assets.",
+      "result": "PENDING"
     }
   ]
 }
