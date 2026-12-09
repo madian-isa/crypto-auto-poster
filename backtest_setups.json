@@ -98233,6 +98233,23 @@
       "technical_analysis": "Stochastic is bullish above 50, while ADX above 20 signals a developing trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is up 5.6% on the day, keeping the broader market broadly positive with 61.5% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5779,
+      "created_at": "2026-12-09T22:41:10.304021+00:00",
+      "symbol": "SOXSBUSDT",
+      "direction": "LONG",
+      "title": "Smart Money Flow Increases into $SOXSB Ahead of Catalysts",
+      "entry_low": 46.48,
+      "entry_high": 46.6,
+      "stop_loss": 44.9,
+      "take_profit": 49.82,
+      "support": 46.48,
+      "resistance": 50.45,
+      "news_line": "",
+      "technical_analysis": "RSI at 30.33 and Stochastic K at 7.24 signal deep oversold conditions, while price sits just above the lower Bollinger band and the 46.48 support level. ADX at 36 confirms a strong trend, and the EMA200 sits close to price, suggesting a potential bounce. Momentum leans bullish toward the 50.45 resistance.",
+      "market_context": "BTC rose 5.8% over 24 h, with a mixed 4 h trend and a bearish daily outlook, while overall market breadth remains",
+      "result": "PENDING"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "count": 31,
+  "count": 32,
   "posted_symbols_today": [
     "ENAUSDT",
     "EDENUSDT",
@@ -32,6 +32,7 @@
     "BMTUSDT",
     "SOLUSDT",
     "MUBUSDT",
-    "XRPUSDT"
+    "XRPUSDT",
+    "SOXSBUSDT"
   ]
 }
