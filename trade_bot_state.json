@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "count": 19,
+  "count": 20,
   "posted_symbols_today": [
     "ENAUSDT",
     "EDENUSDT",
@@ -20,6 +20,7 @@
     "IOTXUSDT",
     "1000CHEEMSUSDT",
     "ALLOUSDT",
-    "BTCUSDT"
+    "BTCUSDT",
+    "HOMEUSDT"
   ]
 }

@@ -98029,6 +98029,23 @@
       "technical_analysis": "MACD shows a strong bullish histogram (+270) with the line well above its signal, and price sits above the EMA9, EMA21, EMA50 and EMA200, confirming upward momentum. ADX at 26 indicates a solid trend, while order‑book imbalance favors bids (+18%). Despite overbought RSI and Stoch, the prevailing signals point to a near‑term long bias.",
       "market_context": "BTC up 7.9% in 24 h, market breadth broadly positive with 77.9% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5767,
+      "created_at": "2026-12-09T15:21:04.719680+00:00",
+      "symbol": "HOMEUSDT",
+      "direction": "SHORT",
+      "title": "$HOME Lower High Pattern Confirmed: Short Target in View",
+      "entry_low": 0.00405,
+      "entry_high": 0.0041,
+      "stop_loss": 0.004238,
+      "take_profit": 0.003749,
+      "support": 0.00342,
+      "resistance": 0.00422,
+      "news_line": "",
+      "technical_analysis": "However, RSI at 89 and Stochastic near 95 signal extreme overbought conditions, while ADX above 40 shows a firm trend. Order‑book imbalance favors sellers, suggesting downside pressure toward the 0.00342 support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is up 7.8% in 24 h, keeping the broader market broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
