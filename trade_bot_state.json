@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "count": 9,
+  "count": 10,
   "posted_symbols_today": [
     "ENAUSDT",
     "EDENUSDT",
@@ -10,6 +10,7 @@
     "ALGOUSDT",
     "CKBUSDT",
     "FFUSDT",
-    "HEIUSDT"
+    "HEIUSDT",
+    "KATUSDT"
   ]
 }
