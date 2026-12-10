@@ -98845,6 +98845,23 @@
       "technical_analysis": "RSI at 31.9 and Stochastic K at 11 show oversold conditions, but MACD remains below its signal with a negative histogram, and price sits beneath the 9‑, 21‑ and 50‑EMA, confirming down‑trend momentum. ADX around 28 adds strength. Order‑book shows a 19% ask‑side imbalance, supporting a short bias near the 0.37 resistance.",
       "market_context": "Bitcoin is in a broad bearish phase, down 5.5% over 24 h and trading below its 20‑ and 50‑EMA on both 4‑hour",
       "result": "PENDING"
+    },
+    {
+      "id": 5815,
+      "created_at": "2026-12-10T22:40:59.538734+00:00",
+      "symbol": "SNDKBUSDT",
+      "direction": "SHORT",
+      "title": "$SNDKB Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 85.5,
+      "entry_high": 85.75,
+      "stop_loss": 88.86,
+      "take_profit": 79.155,
+      "support": 84.69,
+      "resistance": 87.36,
+      "news_line": "",
+      "technical_analysis": "Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a strong downtrend. RSI at 34.7 and Stochastic K/D near 2/6 signal oversold momentum but still bearish. MACD histogram is negative, reinforcing weakness. Order‑book shows a 14.9% bid imbalance, favoring further downside toward the 84.69 support. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a bearish phase on both 4‑hour and daily charts, down about 6% with broadly negative market breadth (86% red).",
+      "result": "PENDING"
     }
   ]
 }
