@@ -98267,6 +98267,23 @@
       "technical_analysis": "MACD is bullish, with the line at 0.94 above the 0.33 signal, and price sits above the 9‑, 21‑ and 50‑period EMAs, confirming upward momentum. ADX at 27 indicates moderate trend strength. Order‑book imbalance shows 7% more bids. The pair trades above the 1H/4H support at 132.17 and below the 137.6 resistance, supporting a long stance.",
       "market_context": "BTC is up 5.96% in 24 h, keeping the broader market bullish with 59.3% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5781,
+      "created_at": "2026-12-10T00:21:08.995238+00:00",
+      "symbol": "ALLOUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $ALLO Prepares for Next Wave Up",
+      "entry_low": 0.155,
+      "entry_high": 0.1558,
+      "stop_loss": 0.1495,
+      "take_profit": 0.1672,
+      "support": 0.1549,
+      "resistance": 0.1643,
+      "news_line": "",
+      "technical_analysis": "RSI at 62 and a positive MACD histogram show solid upward momentum. EMA9 sits above EMA21, EMA50 and EMA200, confirming a bullish trend. ADX above 60 indicates a strong trend, while a modest bid‑ask imbalance favors buying pressure. The price is holding above key support and below resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is up 5.7% on the day, keeping the broader market broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
