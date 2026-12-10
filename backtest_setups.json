@@ -98641,6 +98641,23 @@
       "technical_analysis": "With BTC in a bearish trend, the bias leans short toward the 0.064 support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is down 4.46% on the 24h, maintaining a bearish trend on both 4‑hour and daily charts. The overall crypto market is",
       "result": "PENDING"
+    },
+    {
+      "id": 5803,
+      "created_at": "2026-12-10T15:01:23.904209+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "SHORT",
+      "title": "Bears Retake Control as $SOL Fails to Hold Moving Averages",
+      "entry_low": 59.6,
+      "entry_high": 59.7,
+      "stop_loss": 61.74,
+      "take_profit": 55.47,
+      "support": 59.52,
+      "resistance": 60.2,
+      "news_line": "",
+      "technical_analysis": "MACD is below its signal line with a negative histogram, confirming bearish momentum. Price sits beneath the 9, 21, 50 and 200 EMA series, reinforcing a downtrend. RSI at 39.5 and Stochastic K at 7 indicate oversold conditions but do not offset the prevailing bearish bias. The 1‑hour support sits at 59.52 and resistance at 60.2.",
+      "market_context": "Bitcoin is trading lower, down about 5% on the 4‑hour and daily charts, and the overall crypto market shows a broadly negative",
+      "result": "PENDING"
     }
   ]
 }
