@@ -98811,6 +98811,23 @@
       "technical_analysis": "MACD is bullish (line above signal, positive histogram), EMA9‑EMA21‑EMA50‑EMA200 are all below price, and ADX at 39 shows a strong trend. Volume is up 60% and the order‑book shows a 20% bid‑side imbalance, all pointing to upward momentum toward the 0.00268 resistance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is in a bearish 4h and daily trend, down 5% today, and the broader market is broadly negative with 71.5% red",
       "result": "PENDING"
+    },
+    {
+      "id": 5813,
+      "created_at": "2026-12-10T21:31:11.947008+00:00",
+      "symbol": "KORUBUSDT",
+      "direction": "SHORT",
+      "title": "$KORUB Prepares for Breakdown: Downside Risk Escalates",
+      "entry_low": 6.8,
+      "entry_high": 6.82,
+      "stop_loss": 7.09,
+      "take_profit": 6.25,
+      "support": 6.72,
+      "resistance": 7.32,
+      "news_line": "",
+      "technical_analysis": "Indicators point to further downside. Price sits below EMA9‑200, MACD histogram is negative, and RSI at 30.4 signals oversold but momentum remains weak. Stochastic K/D are near 1‑4, confirming bearish pressure. Order‑book shows a 7.9% ask‑side imbalance. The next resistance sits around 7.32. Immediate support lies near 6.72, aligning with the 1‑hour swing low.",
+      "market_context": "Bitcoin is in a bearish trend on both 4‑hour and daily charts, trading around $47,350 and down 5.5% today. Overall market breadth",
+      "result": "PENDING"
     }
   ]
 }
