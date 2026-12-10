@@ -98794,6 +98794,23 @@
       "technical_analysis": "The supplied indicators show a bullish structure for this market. Together, they favor LONG continuation, with momentum pointing toward resistance and support framing the current price structure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a bearish trend on both 4‑hour and daily charts, with broader market sentiment turning negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 5812,
+      "created_at": "2026-12-10T20:51:04.348212+00:00",
+      "symbol": "SKLUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Accelerates as $SKL Liquidity Sweep Completes",
+      "entry_low": 0.00255,
+      "entry_high": 0.0026,
+      "stop_loss": 0.00245,
+      "take_profit": 0.002825,
+      "support": 0.00237,
+      "resistance": 0.0029,
+      "news_line": "",
+      "technical_analysis": "MACD is bullish (line above signal, positive histogram), EMA9‑EMA21‑EMA50‑EMA200 are all below price, and ADX at 39 shows a strong trend. Volume is up 60% and the order‑book shows a 20% bid‑side imbalance, all pointing to upward momentum toward the 0.00268 resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is in a bearish 4h and daily trend, down 5% today, and the broader market is broadly negative with 71.5% red",
+      "result": "PENDING"
     }
   ]
 }
