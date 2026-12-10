@@ -98318,6 +98318,23 @@
       "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, indicating bearish momentum. Price is under the 9‑EMA but above longer EMAs, and order‑book shows a slight ask‑side imbalance. The pair respects a short‑term resistance near 0.00456 and support around 0.00377, favoring a short bias. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is up about 4.9% in 24 h, keeping the broader market broadly positive, which supports risk‑off sentiment for altcoins.",
       "result": "PENDING"
+    },
+    {
+      "id": 5784,
+      "created_at": "2026-12-10T02:41:09.592084+00:00",
+      "symbol": "HEIUSDT",
+      "direction": "SHORT",
+      "title": "$HEI Open Interest Drops Rapidly: Long Squeeze Underway",
+      "entry_low": 0.0478,
+      "entry_high": 0.0484,
+      "stop_loss": 0.0498,
+      "take_profit": 0.0447,
+      "support": 0.045,
+      "resistance": 0.0484,
+      "news_line": "",
+      "technical_analysis": "RSI at 37.5 and Stochastic K at 12 show oversold conditions, while MACD line sits below its signal and the histogram is negative, indicating bearish momentum. Price sits under EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. Immediate resistance sits around 0.0484, support near 0.045. Volume has dropped sharply, and order‑book imbalance favors sellers, reinforcing the short bias.",
+      "market_context": "BTC is up 3.8% on the day, keeping a bullish tone while the overall market breadth is broadly positive (66.8% green).",
+      "result": "PENDING"
     }
   ]
 }
