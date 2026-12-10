@@ -98658,6 +98658,23 @@
       "technical_analysis": "MACD is below its signal line with a negative histogram, confirming bearish momentum. Price sits beneath the 9, 21, 50 and 200 EMA series, reinforcing a downtrend. RSI at 39.5 and Stochastic K at 7 indicate oversold conditions but do not offset the prevailing bearish bias. The 1‑hour support sits at 59.52 and resistance at 60.2.",
       "market_context": "Bitcoin is trading lower, down about 5% on the 4‑hour and daily charts, and the overall crypto market shows a broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 5804,
+      "created_at": "2026-12-10T15:11:03.426525+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Divergence Spotted on $ETH: Downside Targets Ahead",
+      "entry_low": 1462.5,
+      "entry_high": 1464.0,
+      "stop_loss": 1514.5,
+      "take_profit": 1360.75,
+      "support": 1450.07,
+      "resistance": 1457.38,
+      "news_line": "",
+      "technical_analysis": "ETH sits below all key EMAs (9, 21, 50, 200) and under the MACD line, which is negative and below its signal, indicating bearish momentum. RSI at 45 and a low Stochastic (~28) add downside bias. The price is testing the 1‑hour resistance around 1457, supporting a short bias in the current outlook.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down ~5.7% on the day, while overall crypto market breadth shows 80% red",
+      "result": "PENDING"
     }
   ]
 }
