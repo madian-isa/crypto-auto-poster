@@ -98369,6 +98369,23 @@
       "technical_analysis": "MACD histogram is negative and MACD line sits below its signal, indicating down‑momentum. Price is under the 9‑EMA but above the 21‑EMA, and order‑book shows a slight bid imbalance. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bullish 24h move, up 2.9%, while the overall market shows a broadly positive breadth (71.7% green).",
       "result": "PENDING"
+    },
+    {
+      "id": 5787,
+      "created_at": "2026-12-10T04:51:03.488157+00:00",
+      "symbol": "KATUSDT",
+      "direction": "SHORT",
+      "title": "$KAT Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 0.00265,
+      "entry_high": 0.0027,
+      "stop_loss": 0.0028,
+      "take_profit": 0.002425,
+      "support": 0.00251,
+      "resistance": 0.00271,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the line sits below its signal, indicating bearish momentum. RSI at 48.9 is neutral but below 50, while Stochastic K at 24 signals oversold conditions that often precede a pull‑back. Price sits under the 9‑EMA and 21‑EMA, and order‑book imbalance shows stronger sell pressure. Together these point to a short bias near the 0.00271 resistance.",
+      "market_context": "BTC is up 2.99% and the broader market shows a 77.5% green breadth, but KAT’s own indicators lean bearish.",
+      "result": "PENDING"
     }
   ]
 }
