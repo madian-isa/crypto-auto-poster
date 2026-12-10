@@ -98454,6 +98454,23 @@
       "technical_analysis": "MACD histogram is positive, MACD line sits above signal, and EMA9/21 are both below price, indicating upward momentum. RSI at 59 suggests still room above neutral, while Stochastic is in overbought territory but confirming bullish pressure. Order‑book shows a 26% bid imbalance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC up 0.5% on the day, market breadth remains broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 5792,
+      "created_at": "2026-12-10T08:51:12.783740+00:00",
+      "symbol": "STRKUSDT",
+      "direction": "SHORT",
+      "title": "$STRK Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 0.0412,
+      "entry_high": 0.0414,
+      "stop_loss": 0.0429,
+      "take_profit": 0.0381,
+      "support": 0.04081,
+      "resistance": 0.04541,
+      "news_line": "",
+      "technical_analysis": "The pair sits under its EMA9 (0.04216), EMA21 (0.04323) and EMA50 (0.04612), confirming a down‑trend. RSI at 35 and Stochastic K at 6 signal oversold conditions but no strong upward thrust. Momentum points to further downside toward the 0.04081 support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is bearish on both 4H and 1D timeframes, down about 1.5% today, while overall market breadth remains broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
