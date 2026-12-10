@@ -98420,6 +98420,23 @@
       "technical_analysis": "Short bias: price is under EMA9, EMA21 and EMA50, MACD histogram is negative and RSI sits at 40.5. Immediate resistance sits at 0.05118 and support at 0.04979. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is up 2% and the broader market is broadly positive, yet FFUSDT shows bearish technical alignment.",
       "result": "PENDING"
+    },
+    {
+      "id": 5790,
+      "created_at": "2026-12-10T06:40:53.967518+00:00",
+      "symbol": "INITUSDT",
+      "direction": "LONG",
+      "title": "$INIT Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 0.154,
+      "entry_high": 0.1555,
+      "stop_loss": 0.1485,
+      "take_profit": 0.16725,
+      "support": 0.15374,
+      "resistance": 0.15774,
+      "news_line": "",
+      "technical_analysis": "The supplied indicators show a bullish structure for this market. Together, they favor LONG continuation, with momentum pointing toward resistance and support framing the current price structure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is up 2.1% on the day, and the overall market shows 82% green candles, indicating a broadly positive environment.",
+      "result": "PENDING"
     }
   ]
 }
