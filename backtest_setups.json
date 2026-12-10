@@ -98556,6 +98556,23 @@
       "technical_analysis": "All key indicators point bullish. Price sits above EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. MACD histogram is positive, and the signal line sits below the MACD line, adding overall momentum. ADX at 31 signals a strong trend, while volume surged over 130%. Support sits near 0.0324, resistance around 0.04.",
       "market_context": "BTC remains bearish on lower timeframes, yet the broader market shows a positive breadth with 67% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5798,
+      "created_at": "2026-12-10T12:10:55.081494+00:00",
+      "symbol": "SOXSBUSDT",
+      "direction": "SHORT",
+      "title": "$SOXSB Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 49.3,
+      "entry_high": 49.35,
+      "stop_loss": 51.298,
+      "take_profit": 45.379,
+      "support": 49.35,
+      "resistance": 50.45,
+      "news_line": "",
+      "technical_analysis": "Price sits just below the 1‑hour support at 49.35 while trading under all key EMAs (9, 21, 50, 200), signalling bearish bias. RSI at 44.8 and a weak ADX (~20) confirm lack of upward momentum. Order‑book shows a 16.7 % ask‑side imbalance, reinforcing downside pressure. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC remains in a 4‑hour and daily bearish trend, while overall market breadth is broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
