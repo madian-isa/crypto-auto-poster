@@ -98522,6 +98522,23 @@
       "technical_analysis": "Price sits above the Bollinger upper band and the order book shows a 22.8% ask‑side imbalance, indicating selling pressure. Combined with the 1H/4H resistance at 0.337, the indicators favor a short move and suggest a corrective pullback toward the 0.196 support level. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "Bitcoin is bearish on 4H and 1D timeframes, down 0.9% over 24h, while the broader market breadth is broadly positive with 63%",
       "result": "PENDING"
+    },
+    {
+      "id": 5796,
+      "created_at": "2026-12-10T10:51:08.951429+00:00",
+      "symbol": "API3USDT",
+      "direction": "SHORT",
+      "title": "Overbought Indicators Signal Impending Correction for $API3",
+      "entry_low": 0.1685,
+      "entry_high": 0.1705,
+      "stop_loss": 0.1765,
+      "take_profit": 0.1555,
+      "support": 0.1508,
+      "resistance": 0.21,
+      "news_line": "",
+      "technical_analysis": "RSI sits at 81.5, indicating strong overbought pressure, while price sits above the Bollinger upper band, suggesting a pull‑back. Stochastic K (36) is below its D line, reinforcing downside momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "Bitcoin remains in a 4‑hour bearish trend, trading near $47.8k below its EMA20 and EMA50, while the broader market shows mixed breadth",
+      "result": "PENDING"
     }
   ]
 }
