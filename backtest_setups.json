@@ -98301,6 +98301,23 @@
       "technical_analysis": "EMA21 sits above EMA50 and EMA200, confirming a longer‑term uptrend, while the ADX at 48 signals a strong trend. Order‑book shows a modest bid‑side imbalance, and Stochastic K/D are deep in oversold territory, suggesting upside potential. RSI is neutral. Together these cues favor a bullish bias near the 0.103‑0.106 zone.",
       "market_context": "BTC is up 5.7% on the day, keeping the broader market in a bullish mood.",
       "result": "PENDING"
+    },
+    {
+      "id": 5783,
+      "created_at": "2026-12-10T01:11:14.679998+00:00",
+      "symbol": "IOTXUSDT",
+      "direction": "SHORT",
+      "title": "$IOTX Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 0.00395,
+      "entry_high": 0.00405,
+      "stop_loss": 0.00416,
+      "take_profit": 0.00368,
+      "support": 0.00377,
+      "resistance": 0.004564,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, indicating bearish momentum. Price is under the 9‑EMA but above longer EMAs, and order‑book shows a slight ask‑side imbalance. The pair respects a short‑term resistance near 0.00456 and support around 0.00377, favoring a short bias. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is up about 4.9% in 24 h, keeping the broader market broadly positive, which supports risk‑off sentiment for altcoins.",
+      "result": "PENDING"
     }
   ]
 }
