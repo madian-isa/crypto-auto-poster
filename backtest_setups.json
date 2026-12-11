@@ -99423,6 +99423,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a bearish trend. MACD histogram is negative, RSI at 35.8 and Stochastic K under 10 signal oversold momentum but still down pressure. ADX around 27 shows a firm trend. The indicators collectively favor a short setup near the 49‑50 resistance zone.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 1.07% over 24h, while the broader crypto market shows a positive breadth",
       "result": "PENDING"
+    },
+    {
+      "id": 5849,
+      "created_at": "2026-12-11T22:01:07.751332+00:00",
+      "symbol": "MMTUSDT",
+      "direction": "LONG",
+      "title": "$MMT Outperformance Signal: Buying Momentum Beats Broader Market",
+      "entry_low": 0.112,
+      "entry_high": 0.113,
+      "stop_loss": 0.1085,
+      "take_profit": 0.1205,
+      "support": 0.1106,
+      "resistance": 0.1147,
+      "news_line": "",
+      "technical_analysis": "RSI at 61.6 and ADX 38 signal a strong upward momentum. Price sits above EMA9, EMA21, EMA50 and EMA200, confirming bullish trend alignment. MACD line exceeds its signal with a positive histogram, while Stochastic is mid‑range, indicating room to rise. The pair respects the 0.1106 support and eyes the 0.1151 resistance.",
+      "market_context": "BTC remains in a bearish trend on both 4‑hour and daily charts, trading around $46.7k, while overall market breadth is mixed with",
+      "result": "PENDING"
     }
   ]
 }
