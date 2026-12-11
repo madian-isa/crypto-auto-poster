@@ -98981,6 +98981,23 @@
       "technical_analysis": "RSI at 32.5 and Stochastic K under 4 signal oversold conditions, yet MACD remains negative with the line below its signal, confirming bearish momentum. Price sits beneath EMA9, EMA21, EMA50 and EMA200, indicating a clear downtrend. The pair is near the 29.36 resistance, with the 1‑hour swing low at 28.81 offering potential downside.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 4.6% over 24 h, with market breadth broadly negative (84.6% red).",
       "result": "PENDING"
+    },
+    {
+      "id": 5823,
+      "created_at": "2026-12-11T04:30:55.522062+00:00",
+      "symbol": "IOTXUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Divergence Spotted on $IOTX: Downside Targets Ahead",
+      "entry_low": 0.004,
+      "entry_high": 0.00415,
+      "stop_loss": 0.00422,
+      "take_profit": 0.003785,
+      "support": 0.003732,
+      "resistance": 0.00415,
+      "news_line": "",
+      "technical_analysis": "EMA9 (0.003899) and EMA21 (0.003969) sit above the current 0.003739 price, while the MACD line is negative and below its signal, showing bearish momentum. RSI at 42 and a low Stochastic (~18) suggest the market is near oversold but still trending down. The price is hugging the 1‑hour support at 0.003732, reinforcing a short bias.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 3.8% over 24 h, with market breadth broadly negative (84% red).",
+      "result": "PENDING"
     }
   ]
 }
