@@ -98964,6 +98964,23 @@
       "technical_analysis": "MACD is below its signal with a negative histogram, and price sits under the 9‑ and 21‑EMA, signaling short‑term bearish pressure. RSI at 41 is neutral, while Stochastic is deep oversold, but the ADX at 26 confirms a firm downtrend. The pair respects the 0.11595 resistance, supporting a short bias overall.",
       "market_context": "Bitcoin is in a bearish 4‑hour and daily trend, down about 4.35% today, with market breadth showing 84% red assets. Overall sentiment",
       "result": "PENDING"
+    },
+    {
+      "id": 5822,
+      "created_at": "2026-12-11T03:31:17.917713+00:00",
+      "symbol": "SOXLBUSDT",
+      "direction": "SHORT",
+      "title": "$SOXLB Fails Resistance Retest: Bearish Extension Imminent",
+      "entry_low": 29.0,
+      "entry_high": 29.2,
+      "stop_loss": 30.2,
+      "take_profit": 26.9,
+      "support": 28.81,
+      "resistance": 31.35,
+      "news_line": "",
+      "technical_analysis": "RSI at 32.5 and Stochastic K under 4 signal oversold conditions, yet MACD remains negative with the line below its signal, confirming bearish momentum. Price sits beneath EMA9, EMA21, EMA50 and EMA200, indicating a clear downtrend. The pair is near the 29.36 resistance, with the 1‑hour swing low at 28.81 offering potential downside.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 4.6% over 24 h, with market breadth broadly negative (84.6% red).",
+      "result": "PENDING"
     }
   ]
 }
