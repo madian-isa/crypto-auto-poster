@@ -99015,6 +99015,23 @@
       "technical_analysis": "RSI at 24 and Stochastic K below 2 signal deep oversold, yet price sits under EMA9‑200 and MACD histogram stays negative, confirming a bearish trend. ADX at 34 shows strong momentum. Order‑book imbalance favors sellers. With 1‑hour resistance at 0.01874 and support near 0.01784, short pressure dominates. Current volume up 12% reinforces the down move.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, down about 4% with broadly negative market breadth.",
       "result": "PENDING"
+    },
+    {
+      "id": 5825,
+      "created_at": "2026-12-11T05:10:50.735209+00:00",
+      "symbol": "PORTALUSDT",
+      "direction": "LONG",
+      "title": "$PORTAL Prepares for Parabolic Phase: Key Technical Trigger Met",
+      "entry_low": 0.0198,
+      "entry_high": 0.0202,
+      "stop_loss": 0.019,
+      "take_profit": 0.022,
+      "support": 0.01824,
+      "resistance": 0.0217,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive and the MACD line sits above its signal, confirming upward momentum. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, showing a clear bullish alignment. RSI at 74 signals overbought but the strong volume surge (154% rise) and a 23% bid‑side order‑book imbalance support further upside toward the 0.0217 resistance.",
+      "market_context": "BTC is down 4.08% on the 4‑hour and daily charts, with both timeframes in a bearish trend, and the broader market is",
+      "result": "PENDING"
     }
   ]
 }
