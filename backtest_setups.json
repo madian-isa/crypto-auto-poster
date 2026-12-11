@@ -99151,6 +99151,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a strong downtrend. MACD line is under its signal and the histogram is negative, adding bearish momentum. RSI at 35 and Stochastic K at 18 show oversold conditions but still align with the prevailing bearish bias. ADX below 20 signals a weak trend, keeping downside pressure intact.",
       "market_context": "BTC is in a bearish 4H and 1D trend, and the overall market breadth is broadly negative, reinforcing the short outlook for",
       "result": "PENDING"
+    },
+    {
+      "id": 5833,
+      "created_at": "2026-12-11T10:21:01.427198+00:00",
+      "symbol": "NVDABUSDT",
+      "direction": "SHORT",
+      "title": "$NVDAB Open Interest Drops Rapidly: Long Squeeze Underway",
+      "entry_low": 125.9,
+      "entry_high": 126.2,
+      "stop_loss": 131.092,
+      "take_profit": 115.966,
+      "support": 124.6,
+      "resistance": 129.6,
+      "news_line": "",
+      "technical_analysis": "EMA9 is under price while EMA21, EMA50 and EMA200 lie above, confirming bearish bias. The price hugs the 126.47 resistance, supporting a short outlook. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "Bitcoin is in a bearish 4‑hour and daily trend, with the broader market showing 71.9% red assets and a broadly negative breadth.",
+      "result": "PENDING"
     }
   ]
 }
