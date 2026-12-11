@@ -98998,6 +98998,23 @@
       "technical_analysis": "EMA9 (0.003899) and EMA21 (0.003969) sit above the current 0.003739 price, while the MACD line is negative and below its signal, showing bearish momentum. RSI at 42 and a low Stochastic (~18) suggest the market is near oversold but still trending down. The price is hugging the 1‑hour support at 0.003732, reinforcing a short bias.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 3.8% over 24 h, with market breadth broadly negative (84% red).",
       "result": "PENDING"
+    },
+    {
+      "id": 5824,
+      "created_at": "2026-12-11T05:01:20.052227+00:00",
+      "symbol": "CHIPUSDT",
+      "direction": "SHORT",
+      "title": "$CHIP Fails Resistance Retest: Bearish Extension Imminent",
+      "entry_low": 0.01805,
+      "entry_high": 0.01814,
+      "stop_loss": 0.01875,
+      "take_profit": 0.016785,
+      "support": 0.01784,
+      "resistance": 0.01874,
+      "news_line": "",
+      "technical_analysis": "RSI at 24 and Stochastic K below 2 signal deep oversold, yet price sits under EMA9‑200 and MACD histogram stays negative, confirming a bearish trend. ADX at 34 shows strong momentum. Order‑book imbalance favors sellers. With 1‑hour resistance at 0.01874 and support near 0.01784, short pressure dominates. Current volume up 12% reinforces the down move.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down about 4% with broadly negative market breadth.",
+      "result": "PENDING"
     }
   ]
 }
