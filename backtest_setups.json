@@ -99168,6 +99168,23 @@
       "technical_analysis": "EMA9 is under price while EMA21, EMA50 and EMA200 lie above, confirming bearish bias. The price hugs the 126.47 resistance, supporting a short outlook. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "Bitcoin is in a bearish 4‑hour and daily trend, with the broader market showing 71.9% red assets and a broadly negative breadth.",
       "result": "PENDING"
+    },
+    {
+      "id": 5834,
+      "created_at": "2026-12-11T11:31:12.669145+00:00",
+      "symbol": "HYPEUSDT",
+      "direction": "SHORT",
+      "title": "$HYPE Volume Decreases on Rally: Weak Buyers Exposed",
+      "entry_low": 61.0,
+      "entry_high": 61.2,
+      "stop_loss": 63.3,
+      "take_profit": 56.7,
+      "support": 58.5,
+      "resistance": 61.19,
+      "news_line": "",
+      "technical_analysis": "Indicators point to bearish momentum. Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD line is under its signal with a negative histogram, while ADX at 30.5 signals a strong trend. Stochastic and RSI are low, but the dominant signals favor short pressure near the 1‑hour resistance at 61.19.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.7% over 24 h, and the broader market is broadly negative with",
+      "result": "PENDING"
     }
   ]
 }
