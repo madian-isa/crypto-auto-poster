@@ -99185,6 +99185,23 @@
       "technical_analysis": "Indicators point to bearish momentum. Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD line is under its signal with a negative histogram, while ADX at 30.5 signals a strong trend. Stochastic and RSI are low, but the dominant signals favor short pressure near the 1‑hour resistance at 61.19.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.7% over 24 h, and the broader market is broadly negative with",
       "result": "PENDING"
+    },
+    {
+      "id": 5835,
+      "created_at": "2026-12-11T12:41:00.845527+00:00",
+      "symbol": "BLURUSDT",
+      "direction": "LONG",
+      "title": "$BLUR Volume Expansion Signals High Conviction Upward Move",
+      "entry_low": 0.00348,
+      "entry_high": 0.00352,
+      "stop_loss": 0.00335,
+      "take_profit": 0.0038,
+      "support": 0.00345,
+      "resistance": 0.00414,
+      "news_line": "",
+      "technical_analysis": "The MACD histogram is positive and the signal line sits below the MACD line, confirming upward momentum. RSI at 61 signals strength above the 50 threshold, while price sits above the 9‑, 21‑ and 50‑EMA, reinforcing a bullish bias. ADX at 35 shows a solid trend, and the price respects the 0.00345 support, aiming toward the 0.00375‑0.00414 resistance zone.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 3% with EMA20 below price, and the broader crypto market is",
+      "result": "PENDING"
     }
   ]
 }
