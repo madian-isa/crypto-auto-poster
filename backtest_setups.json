@@ -99202,6 +99202,23 @@
       "technical_analysis": "The MACD histogram is positive and the signal line sits below the MACD line, confirming upward momentum. RSI at 61 signals strength above the 50 threshold, while price sits above the 9‑, 21‑ and 50‑EMA, reinforcing a bullish bias. ADX at 35 shows a solid trend, and the price respects the 0.00345 support, aiming toward the 0.00375‑0.00414 resistance zone.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 3% with EMA20 below price, and the broader crypto market is",
       "result": "PENDING"
+    },
+    {
+      "id": 5836,
+      "created_at": "2026-12-11T13:41:05.691759+00:00",
+      "symbol": "KITEUSDT",
+      "direction": "SHORT",
+      "title": "Smart Money Distribution Visible on $KITE On-Chain Data",
+      "entry_low": 0.1075,
+      "entry_high": 0.1085,
+      "stop_loss": 0.112,
+      "take_profit": 0.1,
+      "support": 0.0935,
+      "resistance": 0.1036,
+      "news_line": "",
+      "technical_analysis": "Price sits below EMA9, EMA21 and EMA50, with EMA200 still higher, confirming a downtrend. MACD shows a negative histogram and the line is under the signal, adding bearish momentum. ADX at 34.7 signals a strong trend. RSI at 30.7 and Stochastic K at 0 reinforce oversold conditions, but the bias remains bearish.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, with the broader market showing 73.8 % red assets and a negative breadth",
+      "result": "PENDING"
     }
   ]
 }
