@@ -99950,6 +99950,23 @@
       "technical_analysis": "MACD is positive (4.73 vs 3.58) and RSI at 56.6 supports upward momentum. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is up 2.4% on the day, though its 4‑hour trend is mixed and 1‑day trend bearish, while overall market breadth shows",
       "result": "PENDING"
+    },
+    {
+      "id": 5880,
+      "created_at": "2026-12-12T17:51:02.733976+00:00",
+      "symbol": "TFUELUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $TFUEL 4-Hour Timeframe",
+      "entry_low": 0.00641,
+      "entry_high": 0.00645,
+      "stop_loss": 0.0062,
+      "take_profit": 0.00689,
+      "support": 0.00641,
+      "resistance": 0.00658,
+      "news_line": "",
+      "technical_analysis": "Price sits above the EMA21, EMA50 and EMA200, confirming a higher‑timeframe uptrend. Stochastic K is deep in oversold territory (~11), hinting at upside. ADX at 47 signals a strong trend, while RSI sits near the neutral 53 level. Together these readings favor buying pressure toward the nearby resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is 1.98% higher on the day, showing bullish momentum, while overall market breadth is mixed (43% green, 57% red).",
+      "result": "PENDING"
     }
   ]
 }
