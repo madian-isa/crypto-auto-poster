@@ -99559,6 +99559,23 @@
       "technical_analysis": "The MACD histogram is positive and the line sits above its signal, confirming upward momentum. EMA9, EMA21 and EMA50 are all stacked bullish beneath price, while RSI at 62 signals strength without extreme overbought. ADX near 26 shows a solid trend, and order‑book imbalance favors buyers. Together they point to a long bias.",
       "market_context": "BTC is up 0.8% on the day and the broader market is broadly positive (73.6% green), providing a supportive backdrop.",
       "result": "PENDING"
+    },
+    {
+      "id": 5857,
+      "created_at": "2026-12-12T02:51:09.748140+00:00",
+      "symbol": "KITEUSDT",
+      "direction": "SHORT",
+      "title": "$KITE Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 0.0935,
+      "entry_high": 0.0939,
+      "stop_loss": 0.0972,
+      "take_profit": 0.0867,
+      "support": 0.0857,
+      "resistance": 0.0939,
+      "news_line": "",
+      "technical_analysis": "All signs point to downside pressure. RSI at 18 and stochastic K below 4 signal deep oversold conditions, yet price sits under the 9‑, 21‑, 50‑ and 200‑EMA, confirming a strong bearish trend. MACD remains below its signal line and ADX above 45 shows the downtrend is robust, favoring a short bias.",
+      "market_context": "BTC is up 1.38% and the broader market is broadly positive, though KITEUSDT remains in a clear downtrend.",
+      "result": "PENDING"
     }
   ]
 }
