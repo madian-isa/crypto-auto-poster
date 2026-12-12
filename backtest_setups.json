@@ -99508,6 +99508,23 @@
       "technical_analysis": "RSI at 32.9 and Stochastic K near 1.3 signal oversold conditions, while MACD remains negative under its signal line, confirming bearish momentum. Price sits below EMA9, EMA21 and EMA50, reinforcing a downtrend. ADX around 24 indicates a weak trend, and the nearest support sits at 0.0839 on the 1‑hour chart today.",
       "market_context": "BTC is in a bearish trend on both 4‑hour and daily frames, with price near $47,200 and EMA20 below price. Overall market",
       "result": "PENDING"
+    },
+    {
+      "id": 5854,
+      "created_at": "2026-12-12T01:11:08.303915+00:00",
+      "symbol": "BARDUSDT",
+      "direction": "LONG",
+      "title": "$BARD Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 0.0714,
+      "entry_high": 0.0725,
+      "stop_loss": 0.069072,
+      "take_profit": 0.077706,
+      "support": 0.0714,
+      "resistance": 0.089,
+      "news_line": "",
+      "technical_analysis": "RSI is neutral at 49.9, stochastic is deep oversold (K≈1), and order‑book shows an 18% bid imbalance, indicating buying pressure near the 0.0714 support. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is up 2.4% over 24 h, but both 4 h and daily charts show bearish trends, while the overall crypto market",
+      "result": "PENDING"
     }
   ]
 }
