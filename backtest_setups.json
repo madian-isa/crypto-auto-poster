@@ -99542,6 +99542,23 @@
       "technical_analysis": "MACD line is under its signal with a negative histogram, and RSI at 40 reinforces modest downside. Stochastic K/D around 29/31 suggest oversold momentum, and a –37% order‑book imbalance adds sell bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC shows bearish trends on 4‑hour and daily charts, while the overall market is broadly positive with 65.8% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5856,
+      "created_at": "2026-12-12T02:31:15.001288+00:00",
+      "symbol": "SOXLBUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $SOXLB Continue Its Breakout?",
+      "entry_low": 34.15,
+      "entry_high": 34.3,
+      "stop_loss": 32.856,
+      "take_profit": 36.963,
+      "support": 33.32,
+      "resistance": 34.75,
+      "news_line": "",
+      "technical_analysis": "The MACD histogram is positive and the line sits above its signal, confirming upward momentum. EMA9, EMA21 and EMA50 are all stacked bullish beneath price, while RSI at 62 signals strength without extreme overbought. ADX near 26 shows a solid trend, and order‑book imbalance favors buyers. Together they point to a long bias.",
+      "market_context": "BTC is up 0.8% on the day and the broader market is broadly positive (73.6% green), providing a supportive backdrop.",
+      "result": "PENDING"
     }
   ]
 }
