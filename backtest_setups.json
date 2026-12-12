@@ -99576,6 +99576,23 @@
       "technical_analysis": "All signs point to downside pressure. RSI at 18 and stochastic K below 4 signal deep oversold conditions, yet price sits under the 9‑, 21‑, 50‑ and 200‑EMA, confirming a strong bearish trend. MACD remains below its signal line and ADX above 45 shows the downtrend is robust, favoring a short bias.",
       "market_context": "BTC is up 1.38% and the broader market is broadly positive, though KITEUSDT remains in a clear downtrend.",
       "result": "PENDING"
+    },
+    {
+      "id": 5858,
+      "created_at": "2026-12-12T03:01:19.082390+00:00",
+      "symbol": "GIGGLEUSDT",
+      "direction": "LONG",
+      "title": "$GIGGLE Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 18.3,
+      "entry_high": 18.45,
+      "stop_loss": 17.4,
+      "take_profit": 20.325,
+      "support": 17.46,
+      "resistance": 18.72,
+      "news_line": "",
+      "technical_analysis": "RSI at 64.6 and stochastic K above D show bullish momentum. MACD line sits above its signal with a positive histogram, confirming upward pressure. ADX above 30 (39.5) indicates a strong trend. Price trades above EMA9/21/50/200, and sits near the 1H resistance at 18.72, supporting a long bias. Overall, the current price action reinforces the long outlook.",
+      "market_context": "BTC is up 2% on the day, but 4‑hour and daily charts remain bearish, indicating mixed broader momentum while the crypto market",
+      "result": "PENDING"
     }
   ]
 }
