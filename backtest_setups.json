@@ -100069,6 +100069,23 @@
       "technical_analysis": "Combined with a -10% order‑book imbalance, the setup points to a short‑term pullback toward the 118‑119 support zone. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is up 2.4% in 24h, showing bullish momentum, while the 4‑hour trend is mixed, offering a neutral broader market backdrop.",
       "result": "PENDING"
+    },
+    {
+      "id": 5887,
+      "created_at": "2026-12-12T21:41:05.883000+00:00",
+      "symbol": "MONUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $MON 4-Hour Timeframe",
+      "entry_low": 0.00704,
+      "entry_high": 0.00708,
+      "stop_loss": 0.0067936,
+      "take_profit": 0.0075928,
+      "support": 0.006403,
+      "resistance": 0.007345,
+      "news_line": "",
+      "technical_analysis": "ADX at 29.8 signals a strong trend, and the order‑book imbalance of 29% favors bids. RSI at 64 points to upward pressure without being overbought, supporting a long bias near the 0.007345 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "Bitcoin is up 2.8% over 24 h, keeping a bullish tone, while overall market breadth is mixed with roughly equal green and",
+      "result": "PENDING"
     }
   ]
 }
