@@ -99933,6 +99933,23 @@
       "technical_analysis": "RSI at 62.5 shows bullish momentum, while MACD’s positive line and histogram confirm upward pressure. Price sits above the stacked EMA9‑21‑50‑200, indicating a clear uptrend. ADX above 60 signals a strong trend. Order‑book shows modest ask‑side pressure, and price is near the 6.43 ×10⁻⁵ resistance, supporting a long bias overall view.",
       "market_context": "BTC is in a bullish 24‑hour move, while the broader market is broadly positive with 62.6% green assets, adding a favorable backdrop",
       "result": "PENDING"
+    },
+    {
+      "id": 5879,
+      "created_at": "2026-12-12T17:41:03.792838+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "LONG",
+      "title": "Bullish Divergence Flashed on $ETH Daily Chart Structure",
+      "entry_low": 1465.3,
+      "entry_high": 1466.5,
+      "stop_loss": 1414.12,
+      "take_profit": 1569.46,
+      "support": 1460.16,
+      "resistance": 1465.14,
+      "news_line": "",
+      "technical_analysis": "MACD is positive (4.73 vs 3.58) and RSI at 56.6 supports upward momentum. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is up 2.4% on the day, though its 4‑hour trend is mixed and 1‑day trend bearish, while overall market breadth shows",
+      "result": "PENDING"
     }
   ]
 }
