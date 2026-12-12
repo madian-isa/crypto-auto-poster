@@ -99865,6 +99865,23 @@
       "technical_analysis": "Price sits above the EMA9, EMA21, EMA50 and EMA200, confirming a clear uptrend. MACD histogram is positive and the MACD line exceeds its signal, while ADX at 68 signals a strong trend. RSI at 64 shows momentum without overbought pressure, supporting a bullish bias near the 0.0197 support level. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "Bitcoin is up 2.3% on the day, adding bullish backdrop, though overall market breadth is mixed with 41% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 5875,
+      "created_at": "2026-12-12T14:11:00.228751+00:00",
+      "symbol": "DYMUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $DYM 4-Hour Timeframe",
+      "entry_low": 0.0125,
+      "entry_high": 0.0129,
+      "stop_loss": 0.012,
+      "take_profit": 0.0141,
+      "support": 0.009,
+      "resistance": 0.0137,
+      "news_line": "",
+      "technical_analysis": "MACD is firmly positive with a 0.00027 histogram, confirming upward momentum. Price sits well above the EMA9, EMA21, EMA50 and EMA200, showing a strong uptrend. Order‑book shows a 35.8% bid imbalance, adding buying pressure. Although RSI is overbought at 94.7, the combined signals favor a continued rise toward resistance overall.",
+      "market_context": "BTC is up 3.36% on the day, keeping a bullish bias, while overall market breadth is mixed with slightly more red than",
+      "result": "PENDING"
     }
   ]
 }
