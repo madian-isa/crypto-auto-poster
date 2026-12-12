@@ -99610,6 +99610,23 @@
       "technical_analysis": "MACD shows a negative histogram and the line sits below its signal, while EMA9 and EMA21 sit above price, indicating bearish pressure. RSI sits near neutral at 49 and Stochastic K/D are in the low 30s, confirming down‑trend momentum. ADX above 30 signals a strong trend. Price is testing the 0.01286 resistance, supporting a short bias.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, yet overall market sentiment is broadly positive with 74% of assets green, offering",
       "result": "PENDING"
+    },
+    {
+      "id": 5860,
+      "created_at": "2026-12-12T04:21:07.280007+00:00",
+      "symbol": "XPLUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $XPL Prepares for Next Wave Up",
+      "entry_low": 0.0259,
+      "entry_high": 0.0261,
+      "stop_loss": 0.02499,
+      "take_profit": 0.02802,
+      "support": 0.02398,
+      "resistance": 0.02656,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive, EMA9/21/50 sit comfortably below price and ADX is near 30, indicating strong trend. Order‑book shows a 28% bid imbalance, adding buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is up about 1.2% in 24 h and the broader market is broadly positive, with roughly 68% of coins in green",
+      "result": "PENDING"
     }
   ]
 }
