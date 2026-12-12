@@ -99695,6 +99695,23 @@
       "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, while price is under all key EMAs (9, 21, 50, 200), confirming bearish momentum. ADX at 38 shows a strong trend. RSI at 41 and Stochastic K below 5 indicate still‑down pressure. The pair respects a 0.00519 resistance and 0.00498 support.",
       "market_context": "BTC is up 1.6% on the day, keeping the broader market broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 5865,
+      "created_at": "2026-12-12T07:31:09.346989+00:00",
+      "symbol": "SOXSBUSDT",
+      "direction": "SHORT",
+      "title": "$SOXSB Breaks Below Critical Support: Further Drop Expected",
+      "entry_low": 48.55,
+      "entry_high": 48.83,
+      "stop_loss": 50.54,
+      "take_profit": 44.99,
+      "support": 47.98,
+      "resistance": 48.83,
+      "news_line": "",
+      "technical_analysis": "Price sits below all key EMAs (9‑200) and the MACD line remains under its signal, indicating bearish momentum. RSI at 34.9 and Stochastic K at 18 signal oversold conditions but do not offset the downtrend. ADX around 29 confirms a moderate trend. Immediate resistance sits near 48.83, support near 47.98.",
+      "market_context": "BTC is up 1.36% on the day, and the broader market is broadly positive with 75.5% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
