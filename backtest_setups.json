@@ -100545,6 +100545,23 @@
       "technical_analysis": "RSI at 64.7 and Stochastic K/D in the low‑80s show strong upward momentum, while MACD line sits above its signal with a positive histogram. Price sits above the 9, 21 and 50‑EMA cluster, confirming bullish alignment. ADX around 22 indicates a developing trend. The pair respects a 1H support near 60.6 and faces resistance at 62.27.",
       "market_context": "BTC shows mixed 4‑hour momentum but a bearish daily trend, while the overall market is slightly more red than green, suggesting a",
       "result": "PENDING"
+    },
+    {
+      "id": 5915,
+      "created_at": "2026-12-13T16:21:10.710813+00:00",
+      "symbol": "BTCUSDT",
+      "direction": "SHORT",
+      "title": "$BTC Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 47840.0,
+      "entry_high": 47855.0,
+      "stop_loss": 49530.0,
+      "take_profit": 44482.5,
+      "support": 47647.11,
+      "resistance": 47857.14,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is deeply negative and the MACD line sits well below its signal, indicating bearish momentum. EMA9 and EMA21 are above the current price, reinforcing a short bias. The orderbook shows a 20% bid‑side imbalance, yet price is just above the 1‑hour resistance Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is down 0.84% over 24 h, marked bearish, with market breadth broadly negative and 63% of assets in red.",
+      "result": "PENDING"
     }
   ]
 }
