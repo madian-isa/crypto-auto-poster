@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "count": 29,
+  "count": 30,
   "posted_symbols_today": [
     "PORTOUSDT",
     "TNSRUSDT",
@@ -30,6 +30,7 @@
     "ZECUSDT",
     "ETHUSDT",
     "SOLUSDT",
-    "XRPUSDT"
+    "XRPUSDT",
+    "LTCUSDT"
   ]
 }
