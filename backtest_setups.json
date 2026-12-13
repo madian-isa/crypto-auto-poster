@@ -100579,6 +100579,23 @@
       "technical_analysis": "MACD histogram is positive and the MACD line sits above its signal, indicating bullish momentum. Immediate resistance lies near 730.9. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, with price under both EMA20 and EMA50, and the broader crypto market shows",
       "result": "PENDING"
+    },
+    {
+      "id": 5917,
+      "created_at": "2026-12-13T17:51:00.978631+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "title": "$ETH Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 1474.0,
+      "entry_high": 1476.0,
+      "stop_loss": 1527.0,
+      "take_profit": 1371.0,
+      "support": 1467.04,
+      "resistance": 1479.44,
+      "news_line": "",
+      "technical_analysis": "The MACD histogram sits at –1.20 with the line below its signal, indicating bearish momentum. EMA9 (1477) and EMA21 (1475) sit under the EMA200 (1478), confirming a downtrend. RSI at 46.9 and a low Stochastic K of 18 reinforce weakening strength. Price rests near the 1‑hour support at 1467, suggesting further downside.",
+      "market_context": "BTC is up 3.5% over 24 h, showing bullish momentum, but the broader market breadth is negative (38% green vs 62% red)",
+      "result": "PENDING"
     }
   ]
 }
