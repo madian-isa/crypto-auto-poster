@@ -100647,6 +100647,23 @@
       "technical_analysis": "Bollinger bands place price near the upper edge and ADX at 23 indicates a forming trend. Order‑book imbalance favors bids, pointing to a long bias. Current price of 40.25 hovers below Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is up 0.48% on a bullish 24h move while the broader market shows mixed breadth (50.6% green).",
       "result": "PENDING"
+    },
+    {
+      "id": 5921,
+      "created_at": "2026-12-13T19:30:59.485067+00:00",
+      "symbol": "ENAUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $ENA Preparing to Surge Higher",
+      "entry_low": 0.0999,
+      "entry_high": 0.1002,
+      "stop_loss": 0.0965,
+      "take_profit": 0.10715,
+      "support": 0.0991,
+      "resistance": 0.1008,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming bullish alignment. RSI at 55 and Stochastic K/D around 58/55 indicate modest upward momentum. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is modestly bullish (+0.44%) on 24h, while overall market breadth is mixed with a slight green tilt (51.3% up).",
+      "result": "PENDING"
     }
   ]
 }
