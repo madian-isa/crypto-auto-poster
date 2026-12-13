@@ -100188,6 +100188,23 @@
       "technical_analysis": "Price sits just above the lower Bollinger band and near the 1‑hour support at 0.0705. Combined with a modest bid‑side order‑book imbalance, the setup favors a long move toward the 0.0754 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is bullish on the 24‑hour chart, while overall market breadth is mixed (54% green, 46% red).",
       "result": "PENDING"
+    },
+    {
+      "id": 5894,
+      "created_at": "2026-12-13T03:01:11.876004+00:00",
+      "symbol": "MONUSDT",
+      "direction": "LONG",
+      "title": "$MON Breakout Confirmation: Bulls Target Next Supply Zone",
+      "entry_low": 0.00718,
+      "entry_high": 0.00725,
+      "stop_loss": 0.0069,
+      "take_profit": 0.007845,
+      "support": 0.007177,
+      "resistance": 0.007302,
+      "news_line": "",
+      "technical_analysis": "MACD is bullish with a positive histogram, and RSI at 65 shows strong upward momentum. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "Bitcoin is up 1.2% on the day, keeping overall market sentiment slightly bullish despite mixed broader breadth. The green‑red split (54.5%/45.5%) suggests",
+      "result": "PENDING"
     }
   ]
 }
