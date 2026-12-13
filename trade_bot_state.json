@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "count": 25,
+  "count": 26,
   "posted_symbols_today": [
     "PORTOUSDT",
     "TNSRUSDT",
@@ -26,6 +26,7 @@
     "UNIUSDT",
     "ETCUSDT",
     "HYPEUSDT",
-    "BTCUSDT"
+    "BTCUSDT",
+    "ZECUSDT"
   ]
 }
