@@ -100392,6 +100392,23 @@
       "technical_analysis": "The setup leans short toward the near‑term support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is modestly bullish (+0.175 %) while overall market breadth is mixed, with 57.7 % green assets. The broader environment does not",
       "result": "PENDING"
+    },
+    {
+      "id": 5906,
+      "created_at": "2026-12-13T11:11:05.987597+00:00",
+      "symbol": "SHELLUSDT",
+      "direction": "SHORT",
+      "title": "High Volume Selling Sweep Breaks $SHELL Market Structure",
+      "entry_low": 0.0359,
+      "entry_high": 0.036,
+      "stop_loss": 0.037388,
+      "take_profit": 0.033074,
+      "support": 0.03261,
+      "resistance": 0.03667,
+      "news_line": "",
+      "technical_analysis": "Order‑book imbalance shows more sell pressure, and price sits near the 1‑hour resistance, favoring a short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "Bitcoin is in a bearish trend on both 4‑hour and daily charts, and the broader market shows mixed breadth, providing a cautious",
+      "result": "PENDING"
     }
   ]
 }
