@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "count": 22,
+  "count": 23,
   "posted_symbols_today": [
     "PORTOUSDT",
     "TNSRUSDT",
@@ -23,6 +23,7 @@
     "INITUSDT",
     "CFXUSDT",
     "QNTUSDT",
-    "UNIUSDT"
+    "UNIUSDT",
+    "ETCUSDT"
   ]
 }
