@@ -100443,6 +100443,23 @@
       "technical_analysis": "Short bias dominates PREDICTUSDT. Price sits below the 9‑ and 21‑EMA while the MACD histogram is negative, indicating bearish momentum. RSI at 54.8 and Stochastic around 47 suggest no overbought pressure. Order‑book shows a 13.8 % ask‑side imbalance and ADX is weak at 8, confirming a lack of strong trend overall current market.",
       "market_context": "BTC remains bearish on 4‑hour and daily frames, down 0.14% over 24 h, with mixed market breadth.",
       "result": "PENDING"
+    },
+    {
+      "id": 5909,
+      "created_at": "2026-12-13T12:30:58.622686+00:00",
+      "symbol": "INITUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $INIT 4-Hour Timeframe",
+      "entry_low": 0.1585,
+      "entry_high": 0.1605,
+      "stop_loss": 0.1529,
+      "take_profit": 0.1727,
+      "support": 0.15195,
+      "resistance": 0.16773,
+      "news_line": "",
+      "technical_analysis": "INIT sits just above its EMA hierarchy (9,21,50,200), while MACD shows a positive histogram and the signal line is below the MACD line, confirming upward momentum. ADX at 32 signals a strong trend. Although RSI is overbought and price trades above the Bollinger upper band, the bullish EMA and MACD bias dominate.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, trading around $47.6k, while the broader market shows mixed breadth (53.4% green, 46.6%",
+      "result": "PENDING"
     }
   ]
 }
