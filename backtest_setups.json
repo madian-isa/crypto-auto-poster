@@ -100358,6 +100358,23 @@
       "technical_analysis": "RSI at 13.8 and Stochastic K at 2.4 show deep oversold pressure, while price sits below the lower Bollinger Band. Immediate support is 0.00904, with resistance near 0.01076. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is up 1.4% over 24 h and market breadth is broadly positive, with 61 % of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 5904,
+      "created_at": "2026-12-13T10:11:08.007919+00:00",
+      "symbol": "PORTALUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $PORTAL Continue Its Breakout?",
+      "entry_low": 0.014,
+      "entry_high": 0.0145,
+      "stop_loss": 0.0135,
+      "take_profit": 0.01575,
+      "support": 0.01394,
+      "resistance": 0.01882,
+      "news_line": "",
+      "technical_analysis": "RSI at 22.43 and Stochastic K around 21 signal strong oversold conditions, while price sits below the lower Bollinger Band, suggesting a potential rebound. These factors together point to upward momentum toward the nearest resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is modestly bullish (+0.73%) with a mixed 4 h trend, while overall market sentiment is 59.7 % green, offering a supportive",
+      "result": "PENDING"
     }
   ]
 }
