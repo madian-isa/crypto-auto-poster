@@ -101310,6 +101310,23 @@
       "technical_analysis": "RSI at 22 and Stochastic K at 12 signal strong oversold conditions while price sits at the 0.0451 support level. A 9.37% bid‑side order‑book imbalance adds buying pressure. Despite the EMA stack above price, the confluence points to upward momentum in the near term toward the 0.04717 resistance on the chart.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, with a 5.3% 24‑hour decline and market breadth showing 86.2% red, underscoring overall",
       "result": "PENDING"
+    },
+    {
+      "id": 5960,
+      "created_at": "2026-12-14T23:50:55.207065+00:00",
+      "symbol": "BNBUSDT",
+      "direction": "SHORT",
+      "title": "$BNB Open Interest Drops Rapidly: Long Squeeze Underway",
+      "entry_low": 432.0,
+      "entry_high": 435.0,
+      "stop_loss": 449.0,
+      "take_profit": 402.5,
+      "support": 429.56,
+      "resistance": 448.59,
+      "news_line": "",
+      "technical_analysis": "BNB trades at 432.6, comfortably under its 9‑, 21‑, 50‑ and 200‑EMA, confirming bearish trend. A break below the lower Bollinger band reinforces short bias toward the 429.6 support level. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 3.7% with broad market negativity (84.5% red).",
+      "result": "PENDING"
     }
   ]
 }
