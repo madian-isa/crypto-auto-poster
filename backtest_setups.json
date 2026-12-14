@@ -100834,6 +100834,23 @@
       "technical_analysis": "INIT is trading below all short‑term EMAs (9, 21, 50) and just under the 200‑EMA, indicating bearish bias. RSI at 37.7 and a Stochastic K below D signal weakening momentum. MACD histogram is negative and ADX at 30 confirms a strong trend. The price sits near the 0.145 resistance, supporting a short outlook.",
       "market_context": "Bitcoin remains in a bearish 4‑hour and daily trend, down 1.2% on the day, while overall crypto market shows 57.5% red breadth",
       "result": "PENDING"
+    },
+    {
+      "id": 5932,
+      "created_at": "2026-12-14T04:31:05.656399+00:00",
+      "symbol": "HEIUSDT",
+      "direction": "SHORT",
+      "title": "$HEI Fails Resistance Retest: Bearish Extension Imminent",
+      "entry_low": 0.0408,
+      "entry_high": 0.0414,
+      "stop_loss": 0.0429,
+      "take_profit": 0.0375,
+      "support": 0.036,
+      "resistance": 0.0414,
+      "news_line": "",
+      "technical_analysis": "HEI is trading well below its EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD sits negative with a bearish histogram, and ADX above 30 signals strong momentum. Order‑book imbalance shows ~‑31% pressure on the ask side. RSI at 33 and Stochastic K below 11 suggest oversold conditions, but the prevailing technical picture favors further downside toward the 0.036 support.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 1.5% today, with market breadth slightly red‑biased.",
+      "result": "PENDING"
     }
   ]
 }
