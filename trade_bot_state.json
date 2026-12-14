@@ -1,10 +1,11 @@
 {
   "date": "2026-12-14",
-  "count": 4,
+  "count": 5,
   "posted_symbols_today": [
     "EDENUSDT",
     "ATUSDT",
     "PORTALUSDT",
-    "ACTUSDT"
+    "ACTUSDT",
+    "INITUSDT"
   ]
 }
