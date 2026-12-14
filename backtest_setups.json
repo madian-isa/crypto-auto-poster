@@ -100800,6 +100800,23 @@
       "technical_analysis": "The chart sits below all key EMAs and the MACD remains under its signal, confirming a downtrend. ADX above 45 shows strong momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish trend on both 4H and 1D frames, and the broader market is broadly negative, reinforcing the downside",
       "result": "PENDING"
+    },
+    {
+      "id": 5930,
+      "created_at": "2026-12-14T02:21:06.936893+00:00",
+      "symbol": "ACTUSDT",
+      "direction": "SHORT",
+      "title": "$ACT Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.00924,
+      "entry_high": 0.00928,
+      "stop_loss": 0.0096304,
+      "take_profit": 0.0085192,
+      "support": 0.00901,
+      "resistance": 0.00928,
+      "news_line": "",
+      "technical_analysis": "ADX at 50 confirms a strong trend, and the order book shows an 8.6% bid‑side imbalance. Price sits below EMA21/50, keeping pressure on the 0.00928 resistance, pointing to short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 0.465% over 24 h, while the broader market shows 65% red, 35%",
+      "result": "PENDING"
     }
   ]
 }
