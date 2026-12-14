@@ -100936,6 +100936,23 @@
       "technical_analysis": "Price sits near the 1‑hour resistance of 0.03746, just below the EMA9 (0.03701) and EMA21 (0.03643). The MACD histogram is negative, stochastic K (65.9) is below its D line (71.8), and order‑book imbalance shows 30% more asks than bids. Together these signals point to short‑side momentum. Current RSI at 59 suggests room for further downside.",
       "market_context": "BTC remains bearish on both 4‑hour and daily charts, down about 2.7% in 24 h. Market breadth is broadly negative with roughly",
       "result": "PENDING"
+    },
+    {
+      "id": 5938,
+      "created_at": "2026-12-14T09:10:53.460004+00:00",
+      "symbol": "MOVRUSDT",
+      "direction": "SHORT",
+      "title": "$MOVR Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 0.25,
+      "entry_high": 0.255,
+      "stop_loss": 0.262,
+      "take_profit": 0.2335,
+      "support": 0.221,
+      "resistance": 0.265,
+      "news_line": "",
+      "technical_analysis": "RSI at 25 and Stochastic K below 7 signal deep oversold conditions, while price sits under the EMA9, EMA21, EMA50 and EMA200, confirming a strong downtrend. MACD remains negative with the line under its signal, and the order book shows a 42% sell‑side imbalance. Momentum points to further downside toward the 0.221 support.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.8% on the day, with market breadth broadly negative (70.9% red).",
+      "result": "PENDING"
     }
   ]
 }
