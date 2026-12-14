@@ -101004,6 +101004,23 @@
       "technical_analysis": "The price sits below EMA9, EMA21 and EMA200, while MACD histogram is negative, confirming bearish momentum. ADX at 46 shows a strong trend. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 1.6% over 24h, and the broader market is broadly negative with 74%",
       "result": "PENDING"
+    },
+    {
+      "id": 5942,
+      "created_at": "2026-12-14T11:31:05.045059+00:00",
+      "symbol": "STRKUSDT",
+      "direction": "LONG",
+      "title": "$STRK Breaks Out of Falling Wedge Pattern: Targets Set Higher",
+      "entry_low": 0.0395,
+      "entry_high": 0.0399,
+      "stop_loss": 0.03811,
+      "take_profit": 0.04288,
+      "support": 0.03949,
+      "resistance": 0.04062,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑ and 50‑EMA, while the MACD line remains above its signal and the histogram is positive. RSI at 58 and Stochastic K/D around 55/45 show moderate buying pressure. Order‑book imbalance favors bids and the 1‑hour support at 0.03949 holds, suggesting upside bias toward the 0.04062 resistance.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, down about 2% with a broadly negative market breadth, reinforcing the downside sentiment",
+      "result": "PENDING"
     }
   ]
 }
