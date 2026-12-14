@@ -101225,6 +101225,23 @@
       "technical_analysis": "Price sits above the 9‑, 21‑ and 50‑EMA, with the EMA9 still higher than EMA200, confirming bullish alignment. MACD line is above its signal and the histogram is positive. RSI at 57 shows moderate strength, while ADX near 28 signals a solid trend. Order‑book shows a 5.7 % bid‑side imbalance, adding buying pressure.",
       "market_context": "Bitcoin is in a bearish 4‑hour and daily trend, down about 2.9% over 24 h, and the overall market breadth is negative",
       "result": "PENDING"
+    },
+    {
+      "id": 5955,
+      "created_at": "2026-12-14T21:31:13.210103+00:00",
+      "symbol": "XPLUSDT",
+      "direction": "LONG",
+      "title": "Key Support Holds Firm: $XPL Bullish Continuation Setup Active",
+      "entry_low": 0.02516,
+      "entry_high": 0.02525,
+      "stop_loss": 0.02428,
+      "take_profit": 0.027055,
+      "support": 0.02516,
+      "resistance": 0.02584,
+      "news_line": "",
+      "technical_analysis": "RSI 37.6 and stochastic K 1.4 signal oversold conditions, and the price broke below the lower Bollinger Band, hinting at a bounce. Order‑book shows a 39 % bid‑side imbalance, adding buying pressure toward the 0.02584 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 3.1 % over 24 h, and the broader crypto market is broadly",
+      "result": "PENDING"
     }
   ]
 }
