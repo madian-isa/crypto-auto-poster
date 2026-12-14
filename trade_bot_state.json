@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "count": 27,
+  "count": 28,
   "posted_symbols_today": [
     "EDENUSDT",
     "ATUSDT",
@@ -28,6 +28,7 @@
     "SOXLBUSDT",
     "TOWNSUSDT",
     "NEARUSDT",
-    "XRPUSDT"
+    "XRPUSDT",
+    "SOXSBUSDT"
   ]
 }
