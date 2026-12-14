@@ -100987,6 +100987,23 @@
       "technical_analysis": "Price sits at 0.811, comfortably above the 9‑, 21‑, 50‑ and 200‑EMA, while MACD shows a positive histogram and the line stays above the signal. ADX at 33 confirms a strong trend, and the order‑book shows a 28% bid imbalance. Despite RSI and Stochastic overbought readings, the combined signals favor a near‑term upside.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 2.17% over 24h, and the overall market breadth is broadly negative with",
       "result": "PENDING"
+    },
+    {
+      "id": 5941,
+      "created_at": "2026-12-14T10:51:05.197664+00:00",
+      "symbol": "EULUSDT",
+      "direction": "SHORT",
+      "title": "$EUL Derivative Data Shows Heavy Long Liquidations Incoming",
+      "entry_low": 0.738,
+      "entry_high": 0.74,
+      "stop_loss": 0.76856,
+      "take_profit": 0.67988,
+      "support": 0.713,
+      "resistance": 0.743,
+      "news_line": "",
+      "technical_analysis": "The price sits below EMA9, EMA21 and EMA200, while MACD histogram is negative, confirming bearish momentum. ADX at 46 shows a strong trend. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is in a bearish 4H and 1D trend, down 1.6% over 24h, and the broader market is broadly negative with 74%",
+      "result": "PENDING"
     }
   ]
 }
