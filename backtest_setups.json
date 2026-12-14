@@ -101072,6 +101072,23 @@
       "technical_analysis": "EMAs (9‑200) sit above price, confirming a downtrend. MACD is negative and below its signal line, while the histogram stays in bearish territory. Momentum points short. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, with broader market sentiment largely negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 5946,
+      "created_at": "2026-12-14T13:31:08.142815+00:00",
+      "symbol": "SENTUSDT",
+      "direction": "SHORT",
+      "title": "$SENT Fails Resistance Retest: Bearish Extension Imminent",
+      "entry_low": 0.0237,
+      "entry_high": 0.02385,
+      "stop_loss": 0.0247,
+      "take_profit": 0.021925,
+      "support": 0.02288,
+      "resistance": 0.02626,
+      "news_line": "",
+      "technical_analysis": "Sent is trading at 0.02348, well below its 9‑, 21‑ and 50‑EMA, confirming a bearish framework. RSI at 20.5 and Stochastic K under 6 signal oversold conditions, yet ADX ≈ 33 shows strong momentum. MACD remains negative. Current order‑book imbalance also favors selling pressure. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "Bitcoin remains in a bearish 4‑hour and daily trend, down about 1.7% on the day, while overall crypto market breadth is largely",
+      "result": "PENDING"
     }
   ]
 }

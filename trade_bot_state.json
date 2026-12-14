@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "count": 19,
+  "count": 20,
   "posted_symbols_today": [
     "EDENUSDT",
     "ATUSDT",
@@ -20,6 +20,7 @@
     "STRKUSDT",
     "MONUSDT",
     "BTCUSDT",
-    "ETHUSDT"
+    "ETHUSDT",
+    "SENTUSDT"
   ]
 }
