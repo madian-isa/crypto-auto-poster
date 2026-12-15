@@ -101633,6 +101633,23 @@
       "technical_analysis": "MACD shows a positive histogram (+0.00063) with the line well above the signal, confirming upward momentum. Price sits above EMA9, EMA21, EMA50 and EMA200, indicating a clear uptrend. RSI at 75.9 and stochastic K 86.6 signal overbought conditions, yet ADX 21.4 confirms the trend’s strength. Volume is up nearly 400%.",
       "market_context": "BTC remains bearish on the 4‑hour and daily charts, down 3.3% with broader market breadth showing 86% red assets, underscoring a generally",
       "result": "PENDING"
+    },
+    {
+      "id": 5979,
+      "created_at": "2026-12-15T12:31:05.192502+00:00",
+      "symbol": "SHELLUSDT",
+      "direction": "SHORT",
+      "title": "Moving Average Death Cross Signals Downward Trend for $SHELL",
+      "entry_low": 0.0349,
+      "entry_high": 0.03499,
+      "stop_loss": 0.0362,
+      "take_profit": 0.032435,
+      "support": 0.03301,
+      "resistance": 0.03492,
+      "news_line": "",
+      "technical_analysis": "All key indicators point down. RSI at 39 is below 40, MACD histogram stays negative, and the MACD line sits under its signal. Price sits under the short‑term EMAs (9, 21, 50) while above the 200‑EMA, showing a pullback. Stochastic K/D are under 40 and order‑book imbalance is –32 %, confirming sell pressure near the 0.03492 resistance.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.7 % over 24 h, and the broader market is 84 %",
+      "result": "PENDING"
     }
   ]
 }
