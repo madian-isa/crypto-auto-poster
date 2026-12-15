@@ -101412,6 +101412,23 @@
       "technical_analysis": "ADX above 50 confirms a strong trend, and price sits below EMA9, EMA21 and EMA50, reinforcing bearish bias. Order‑book shows a 24% bid imbalance, supporting a short outlook. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is down 4.9% on the 4‑hour and daily charts, both in bearish territory. The broader crypto market is broadly negative, with",
       "result": "PENDING"
+    },
+    {
+      "id": 5966,
+      "created_at": "2026-12-15T03:50:52.000726+00:00",
+      "symbol": "INITUSDT",
+      "direction": "SHORT",
+      "title": "Bears Retake Control as $INIT Fails to Hold Moving Averages",
+      "entry_low": 0.1633,
+      "entry_high": 0.16345,
+      "stop_loss": 0.1695,
+      "take_profit": 0.151125,
+      "support": 0.16,
+      "resistance": 0.16979,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, indicating downside momentum. Stochastic K at 19 shows oversold conditions that often precede a pull‑back. EMA9 sits above price while EMA21, EMA50 and EMA200 stay below, adding short‑term bearish pressure. Order‑book imbalance of 26% ask side reinforces a short bias near the 0.1634 resistance, with solid support around",
+      "market_context": "BTC is in a bearish trend, down 4.8% on the 4‑hour and daily charts, and the broader market is broadly negative with",
+      "result": "PENDING"
     }
   ]
 }
