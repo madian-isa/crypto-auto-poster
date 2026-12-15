@@ -101616,6 +101616,23 @@
       "technical_analysis": "MACD sits below its signal with a negative histogram, while the stochastic K is at 70, indicating overbought conditions. Price trades just under the 4‑hour resistance of 0.751 and remains below the 50‑and 200‑EMA, suggesting weakening momentum. Together these signals favor a short move toward the 0.739 support level area.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 4.3% today, and the broader crypto market is 87% red, indicating overall",
       "result": "PENDING"
+    },
+    {
+      "id": 5978,
+      "created_at": "2026-12-15T11:30:55.800733+00:00",
+      "symbol": "LUMIAUSDT",
+      "direction": "LONG",
+      "title": "$LUMIA Higher Low Structure Confirmed: Long Entry Level Reached",
+      "entry_low": 0.0375,
+      "entry_high": 0.0385,
+      "stop_loss": 0.0365,
+      "take_profit": 0.041,
+      "support": 0.0371,
+      "resistance": 0.0446,
+      "news_line": "",
+      "technical_analysis": "MACD shows a positive histogram (+0.00063) with the line well above the signal, confirming upward momentum. Price sits above EMA9, EMA21, EMA50 and EMA200, indicating a clear uptrend. RSI at 75.9 and stochastic K 86.6 signal overbought conditions, yet ADX 21.4 confirms the trend’s strength. Volume is up nearly 400%.",
+      "market_context": "BTC remains bearish on the 4‑hour and daily charts, down 3.3% with broader market breadth showing 86% red assets, underscoring a generally",
+      "result": "PENDING"
     }
   ]
 }
