@@ -101361,6 +101361,23 @@
       "technical_analysis": "Together these factors favor a near‑term long move toward the next resistance around 0.00916. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, with a 4.3% drop and broadly negative market breadth, adding overall downside pressure",
       "result": "PENDING"
+    },
+    {
+      "id": 5963,
+      "created_at": "2026-12-15T01:11:04.495267+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "Moving Average Death Cross Signals Downward Trend for $ZEC",
+      "entry_low": 630.0,
+      "entry_high": 634.2,
+      "stop_loss": 658.0,
+      "take_profit": 580.3,
+      "support": 607.8,
+      "resistance": 710.34,
+      "news_line": "",
+      "technical_analysis": "RSI at 13.9 and Stochastic around 20 signal deep oversold conditions, yet MACD remains firmly negative with a widening histogram and ADX near 50 confirms a strong downtrend. Price sits below EMA9‑200 and just above the lower Bollinger band, reinforcing bearish momentum toward the 607.8 support. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a bearish trend on both 4H and 1D frames, and the broader crypto market is broadly negative.",
+      "result": "PENDING"
     }
   ]
 }
