@@ -101395,6 +101395,23 @@
       "technical_analysis": "MACD sits below its signal with a negative histogram, and price trades under the 9‑ and 21‑EMA, confirming bearish momentum. ADX at 38 signals a strong trend, while the order book shows a 13% ask‑side imbalance. Immediate resistance sits at 0.14445, just above current price, supporting a short bias overall position.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, down 4.4% in 24 h, while overall crypto market breadth is heavily negative",
       "result": "PENDING"
+    },
+    {
+      "id": 5965,
+      "created_at": "2026-12-15T02:41:09.665510+00:00",
+      "symbol": "ATUSDT",
+      "direction": "SHORT",
+      "title": "High Volume Selling Sweep Breaks $AT Market Structure",
+      "entry_low": 0.0512,
+      "entry_high": 0.0514,
+      "stop_loss": 0.0531,
+      "take_profit": 0.0477,
+      "support": 0.049,
+      "resistance": 0.0617,
+      "news_line": "",
+      "technical_analysis": "ADX above 50 confirms a strong trend, and price sits below EMA9, EMA21 and EMA50, reinforcing bearish bias. Order‑book shows a 24% bid imbalance, supporting a short outlook. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is down 4.9% on the 4‑hour and daily charts, both in bearish territory. The broader crypto market is broadly negative, with",
+      "result": "PENDING"
     }
   ]
 }
