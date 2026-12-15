@@ -101718,6 +101718,23 @@
       "technical_analysis": "Price is perched near the 24‑hour high, suggesting short‑side pressure. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 3% today, and the broader market is broadly negative with 84.7% red",
       "result": "PENDING"
+    },
+    {
+      "id": 5984,
+      "created_at": "2026-12-15T15:10:58.221583+00:00",
+      "symbol": "TAOUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Continuation Pattern Confirmed on $TAO Chart Structure",
+      "entry_low": 146.9,
+      "entry_high": 147.3,
+      "stop_loss": 152.984,
+      "take_profit": 135.332,
+      "support": 142.8,
+      "resistance": 146.4,
+      "news_line": "",
+      "technical_analysis": "RSI is neutral at 50, while Stochastic K (61) is under D (76), a bearish cross. The pair is trading above the 1‑hour resistance (146.4), supporting a short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is in a bearish trend on both 4H and 1D frames, with a 4.4% 24‑hour decline and a broadly negative market",
+      "result": "PENDING"
     }
   ]
 }
