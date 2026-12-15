@@ -101667,6 +101667,23 @@
       "technical_analysis": "MACD is bullish with a positive histogram and the signal line below the MACD line. ADX at 34 confirms a strong trend. Price sits above EMA9, EMA21, EMA50 and EMA200, indicating upward bias. While RSI and Stochastic show overbought conditions, the prevailing momentum favors a long move toward the 0.2181 resistance.",
       "market_context": "BTC is in a bearish trend on both 4‑hour and daily frames, and the broader market is broadly negative, yet FRAXUSDT shows",
       "result": "PENDING"
+    },
+    {
+      "id": 5981,
+      "created_at": "2026-12-15T13:21:02.433447+00:00",
+      "symbol": "DOGEUSDT",
+      "direction": "LONG",
+      "title": "$DOGE Prepares for Parabolic Phase: Key Technical Trigger Met",
+      "entry_low": 0.04563,
+      "entry_high": 0.04572,
+      "stop_loss": 0.044,
+      "take_profit": 0.049025,
+      "support": 0.0451,
+      "resistance": 0.04717,
+      "news_line": "",
+      "technical_analysis": "MACD line (+‑0.000600) is above its signal, and the histogram is positive. Stochastic K at 84 shows overbought momentum, and ADX at 45 confirms a strong trend. The indicators collectively favor a near‑term long stance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2 % over 24 h, and the broader market is broadly negative",
+      "result": "PENDING"
     }
   ]
 }
