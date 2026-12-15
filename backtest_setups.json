@@ -101463,6 +101463,23 @@
       "technical_analysis": "MACD histogram is positive and the MACD line sits above its signal, indicating bullish momentum. RSI at 66.5 and ADX above 50 confirm a strong upward trend. Price is trading above the EMA9, EMA21 and EMA50, with support at 0.000643 and resistance near 0.000757. Stochastic sits in the mid‑range, showing no overbought pressure, while volume remains solid.",
       "market_context": "BTC is bearish on 4H and 1D timeframes, down about 5.5% in 24h, and the overall crypto market is broadly negative with",
       "result": "PENDING"
+    },
+    {
+      "id": 5969,
+      "created_at": "2026-12-15T05:21:06.892144+00:00",
+      "symbol": "MEMEUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $MEME Higher Timeframes",
+      "entry_low": 0.00036,
+      "entry_high": 0.00037,
+      "stop_loss": 0.000347,
+      "take_profit": 0.000401,
+      "support": 0.00034,
+      "resistance": 0.000455,
+      "news_line": "",
+      "technical_analysis": "RSI at 64 and a bullish MACD histogram show upward momentum. Price sits above the EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. ADX above 45 indicates the trend is solid, while a 25% bid‑side order‑book imbalance adds buying pressure. The pair respects the 0.00034‑0.000455 swing range. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is in a bearish 4H and 1D trend, down 5.57% over 24h, and the broader market is broadly negative with 87%",
+      "result": "PENDING"
     }
   ]
 }
