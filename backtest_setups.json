@@ -101650,6 +101650,23 @@
       "technical_analysis": "All key indicators point down. RSI at 39 is below 40, MACD histogram stays negative, and the MACD line sits under its signal. Price sits under the short‑term EMAs (9, 21, 50) while above the 200‑EMA, showing a pullback. Stochastic K/D are under 40 and order‑book imbalance is –32 %, confirming sell pressure near the 0.03492 resistance.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.7 % over 24 h, and the broader market is 84 %",
       "result": "PENDING"
+    },
+    {
+      "id": 5980,
+      "created_at": "2026-12-15T12:51:06.094402+00:00",
+      "symbol": "FRAXUSDT",
+      "direction": "LONG",
+      "title": "$FRAX Volume Expansion Signals High Conviction Upward Move",
+      "entry_low": 0.188,
+      "entry_high": 0.194,
+      "stop_loss": 0.1815,
+      "take_profit": 0.21,
+      "support": 0.1687,
+      "resistance": 0.2181,
+      "news_line": "",
+      "technical_analysis": "MACD is bullish with a positive histogram and the signal line below the MACD line. ADX at 34 confirms a strong trend. Price sits above EMA9, EMA21, EMA50 and EMA200, indicating upward bias. While RSI and Stochastic show overbought conditions, the prevailing momentum favors a long move toward the 0.2181 resistance.",
+      "market_context": "BTC is in a bearish trend on both 4‑hour and daily frames, and the broader market is broadly negative, yet FRAXUSDT shows",
+      "result": "PENDING"
     }
   ]
 }
