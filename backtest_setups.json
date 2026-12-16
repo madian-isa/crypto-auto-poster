@@ -102024,6 +102024,23 @@
       "technical_analysis": "RSI at 53.7 shows neutral momentum, ADX 37 confirms a strong trend, and order‑book imbalance favors bids. Stochastic rising from oversold and a narrow bullish range suggest upside bias overall potential. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is bearish on both 4H and 1D timeframes, while the broader crypto market shows a broadly positive breadth with about 69%",
       "result": "PENDING"
+    },
+    {
+      "id": 6002,
+      "created_at": "2026-12-16T04:31:12.757408+00:00",
+      "symbol": "PNUTUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Continuation Pattern Confirmed on $PNUT Chart Structure",
+      "entry_low": 0.0134,
+      "entry_high": 0.0135,
+      "stop_loss": 0.01397,
+      "take_profit": 0.01241,
+      "support": 0.0128,
+      "resistance": 0.0156,
+      "news_line": "",
+      "technical_analysis": "The MACD sits below its signal with a negative histogram, and price is under the 9‑, 21‑, 50‑ and 200‑EMA, confirming down‑trend pressure. ADX at 57 shows the trend is strong. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is up 0.7% on the day, keeping a bullish tone while the broader market shows a 69.5% green breadth, offering a",
+      "result": "PENDING"
     }
   ]
 }
