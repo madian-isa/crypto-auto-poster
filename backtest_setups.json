@@ -102330,6 +102330,23 @@
       "technical_analysis": "MSTR is sitting at the 1‑hour swing low of 51.81. Rising volume and a 24 % bid‑side order‑book imbalance add buying pressure, favoring a bounce toward the 56.3 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, down about 4.6 % with broad market negativity (67 % red).",
       "result": "PENDING"
+    },
+    {
+      "id": 6020,
+      "created_at": "2026-12-16T17:01:20.217325+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "SHORT",
+      "title": "Overbought Indicators Signal Impending Correction for $SOL",
+      "entry_low": 53.86,
+      "entry_high": 55.6,
+      "stop_loss": 57.55,
+      "take_profit": 49.09,
+      "support": 53.28,
+      "resistance": 55.6,
+      "news_line": "",
+      "technical_analysis": "All key indicators point bearish. Price sits below EMA9‑200, MACD line is under its signal with a negative histogram, and ADX at 32 confirms a strong downtrend. RSI and Stochastic are oversold but the dominant trend remains lower. Immediate resistance sits at 55.6, with support around 53.3 on the chart.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, and the overall market breadth is broadly negative.",
+      "result": "PENDING"
     }
   ]
 }
