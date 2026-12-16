@@ -102449,6 +102449,23 @@
       "technical_analysis": "MACD sits below its signal with a -0.30 histogram, signaling bearish momentum. Price rests above the short EMA9 but remains under EMA50 and EMA200, confirming a longer‑term downtrend. RSI at 48 hovers just below neutral, while ADX at 28 shows a moderate trend. The pair is testing the 1‑hour resistance around 430, with support near 423.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 3.8% in 24 h, and overall market breadth is broadly negative with",
       "result": "PENDING"
+    },
+    {
+      "id": 6027,
+      "created_at": "2026-12-16T21:21:03.109327+00:00",
+      "symbol": "SENTUSDT",
+      "direction": "SHORT",
+      "title": "$SENT Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.0255,
+      "entry_high": 0.0256,
+      "stop_loss": 0.0265,
+      "take_profit": 0.02365,
+      "support": 0.0226,
+      "resistance": 0.02566,
+      "news_line": "",
+      "technical_analysis": "Sentiment shows overbought pressure: RSI at 71.9, Stochastic K near 98, and price hugging the upper Bollinger band. While the 9‑EMA sits above longer EMAs, the weak ADX (17) and proximity to the 1‑hour resistance of 0.02566 suggest a near‑term pullback. Indicators collectively favor a short outlook in the current session.",
+      "market_context": "BTC is bearish on both 4‑hour and daily charts, trading around $43,800 and down about 3% over 24 hours.",
+      "result": "PENDING"
     }
   ]
 }
