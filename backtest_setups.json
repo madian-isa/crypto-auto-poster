@@ -102670,6 +102670,23 @@
       "technical_analysis": "MACD is bullish (line above signal, positive histogram) and price sits above the 9, 21, 50 and 200 EMA series, confirming upward momentum. ADX at 44 indicates a strong trend. Despite RSI and Stochastic overbought readings, the EMA and MACD alignment keep bias long toward the 17.69 resistance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is in a bullish 24‑hour move while the broader market shows a 77% green breadth, providing a generally supportive backdrop for",
       "result": "PENDING"
+    },
+    {
+      "id": 6040,
+      "created_at": "2026-12-17T06:31:15.070121+00:00",
+      "symbol": "SENTUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $SENT Prepares for Next Wave Up",
+      "entry_low": 0.02635,
+      "entry_high": 0.02645,
+      "stop_loss": 0.02545,
+      "take_profit": 0.0283,
+      "support": 0.0226,
+      "resistance": 0.02823,
+      "news_line": "",
+      "technical_analysis": "Price sits at 0.0264, comfortably above EMA9 (0.02664) and EMA21 (0.02561), with EMA50 and EMA200 also below, confirming an uptrend. MACD histogram is positive (0.00011) and ADX at 35.6 shows strong momentum. RSI 66.8 and Stochastic ~71 indicate bullish pressure, while order‑book imbalance favors bids. Current resistance lies near 0.0282, offering upside potential.",
+      "market_context": "BTC shows a 1.3% 24‑hour rise, yet on 4‑hour and daily charts it remains in a bearish EMA crossover. Overall market breadth",
+      "result": "PENDING"
     }
   ]
 }
