@@ -102721,6 +102721,23 @@
       "technical_analysis": "ZEC is trading just below the 1‑hour resistance at 662.9. Order‑book shows a 33 % bid imbalance supporting buying pressure. Although RSI 69 and Stoch ≈ 90 signal overbought conditions, the overall indicators favor a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC rose 1.8% in 24 h and the market breadth is 76% green, suggesting a broadly positive environment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6043,
+      "created_at": "2026-12-17T08:01:17.814144+00:00",
+      "symbol": "SNDKBUSDT",
+      "direction": "LONG",
+      "title": "Bullish Divergence Flashed on $SNDKB Daily Chart Structure",
+      "entry_low": 94.0,
+      "entry_high": 94.2,
+      "stop_loss": 90.336,
+      "take_profit": 101.628,
+      "support": 93.6,
+      "resistance": 94.7,
+      "news_line": "",
+      "technical_analysis": "EMA9 (93.62) sits above EMA21 (91.56) and EMA50 (88.99), confirming a bullish trend. MACD line (2.24) exceeds its signal (2.16) with a positive histogram, adding upward momentum. ADX at 47.5 signals a strong trend. RSI is 73.5, indicating overbought but not yet exhausted. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is up 1.28% on the day, showing bullish momentum, while the broader market is broadly positive with 76% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
