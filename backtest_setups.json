@@ -102619,6 +102619,23 @@
       "technical_analysis": "Price sits above the 9, 21, 50 and 200 EMA, confirming a clear uptrend. MACD line (0.00678) stays above its signal (0.00436) with a positive histogram, while ADX at 31 shows strong momentum. RSI at 69.5 and Stochastic near 100 signal overbought conditions but do not yet negate bullish bias.",
       "market_context": "BTC is modestly higher (+0.09%) in a broadly positive market where 64% of assets are green, supporting overall risk‑on sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6037,
+      "created_at": "2026-12-17T05:10:49.749197+00:00",
+      "symbol": "BARDUSDT",
+      "direction": "LONG",
+      "title": "High R-Multiple Long Trade Setup Forming on $BARD",
+      "entry_low": 0.078,
+      "entry_high": 0.08,
+      "stop_loss": 0.0752,
+      "take_profit": 0.0866,
+      "support": 0.078,
+      "resistance": 0.0818,
+      "news_line": "",
+      "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. ADX at 55 shows a strong trend, while Stochastic K (51) sits above its D line (22) indicating bullish momentum. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a bearish 4H and 1D trend, while the broader market shows a broadly positive breadth.",
+      "result": "PENDING"
     }
   ]
 }
