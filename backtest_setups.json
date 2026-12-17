@@ -102704,6 +102704,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21 and EMA50, while MACD line remains under its signal, producing a negative histogram. RSI is near neutral at 46 and stochastic is deep in oversold territory, but the order‑book shows a 13% ask‑side imbalance. These factors point to short‑term downward pressure toward the 0.04038 support.",
       "market_context": "BTC is up 2.5% in 24 h, but the overall market breadth remains broadly positive, with 82% of coins green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6042,
+      "created_at": "2026-12-17T07:51:01.371213+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "LONG",
+      "title": "$ZEC Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 658.4,
+      "entry_high": 661.0,
+      "stop_loss": 633.312,
+      "take_profit": 712.476,
+      "support": 649.85,
+      "resistance": 662.87,
+      "news_line": "",
+      "technical_analysis": "ZEC is trading just below the 1‑hour resistance at 662.9. Order‑book shows a 33 % bid imbalance supporting buying pressure. Although RSI 69 and Stoch ≈ 90 signal overbought conditions, the overall indicators favor a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC rose 1.8% in 24 h and the market breadth is 76% green, suggesting a broadly positive environment.",
+      "result": "PENDING"
     }
   ]
 }
