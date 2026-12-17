@@ -102942,6 +102942,23 @@
       "technical_analysis": "MACD shows a positive histogram (+6.9e‑05) confirming bullish momentum, and price sits above the 9, 21, 50 and 200 EMA chain, indicating an uptrend. RSI at 79 and Stochastic K at 93 signal overbought conditions, but the strong EMA alignment keeps the bias to the upside. Volume surged 208% in the last hour, adding further weight to the move.",
       "market_context": "BTC is up 6.6% on the day, keeping the broader market broadly positive with 94% of assets in green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6056,
+      "created_at": "2026-12-17T19:01:11.486664+00:00",
+      "symbol": "NMRUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $NMR Continue Its Breakout?",
+      "entry_low": 8.81,
+      "entry_high": 8.84,
+      "stop_loss": 8.5,
+      "take_profit": 9.475,
+      "support": 7.37,
+      "resistance": 8.98,
+      "news_line": "",
+      "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. MACD line remains above its signal with a positive histogram, while ADX at 52 signals a strong trend. Order‑book shows a 0.67 bid‑side imbalance. Despite RSI 74 indicating overbought, the confluence points to bullish pressure near the 8.98 resistance.",
+      "market_context": "BTC is up 6.4% and the market breadth is 94.6% green, indicating broadly positive sentiment.",
+      "result": "PENDING"
     }
   ]
 }
