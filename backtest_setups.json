@@ -102993,6 +102993,23 @@
       "technical_analysis": "MMT is trading above its EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. MACD sits above its signal with a positive histogram, while ADX at 61 signals a very strong trend. Volume is up 52 % and the order book shows a slight bid‑side bias. Momentum indicators favor a continued rise.",
       "market_context": "BTC is bullish, up 5.49 % on the day, and the overall market is broadly positive with 94.8 % green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6059,
+      "created_at": "2026-12-17T21:11:00.948900+00:00",
+      "symbol": "PROMUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Divergence Spotted on $PROM: Downside Targets Ahead",
+      "entry_low": 4.3,
+      "entry_high": 4.38,
+      "stop_loss": 4.55,
+      "take_profit": 3.92,
+      "support": 3.643,
+      "resistance": 4.381,
+      "news_line": "",
+      "technical_analysis": "PROM is trading well below the EMA9, EMA21, EMA50 and EMA200, confirming a bearish trend. MACD sits under its signal line and the histogram is negative, while ADX above 35 signals strong momentum. Although RSI and Stochastic are oversold, the dominant trend cues favor a short bias. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "Bitcoin is up about 5% and the broader market shows a bullish bias, with 94% of assets green, but PROM's own indicators",
+      "result": "PENDING"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "count": 29,
+  "count": 30,
   "posted_symbols_today": [
     "SOXLBUSDT",
     "SOXSBUSDT",
@@ -30,6 +30,7 @@
     "MONUSDT",
     "NMRUSDT",
     "LINKUSDT",
-    "MMTUSDT"
+    "MMTUSDT",
+    "PROMUSDT"
   ]
 }
