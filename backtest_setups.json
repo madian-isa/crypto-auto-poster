@@ -103010,6 +103010,23 @@
       "technical_analysis": "PROM is trading well below the EMA9, EMA21, EMA50 and EMA200, confirming a bearish trend. MACD sits under its signal line and the histogram is negative, while ADX above 35 signals strong momentum. Although RSI and Stochastic are oversold, the dominant trend cues favor a short bias. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "Bitcoin is up about 5% and the broader market shows a bullish bias, with 94% of assets green, but PROM's own indicators",
       "result": "PENDING"
+    },
+    {
+      "id": 6060,
+      "created_at": "2026-12-17T22:31:09.668163+00:00",
+      "symbol": "SKYUSDT",
+      "direction": "LONG",
+      "title": "Buyers Defend Key Demand Zone: $SKY Ready for Extension",
+      "entry_low": 0.0468,
+      "entry_high": 0.0472,
+      "stop_loss": 0.04535,
+      "take_profit": 0.0503,
+      "support": 0.04306,
+      "resistance": 0.04979,
+      "news_line": "",
+      "technical_analysis": "SKY is trading above all key EMAs, with MACD histogram still positive and ADX above 40 confirming a strong trend. Order‑book shows a 27% bid‑side imbalance, reinforcing upward pressure. Despite an RSI of 85 indicating overbought conditions, momentum remains bullish toward the 0.04979 resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is up 3.4% on the day and the broader market is broadly positive, with 93% of coins showing gains, supporting the",
+      "result": "PENDING"
     }
   ]
 }
