@@ -102738,6 +102738,23 @@
       "technical_analysis": "EMA9 (93.62) sits above EMA21 (91.56) and EMA50 (88.99), confirming a bullish trend. MACD line (2.24) exceeds its signal (2.16) with a positive histogram, adding upward momentum. ADX at 47.5 signals a strong trend. RSI is 73.5, indicating overbought but not yet exhausted. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 1.28% on the day, showing bullish momentum, while the broader market is broadly positive with 76% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6044,
+      "created_at": "2026-12-17T09:01:12.406049+00:00",
+      "symbol": "MOVRUSDT",
+      "direction": "LONG",
+      "title": "$MOVR Higher Low Structure Confirmed: Long Entry Level Reached",
+      "entry_low": 0.215,
+      "entry_high": 0.217,
+      "stop_loss": 0.20304,
+      "take_profit": 0.24192,
+      "support": 0.202,
+      "resistance": 0.23,
+      "news_line": "",
+      "technical_analysis": "Indicators collectively favor a bullish bias. The 4‑hour swing low at 0.202 offers a clear support floor, while the order‑book shows modest bid pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC remains in a 4‑hour bearish pattern despite a 1‑day bullish tilt, while the broader market shows 82.6% green sentiment.",
+      "result": "PENDING"
     }
   ]
 }
