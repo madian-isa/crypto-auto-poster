@@ -1,12 +1,13 @@
 {
   "date": "2026-12-18",
-  "count": 6,
+  "count": 7,
   "posted_symbols_today": [
     "INITUSDT",
     "NOTUSDT",
     "WLDUSDT",
     "EGLDUSDT",
     "MMTUSDT",
-    "FRAXUSDT"
+    "FRAXUSDT",
+    "MOVRUSDT"
   ]
 }
