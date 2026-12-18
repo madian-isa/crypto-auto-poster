@@ -103299,6 +103299,23 @@
       "technical_analysis": "Price sits above all key EMAs (9,21,50,200) and the MACD line sits over its signal with a positive histogram, indicating bullish momentum. ADX at 42 confirms a strong trend. RSI and Stochastic are in overbought territory, but volume is up 434 % and order‑book shows buying pressure. Resistance lies near 1.674e‑05, support around 1.519e‑05.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 0.5 % over 24 h, while the broader market breadth remains positive",
       "result": "PENDING"
+    },
+    {
+      "id": 6077,
+      "created_at": "2026-12-18T08:51:14.822838+00:00",
+      "symbol": "SOXLBUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $SOXLB as Volume Spikes Upward",
+      "entry_low": 40.85,
+      "entry_high": 41.35,
+      "stop_loss": 39.6,
+      "take_profit": 44.1,
+      "support": 40.85,
+      "resistance": 42.85,
+      "news_line": "",
+      "technical_analysis": "EMA9 sits just above price while EMA21, EMA50 and EMA200 are all lower, confirming an up‑trend. ADX at 34 shows a strong directional bias. Stochastic K at 17 signals oversold conditions, and RSI near 54 supports modest buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC remains bearish on the 4h and daily charts, down 0.86% over 24h, while overall market breadth is broadly positive with 73.7%",
+      "result": "PENDING"
     }
   ]
 }
