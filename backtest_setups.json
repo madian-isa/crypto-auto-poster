@@ -103537,6 +103537,23 @@
       "technical_analysis": "XRP sits just above short‑term EMAs (9,21,50) but remains under the 200‑EMA, indicating bearish longer‑term bias. MACD histogram is negative and the order‑book shows a 25 % ask‑side imbalance. Stochastic is high yet turning down, while ADX at 19 signals a weak trend. Momentum favors a short move toward the 0.7596 support.",
       "market_context": "BTC is in a bearish daily trend and mixed 4‑hour trend, down 2 % over 24 h. Overall market breadth is slightly",
       "result": "PENDING"
+    },
+    {
+      "id": 6091,
+      "created_at": "2026-12-18T18:01:12.269014+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Accelerates as $ZEC Liquidity Sweep Completes",
+      "entry_low": 664.2,
+      "entry_high": 666.5,
+      "stop_loss": 641.2,
+      "take_profit": 713.65,
+      "support": 656.6,
+      "resistance": 668.17,
+      "news_line": "",
+      "technical_analysis": "RSI at 60 and Stochastic K/D in the high‑70s show bullish momentum. Order‑book shows an 11.8 % bid‑side imbalance and volume is up 47 %. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is down 1.35 % on the 24h chart, showing a bearish trend, while overall market breadth is mixed (50.4 % green",
+      "result": "PENDING"
     }
   ]
 }
