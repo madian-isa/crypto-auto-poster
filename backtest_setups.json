@@ -103316,6 +103316,23 @@
       "technical_analysis": "EMA9 sits just above price while EMA21, EMA50 and EMA200 are all lower, confirming an up‑trend. ADX at 34 shows a strong directional bias. Stochastic K at 17 signals oversold conditions, and RSI near 54 supports modest buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC remains bearish on the 4h and daily charts, down 0.86% over 24h, while overall market breadth is broadly positive with 73.7%",
       "result": "PENDING"
+    },
+    {
+      "id": 6078,
+      "created_at": "2026-12-18T09:41:13.546963+00:00",
+      "symbol": "TRUMPUSDT",
+      "direction": "LONG",
+      "title": "Spot Inflows Surge for $TRUMP as Futures Open Interest Rises",
+      "entry_low": 0.754,
+      "entry_high": 0.758,
+      "stop_loss": 0.72576,
+      "take_profit": 0.81648,
+      "support": 0.756,
+      "resistance": 0.804,
+      "news_line": "",
+      "technical_analysis": "RSI at 31.5 and Stochastic K at 5.3 place TRUMPUSDT in oversold territory, while the order book shows a 13% bid‑side imbalance, hinting at buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC remains in a bearish 4H and daily trend, down 0.85% on the day, while overall market breadth stays broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
