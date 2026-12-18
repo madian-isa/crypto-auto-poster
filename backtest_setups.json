@@ -103418,6 +103418,23 @@
       "technical_analysis": "Indicators point to bearish pressure. RSI sits at 39.8 and Stochastic K below 10, signaling oversold conditions while MACD remains deep in negative territory. Price is under the 9‑, 21‑ and 50‑EMA, and the order book shows a 10% sell‑side imbalance. The next hurdle is the 44,435 resistance, with 43,411 support below.",
       "market_context": "BTC fell 3.3% in 24 h, the market is 56 % red and breadth is mixed, reinforcing the down‑trend bias.",
       "result": "PENDING"
+    },
+    {
+      "id": 6084,
+      "created_at": "2026-12-18T14:41:17.333086+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "SHORT",
+      "title": "Panic Selling Risk Increases as $SOL Tests Critical Floor",
+      "entry_low": 55.3,
+      "entry_high": 55.54,
+      "stop_loss": 57.5,
+      "take_profit": 51.26,
+      "support": 55.14,
+      "resistance": 55.54,
+      "news_line": "",
+      "technical_analysis": "All major EMAs sit above the 54.86 price, confirming a downtrend. MACD is below its signal with a negative histogram, while ADX at 35 signals a strong trend. RSI at 37 and Stochastic K below 10 indicate oversold conditions but still align with bearish momentum. The pair respects the 55.14‑55.54 swing range.",
+      "market_context": "Bitcoin remains in a bearish 4‑hour and daily trend, down 1.7% on the day. Overall crypto market breadth is mixed, with a",
+      "result": "PENDING"
     }
   ]
 }
