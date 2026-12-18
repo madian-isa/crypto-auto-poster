@@ -103656,6 +103656,23 @@
       "technical_analysis": "MACD is bullish (line above signal, positive histogram) and price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming an uptrend. ADX at 28.7 signals a strong trend, while order‑book imbalance shows 30% more bids than asks and volume surged 216%. Momentum remains firmly to the upside. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is modestly bullish (+0.25%) and the broader market breadth is positive, supporting risk‑on sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6098,
+      "created_at": "2026-12-18T22:41:24.680807+00:00",
+      "symbol": "HYPEUSDT",
+      "direction": "LONG",
+      "title": "Technical Signals Turn Positive as Market Momentum Builds",
+      "entry_low": 66.18,
+      "entry_high": 66.34,
+      "stop_loss": 63.6096,
+      "take_profit": 71.5608,
+      "support": 64.96,
+      "resistance": 66.57,
+      "news_line": "",
+      "technical_analysis": "MACD is firmly bullish (line 0.43 above signal 0.14, histogram +0.29) and price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming upward bias. RSI at 65 and ADX 22 indicate solid momentum, while the 1‑hour range holds support at 64.96 and resistance near 66.57. Indicators collectively overall favor a long stance.",
+      "market_context": "BTC shows a mixed 4‑hour trend but remains bullish on the day, while overall market breadth is broadly positive with 64.4% of",
+      "result": "PENDING"
     }
   ]
 }
