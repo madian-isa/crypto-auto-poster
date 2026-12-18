@@ -103078,6 +103078,23 @@
       "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. MACD line is above its signal with a positive histogram, while ADX at 50 signals a powerful trend. Order‑book shows a 13% bid‑side imbalance, reinforcing bullish pressure despite an overbought RSI. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 1.8% in 24h, adding bullish bias, and the overall market is broadly positive with 92.5% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6064,
+      "created_at": "2026-12-18T01:01:17.036355+00:00",
+      "symbol": "NOTUSDT",
+      "direction": "SHORT",
+      "title": "$NOT Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 0.000332,
+      "entry_high": 0.000334,
+      "stop_loss": 0.000345,
+      "take_profit": 0.000309,
+      "support": 0.000313,
+      "resistance": 0.000334,
+      "news_line": "",
+      "technical_analysis": "MACD shows a negative histogram and the line sits below its signal, indicating bearish momentum. Price is under the EMA9 (0.000321) and EMA21 (0.000321) while still above longer EMAs, adding short‑term pressure. Stochastic K at 23 signals oversold conditions, but ADX 28 confirms a moderate trend. Combined, the indicators favor a short bias near the 0.000334 resistance.",
+      "market_context": "BTC is up 1.8% today and the broader market is broadly positive, with about 92% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
