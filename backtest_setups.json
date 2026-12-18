@@ -103673,6 +103673,23 @@
       "technical_analysis": "MACD is firmly bullish (line 0.43 above signal 0.14, histogram +0.29) and price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming upward bias. RSI at 65 and ADX 22 indicate solid momentum, while the 1‑hour range holds support at 64.96 and resistance near 66.57. Indicators collectively overall favor a long stance.",
       "market_context": "BTC shows a mixed 4‑hour trend but remains bullish on the day, while overall market breadth is broadly positive with 64.4% of",
       "result": "PENDING"
+    },
+    {
+      "id": 6099,
+      "created_at": "2026-12-18T23:21:08.861219+00:00",
+      "symbol": "VIRTUALUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Accelerates as $VIRTUAL Liquidity Sweep Completes",
+      "entry_low": 0.3055,
+      "entry_high": 0.3075,
+      "stop_loss": 0.29424,
+      "take_profit": 0.33102,
+      "support": 0.2684,
+      "resistance": 0.3171,
+      "news_line": "",
+      "technical_analysis": "Price sits above the EMA9‑200 cluster, confirming a strong uptrend. MACD histogram remains positive and the signal line lags, adding bullish momentum. ADX at 39 signals a vigorous trend. Although RSI (88) and Stochastic (91) show overbought conditions, the pair remains near the upper Bollinger band, suggesting further upside toward the 0.3171 resistance.",
+      "market_context": "BTC shows a bullish 24‑hour move while the 4‑hour trend is mixed; overall market breadth is broadly positive.",
+      "result": "PENDING"
     }
   ]
 }

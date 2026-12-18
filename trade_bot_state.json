@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "count": 36,
+  "count": 37,
   "posted_symbols_today": [
     "INITUSDT",
     "NOTUSDT",
@@ -37,6 +37,7 @@
     "ALLOUSDT",
     "ANTBUSDT",
     "UNIUSDT",
-    "HYPEUSDT"
+    "HYPEUSDT",
+    "VIRTUALUSDT"
   ]
 }
