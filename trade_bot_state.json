@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "count": 23,
+  "count": 24,
   "posted_symbols_today": [
     "INITUSDT",
     "NOTUSDT",
@@ -24,6 +24,7 @@
     "EIGENUSDT",
     "BTCUSDT",
     "SOLUSDT",
-    "SNXXBUSDT"
+    "SNXXBUSDT",
+    "SNDKBUSDT"
   ]
 }
