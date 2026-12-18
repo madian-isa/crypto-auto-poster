@@ -103401,6 +103401,23 @@
       "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, showing clear bullish alignment. RSI at 65.6 and ADX above 50 confirm strong upward momentum. The pair respects the 0.0739 support and eyes the 0.0764 resistance in the current market. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bearish trend on both 4H and 1D charts, down 2.9% over 24 h. Overall market breadth is mixed",
       "result": "PENDING"
+    },
+    {
+      "id": 6083,
+      "created_at": "2026-12-18T13:41:02.417061+00:00",
+      "symbol": "BTCUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Divergence Spotted on $BTC: Downside Targets Ahead",
+      "entry_low": 44380.0,
+      "entry_high": 44435.0,
+      "stop_loss": 46183.8,
+      "take_profit": 40854.9,
+      "support": 43411.0,
+      "resistance": 44435.99,
+      "news_line": "",
+      "technical_analysis": "Indicators point to bearish pressure. RSI sits at 39.8 and Stochastic K below 10, signaling oversold conditions while MACD remains deep in negative territory. Price is under the 9‑, 21‑ and 50‑EMA, and the order book shows a 10% sell‑side imbalance. The next hurdle is the 44,435 resistance, with 43,411 support below.",
+      "market_context": "BTC fell 3.3% in 24 h, the market is 56 % red and breadth is mixed, reinforcing the down‑trend bias.",
+      "result": "PENDING"
     }
   ]
 }
