@@ -103520,6 +103520,23 @@
       "technical_analysis": "Price is above all EMAs, RSI 58 and a 20% bid‑side order‑book imbalance point to bullish pressure. The 1‑hour/4‑hour swing shows support at 0.429 and resistance near 0.444, framing the next move. Volume surged 35% over 24h, confirming activity. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bearish daily trend while the 4‑hour picture is mixed. Overall market shows 56.4% green assets versus 43.6% red",
       "result": "PENDING"
+    },
+    {
+      "id": 6090,
+      "created_at": "2026-12-18T17:31:16.673412+00:00",
+      "symbol": "XRPUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Continuation Pattern Confirmed on $XRP Chart Structure",
+      "entry_low": 0.7655,
+      "entry_high": 0.7665,
+      "stop_loss": 0.79664,
+      "take_profit": 0.70472,
+      "support": 0.7596,
+      "resistance": 0.7641,
+      "news_line": "",
+      "technical_analysis": "XRP sits just above short‑term EMAs (9,21,50) but remains under the 200‑EMA, indicating bearish longer‑term bias. MACD histogram is negative and the order‑book shows a 25 % ask‑side imbalance. Stochastic is high yet turning down, while ADX at 19 signals a weak trend. Momentum favors a short move toward the 0.7596 support.",
+      "market_context": "BTC is in a bearish daily trend and mixed 4‑hour trend, down 2 % over 24 h. Overall market breadth is slightly",
+      "result": "PENDING"
     }
   ]
 }
