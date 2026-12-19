@@ -104166,6 +104166,23 @@
       "technical_analysis": "MACD shows a bearish crossover with the line below the signal and a negative histogram. Stochastic K (39.6) sits under its D line (51.9), indicating down pressure. ADX at 42 confirms a strong trend, while order‑book imbalance of –9.2 % favors sellers. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "Bitcoin is up 1.8 % in 24 h, keeping the broader market broadly positive with 61.7 % green assets, which supports the",
       "result": "PENDING"
+    },
+    {
+      "id": 6128,
+      "created_at": "2026-12-19T18:51:00.789398+00:00",
+      "symbol": "GNOUSDT",
+      "direction": "LONG",
+      "title": "$GNO Breakout Confirmation: Bulls Target Next Supply Zone",
+      "entry_low": 80.0,
+      "entry_high": 80.4,
+      "stop_loss": 76.992,
+      "take_profit": 86.616,
+      "support": 77.58,
+      "resistance": 84.72,
+      "news_line": "",
+      "technical_analysis": "The MACD histogram is strongly positive (+1.47) and the MACD line sits well above its signal, while EMA9, EMA21 and EMA50 are all below the current price, confirming bullish momentum. RSI at 71.9 signals overbought but ADX at 28.8 shows a firm trend. Price respects the 77.58 support and eyes the 84.72 resistance.",
+      "market_context": "BTC shows a mixed 4‑hour trend but is bullish on the daily chart, up 2.35% with a slightly green market breadth.",
+      "result": "PENDING"
     }
   ]
 }
