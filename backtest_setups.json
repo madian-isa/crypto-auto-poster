@@ -103945,6 +103945,23 @@
       "technical_analysis": "RSI at 64 and a strong ADX of 33.8 signal solid upward momentum. Price sits above the 9‑, 21‑, 50‑ and 200‑EMA chain, confirming a bullish trend. Order‑book shows a 22% bid imbalance, and volume surged over 100%. The nearest resistance sits near 0.0539, supporting a long bias on the chart.",
       "market_context": "BTC up 5.5% in 24h, market breadth remains broadly positive with 91% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6115,
+      "created_at": "2026-12-19T10:10:54.155994+00:00",
+      "symbol": "TAOUSDT",
+      "direction": "LONG",
+      "title": "$TAO Breakout Confirmation: Bulls Target Next Supply Zone",
+      "entry_low": 177.7,
+      "entry_high": 180.0,
+      "stop_loss": 171.5,
+      "take_profit": 193.55,
+      "support": 160.7,
+      "resistance": 180.9,
+      "news_line": "",
+      "technical_analysis": "RSI at 83 and Stochastic near 97 show extreme overbought conditions, yet the MACD line (4.57) sits well above its signal (3.32) with a positive histogram, confirming bullish momentum. Price trades above the EMA9‑EMA200 cluster, and ADX at 37 signals a strong trend. The pair respects a 160.7‑180.9 swing range, favoring a long bias.",
+      "market_context": "Bitcoin is up 6.3% over 24 hours, keeping the broader market broadly positive with 91.8% green assets, supporting risk‑on sentiment for altcoins.",
+      "result": "PENDING"
     }
   ]
 }
