@@ -103775,6 +103775,23 @@
       "technical_analysis": "MARSCOIN is sitting just below the upper Bollinger band, with price above the EMA9‑EMA21‑EMA50 stack, confirming an uptrend. MACD line sits above its signal and the histogram is positive, while ADX at 45 shows a strong trend. RSI and Stochastic are in overbought territory, but momentum remains bullish overall still bullish.",
       "market_context": "BTC is up 4.97% on the day, keeping the broader market broadly positive with 86.7% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6105,
+      "created_at": "2026-12-19T04:01:09.051951+00:00",
+      "symbol": "UNIUSDT",
+      "direction": "LONG",
+      "title": "$UNI Buying Pressure Rises as Bulls Test Key Resistance",
+      "entry_low": 4.399,
+      "entry_high": 4.42,
+      "stop_loss": 4.25,
+      "take_profit": 4.7285,
+      "support": 3.981,
+      "resistance": 4.472,
+      "news_line": "",
+      "technical_analysis": "Momentum is strong: EMA9‑21‑50‑200 are all stacked bullish, MACD line sits above its signal with a positive histogram, and ADX at 41 confirms a firm trend. Order‑book shows a 24% bid imbalance. Price holds just below the 4‑hour resistance at 4.472, suggesting further upside. The 4‑hour swing low sits near 3.98, providing a clear floor if corrections arise.",
+      "market_context": "BTC is up 4.97% in 24 h, keeping the broader market broadly positive with 86.4% green assets.",
+      "result": "PENDING"
     }
   ]
 }
