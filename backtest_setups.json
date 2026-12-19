@@ -103792,6 +103792,23 @@
       "technical_analysis": "Momentum is strong: EMA9‑21‑50‑200 are all stacked bullish, MACD line sits above its signal with a positive histogram, and ADX at 41 confirms a firm trend. Order‑book shows a 24% bid imbalance. Price holds just below the 4‑hour resistance at 4.472, suggesting further upside. The 4‑hour swing low sits near 3.98, providing a clear floor if corrections arise.",
       "market_context": "BTC is up 4.97% in 24 h, keeping the broader market broadly positive with 86.4% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6106,
+      "created_at": "2026-12-19T04:11:02.033550+00:00",
+      "symbol": "MONUSDT",
+      "direction": "LONG",
+      "title": "Technical Signals Turn Positive as Market Momentum Builds",
+      "entry_low": 0.009173,
+      "entry_high": 0.009332,
+      "stop_loss": 0.00885,
+      "take_profit": 0.0100575,
+      "support": 0.008001,
+      "resistance": 0.009418,
+      "news_line": "",
+      "technical_analysis": "MON is trading at $0.00933, comfortably above its EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. RSI at 75 and Stochastic near 94 show overbought conditions, yet MACD remains positive and ADX at 39 signals solid momentum. Order‑book imbalance favors bids, and price sits just below the Bollinger upper band, supporting further upside.",
+      "market_context": "BTC up 4.96% in 24h, market broadly positive with 86.5% green assets.",
+      "result": "PENDING"
     }
   ]
 }
