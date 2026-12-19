@@ -103877,6 +103877,23 @@
       "technical_analysis": "RSI at 68.8 and Stochastic K/D around 74/76 signal strong upward momentum. MACD histogram is positive and EMA hierarchy (9‑21‑50‑200) is intact, keeping price currently above all averages. ADX 37 confirms a solid trend, while order‑book imbalance shows buying pressure. Price sits near the 4.08‑4.14 USDT range, favoring a long bias.",
       "market_context": "BTC up 4.6% in 24h, mixed 4h trend, bearish daily. Overall market broadly positive with 88.4% green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6111,
+      "created_at": "2026-12-19T07:21:10.020112+00:00",
+      "symbol": "FRAXUSDT",
+      "direction": "LONG",
+      "title": "$FRAX Outperformance Signal: Buying Momentum Beats Broader Market",
+      "entry_low": 0.2877,
+      "entry_high": 0.289,
+      "stop_loss": 0.278,
+      "take_profit": 0.30905,
+      "support": 0.2877,
+      "resistance": 0.3148,
+      "news_line": "",
+      "technical_analysis": "Stochastic K at 2.8 signals a deep oversold state, while the MACD line sits just above its signal with a small positive histogram, hinting at early bullish momentum. Price rests on the 1‑hour support of 0.2877 and stays above the 200‑EMA, with RSI near 38. These factors favor a bounce toward the 0.3148 resistance.",
+      "market_context": "BTC is up 5.1% over 24 h, and market breadth is broadly positive with 89.8% of assets green, supporting a risk‑on environment.",
+      "result": "PENDING"
     }
   ]
 }
