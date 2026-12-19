@@ -103758,6 +103758,23 @@
       "technical_analysis": "MACD shows a solid bullish histogram (+7.4) with the line well above its signal, while price sits above the EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. ADX at 35 indicates a strong trend, volume is up 91%, and the orderbook shows a 12.8% bid‑side imbalance, all pointing to upward momentum.",
       "market_context": "BTC is up 5.2% in 24 h, keeping the broader market broadly positive with 87.8% green assets, while ETH faces mixed signals",
       "result": "PENDING"
+    },
+    {
+      "id": 6104,
+      "created_at": "2026-12-19T03:21:10.480458+00:00",
+      "symbol": "MARSCOINUSDT",
+      "direction": "LONG",
+      "title": "High R-Multiple Long Trade Setup Forming on $MARSCOIN",
+      "entry_low": 0.041,
+      "entry_high": 0.042,
+      "stop_loss": 0.0395,
+      "take_profit": 0.0455,
+      "support": 0.04,
+      "resistance": 0.045,
+      "news_line": "",
+      "technical_analysis": "MARSCOIN is sitting just below the upper Bollinger band, with price above the EMA9‑EMA21‑EMA50 stack, confirming an uptrend. MACD line sits above its signal and the histogram is positive, while ADX at 45 shows a strong trend. RSI and Stochastic are in overbought territory, but momentum remains bullish overall still bullish.",
+      "market_context": "BTC is up 4.97% on the day, keeping the broader market broadly positive with 86.7% green assets.",
+      "result": "PENDING"
     }
   ]
 }
