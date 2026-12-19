@@ -104268,6 +104268,23 @@
       "technical_analysis": "VET is trading above its 9, 21, 50 and 200 EMA, confirming bullish momentum. MACD line sits above its signal with a positive histogram, while ADX above 60 signals a strong trend. RSI at 68 and Stochastic K near 80 show overbought pressure but still support upward bias. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 3.2% in 24 h, keeping a bullish tone while the overall market shows a broadly positive breadth with 72.8%",
       "result": "PENDING"
+    },
+    {
+      "id": 6134,
+      "created_at": "2026-12-19T23:31:13.967744+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "$NEAR Breaks Out of Falling Wedge Pattern: Targets Set Higher",
+      "entry_low": 2.434,
+      "entry_high": 2.436,
+      "stop_loss": 2.332,
+      "take_profit": 2.641,
+      "support": 2.332,
+      "resistance": 2.452,
+      "news_line": "",
+      "technical_analysis": "NEAR is trading above its EMA9/21/50/200 cluster, confirming an uptrend. Stochastic is overbought at 94, and price sits near the upper Bollinger band. The 1‑hour swing places resistance at 2.452 and support at 2.332, favoring a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC up 3.1% in 24h, market breadth broadly positive at 71.8% green, supporting risk‑on sentiment.",
+      "result": "PENDING"
     }
   ]
 }
