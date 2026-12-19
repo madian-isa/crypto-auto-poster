@@ -104234,6 +104234,23 @@
       "technical_analysis": "Price sits above the EMA9, EMA21, EMA50 and EMA200, showing a clear bullish alignment. RSI at 55.6 confirms mild buying pressure, while ADX above 40 signals a strong trend. The modest MACD dip is outweighed by the EMA and RSI bias, favoring upward momentum toward the 0.0817 resistance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 2.8% in the last 24 h, supporting a broadly positive market sentiment with 60% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6132,
+      "created_at": "2026-12-19T21:01:17.852629+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "Strong Rejection at Trendline Resistance: $ZEC Short Entry",
+      "entry_low": 678.8,
+      "entry_high": 679.2,
+      "stop_loss": 703.0,
+      "take_profit": 631.0,
+      "support": 676.3,
+      "resistance": 683.1,
+      "news_line": "",
+      "technical_analysis": "Short bias is supported by a bearish MACD (line below signal, negative histogram) and price sitting under the EMA200, while short‑term EMAs stay above price. RSI at 57 and Stochastic around 64 show modest upward pressure, but the dominant bearish momentum and a clear 1H resistance at 683.1 suggest downside potential.",
+      "market_context": "BTC is up 2.9% in the last 24 hours, keeping the broader market broadly positive, which adds general buying interest but does",
+      "result": "PENDING"
     }
   ]
 }
