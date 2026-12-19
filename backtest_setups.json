@@ -104132,6 +104132,23 @@
       "technical_analysis": "Momentum indicators point down: RSI at 71.9 and Stochastic K/D in the high 70s signal overbought conditions, while MACD histogram is negative. ADX above 50 confirms a strong trend. Price sits just below the 1H/4H resistance at 0.002909, with order‑book imbalance favoring sellers, suggesting short pressure. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is up 3.8% on the day, and the overall market shows a broadly positive breadth, though PUMPUSDT shows bearish signals.",
       "result": "PENDING"
+    },
+    {
+      "id": 6126,
+      "created_at": "2026-12-19T17:21:10.874519+00:00",
+      "symbol": "XRPUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Accelerates as $XRP Liquidity Sweep Completes",
+      "entry_low": 0.7973,
+      "entry_high": 0.7981,
+      "stop_loss": 0.7615,
+      "take_profit": 0.8701,
+      "support": 0.7925,
+      "resistance": 0.7947,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, confirming an upward bias. Stochastic is in the high‑70s. With support around 0.7925 and resistance near 0.7947, the setup overall favors a long potential move. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is up 3.6% on the day, keeping the broader market broadly positive with 78% of assets in green. This bullish backdrop",
+      "result": "PENDING"
     }
   ]
 }
