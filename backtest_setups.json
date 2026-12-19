@@ -104183,6 +104183,23 @@
       "technical_analysis": "The MACD histogram is strongly positive (+1.47) and the MACD line sits well above its signal, while EMA9, EMA21 and EMA50 are all below the current price, confirming bullish momentum. RSI at 71.9 signals overbought but ADX at 28.8 shows a firm trend. Price respects the 77.58 support and eyes the 84.72 resistance.",
       "market_context": "BTC shows a mixed 4‑hour trend but is bullish on the daily chart, up 2.35% with a slightly green market breadth.",
       "result": "PENDING"
+    },
+    {
+      "id": 6129,
+      "created_at": "2026-12-19T19:51:18.862224+00:00",
+      "symbol": "IQUSDT",
+      "direction": "SHORT",
+      "title": "Bears Retake Control as $IQ Fails to Hold Moving Averages",
+      "entry_low": 0.000604,
+      "entry_high": 0.000607,
+      "stop_loss": 0.000627,
+      "take_profit": 0.0005625,
+      "support": 0.000584,
+      "resistance": 0.000709,
+      "news_line": "",
+      "technical_analysis": "Short bias dominates: MACD line sits below its signal with a negative histogram, and price is under the 9‑ and 21‑period EMAs, indicating bearish momentum. ADX at 47 confirms a strong trend, while the order‑book shows a 21% ask‑side imbalance. Stochastic near 5 points suggests oversold conditions, supporting a downside move toward the 0.000584 support.",
+      "market_context": "Bitcoin is up 3.1% over the last 24 h, keeping the broader market broadly positive, with the green‑asset ratio at 62%.",
+      "result": "PENDING"
     }
   ]
 }
