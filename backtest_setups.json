@@ -103690,6 +103690,23 @@
       "technical_analysis": "Price sits above the EMA9‑200 cluster, confirming a strong uptrend. MACD histogram remains positive and the signal line lags, adding bullish momentum. ADX at 39 signals a vigorous trend. Although RSI (88) and Stochastic (91) show overbought conditions, the pair remains near the upper Bollinger band, suggesting further upside toward the 0.3171 resistance.",
       "market_context": "BTC shows a bullish 24‑hour move while the 4‑hour trend is mixed; overall market breadth is broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 6100,
+      "created_at": "2026-12-19T00:21:10.722584+00:00",
+      "symbol": "EDENUSDT",
+      "direction": "SHORT",
+      "title": "$EDEN Fails Resistance Retest: Bearish Extension Imminent",
+      "entry_low": 0.07696,
+      "entry_high": 0.07701,
+      "stop_loss": 0.07968,
+      "take_profit": 0.071595,
+      "support": 0.0765,
+      "resistance": 0.09536,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the line sits below its signal, indicating bearish momentum. EMA9 sits above price while EMA21 and EMA50 are below, showing short‑term pressure down. RSI at 55 is neutral, ADX 44 signals a strong trend. Order‑book imbalance of –17 % adds sell pressure. The price is testing the 1‑hour support at 0.0765, suggesting further downside.",
+      "market_context": "BTC is up 0.9% in the last 24 h and the overall market is broadly positive, with 73.6% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
