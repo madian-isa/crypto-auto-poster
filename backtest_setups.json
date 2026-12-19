@@ -103809,6 +103809,23 @@
       "technical_analysis": "MON is trading at $0.00933, comfortably above its EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. RSI at 75 and Stochastic near 94 show overbought conditions, yet MACD remains positive and ADX at 39 signals solid momentum. Order‑book imbalance favors bids, and price sits just below the Bollinger upper band, supporting further upside.",
       "market_context": "BTC up 4.96% in 24h, market broadly positive with 86.5% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6107,
+      "created_at": "2026-12-19T05:01:17.912310+00:00",
+      "symbol": "VIRTUALUSDT",
+      "direction": "LONG",
+      "title": "$VIRTUAL Volume Expansion Signals High Conviction Upward Move",
+      "entry_low": 0.308,
+      "entry_high": 0.312,
+      "stop_loss": 0.2972,
+      "take_profit": 0.3356,
+      "support": 0.3065,
+      "resistance": 0.3328,
+      "news_line": "",
+      "technical_analysis": "MACD line sits above its signal with a positive histogram, and ADX above 45 confirms a strong trend. Price is above EMA9/21/50/200, while volume has surged 225%. Despite RSI and Stochastic in overbought territory, bullish momentum and order‑book imbalance support a near‑term upward move toward resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is bullish with a 4.99% 24h gain, and the broader market shows a 87.5% green breadth, reinforcing the positive bias for",
+      "result": "PENDING"
     }
   ]
 }
