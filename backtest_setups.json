@@ -103911,6 +103911,23 @@
       "technical_analysis": "RSI at 62.6 and a bullish MACD histogram show strong upward momentum. EMA9, EMA21, EMA50 and EMA200 are all below price, confirming an uptrend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "Bitcoin is up 5.5% in 24h and the broader market is broadly positive, adding extra bullish backdrop for altcoins.",
       "result": "PENDING"
+    },
+    {
+      "id": 6113,
+      "created_at": "2026-12-19T08:31:11.920060+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $SOL Higher Timeframes",
+      "entry_low": 60.07,
+      "entry_high": 60.18,
+      "stop_loss": 57.95,
+      "take_profit": 64.475,
+      "support": 57.09,
+      "resistance": 60.54,
+      "news_line": "",
+      "technical_analysis": "Price sits above the EMA9, EMA21, EMA50 and EMA200, while MACD is positive and ADX above 40 confirms a strong trend. RSI and Stochastic are overbought, but momentum remains bullish. The next resistance is near 60.54 and solid support lies around 57.09. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is up 5.66% and the broader market shows 90.6% green, indicating overall bullish sentiment.",
+      "result": "PENDING"
     }
   ]
 }
