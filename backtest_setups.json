@@ -103996,6 +103996,23 @@
       "technical_analysis": "MACD shows a positive histogram (+0.0003) with the line above its signal, while the 9‑, 21‑ and 50‑EMA are stacked bullishly under price. ADX at 40.7 confirms a strong trend. Although RSI (70) and Stochastic (K 83/D 86) are in overbought territory, the momentum remains upward, supporting a long bias near the 0.03725 – 0.04051 zone.",
       "market_context": "BTC up 6.2% in 24h, market broadly positive with 91% green tickers.",
       "result": "PENDING"
+    },
+    {
+      "id": 6118,
+      "created_at": "2026-12-19T12:31:15.545125+00:00",
+      "symbol": "LISTAUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $LISTA Preparing to Surge Higher",
+      "entry_low": 0.1055,
+      "entry_high": 0.1085,
+      "stop_loss": 0.1015,
+      "take_profit": 0.118,
+      "support": 0.1057,
+      "resistance": 0.1097,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑ and 50‑EMA, with the 200‑EMA still below, confirming an uptrend. RSI at 52.5 and Stochastic K 64 indicate modest bullish momentum. ADX 30 shows a strong trend, and a 24% bid‑side order‑book imbalance supports buying pressure. The pair respects a 0.1057 support and 0.1097 resistance in the current market.",
+      "market_context": "BTC is bullish, up 6% in the last 24 hours, and the overall market breadth is broadly positive with 90% of assets",
+      "result": "PENDING"
     }
   ]
 }
