@@ -104880,6 +104880,23 @@
       "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, while EMA9, EMA21 and EMA50 are all above the current price. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is bearish on the daily chart, down 1.7%, and the overall market is broadly negative with 89.5% of assets in the",
       "result": "PENDING"
+    },
+    {
+      "id": 6170,
+      "created_at": "2026-12-20T22:11:12.298844+00:00",
+      "symbol": "PEPEUSDT",
+      "direction": "LONG",
+      "title": "$PEPE Liquidation Squeeze: Bears Trapped Near Critical Resistance",
+      "entry_low": 4.01e-06,
+      "entry_high": 4.02e-06,
+      "stop_loss": 3.85e-06,
+      "take_profit": 4.34e-06,
+      "support": 4.01e-06,
+      "resistance": 4.09e-06,
+      "news_line": "",
+      "technical_analysis": "RSI at 40 and volume up 23 % support the upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is down 1.53% over 24 h in a bearish trend, while market breadth is broadly negative with 89.4% of assets red.",
+      "result": "PENDING"
     }
   ]
 }
