@@ -104472,6 +104472,23 @@
       "technical_analysis": "Price sits below all key EMAs (9,21,50,200), confirming bearish bias. MACD line remains under its signal with a negative histogram, reinforcing downside momentum. RSI at 43 signals modest weakness, while the stochastic K near 20 suggests oversold conditions but not enough to offset the prevailing bearish alignment. The next resistance sits near 0.0762, with support around 0.0710.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 0.8% with the broader market showing 81.7% red. Negative breadth adds pressure",
       "result": "PENDING"
+    },
+    {
+      "id": 6146,
+      "created_at": "2026-12-20T07:10:59.442822+00:00",
+      "symbol": "EGLDUSDT",
+      "direction": "LONG",
+      "title": "$EGLD Volume Expansion Signals High Conviction Upward Move",
+      "entry_low": 2.81,
+      "entry_high": 2.86,
+      "stop_loss": 2.7,
+      "take_profit": 3.105,
+      "support": 2.808,
+      "resistance": 2.911,
+      "news_line": "",
+      "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, while MACD line sits comfortably over its signal and the histogram is positive, indicating bullish momentum. ADX at 47 shows a strong trend. Despite an overbought RSI, the alignment of moving averages and MACD points to upward pressure near the 2.808 support.",
+      "market_context": "BTC is in a bearish 1‑day trend and the broader market is broadly negative, which adds slight pressure on risk assets.",
+      "result": "PENDING"
     }
   ]
 }
