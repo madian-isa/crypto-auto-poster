@@ -104285,6 +104285,23 @@
       "technical_analysis": "NEAR is trading above its EMA9/21/50/200 cluster, confirming an uptrend. Stochastic is overbought at 94, and price sits near the upper Bollinger band. The 1‑hour swing places resistance at 2.452 and support at 2.332, favoring a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC up 3.1% in 24h, market breadth broadly positive at 71.8% green, supporting risk‑on sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6135,
+      "created_at": "2026-12-20T00:11:00.942932+00:00",
+      "symbol": "WOOUSDT",
+      "direction": "SHORT",
+      "title": "Panic Selling Risk Increases as $WOO Tests Critical Floor",
+      "entry_low": 0.0091,
+      "entry_high": 0.00914,
+      "stop_loss": 0.00946,
+      "take_profit": 0.00844,
+      "support": 0.00884,
+      "resistance": 0.00914,
+      "news_line": "",
+      "technical_analysis": "The price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD histogram is negative and ADX at 34.6 signals a strong bearish momentum. Stochastic K is near 2, and order‑book shows a 16.7% sell‑side imbalance. These factors point to short pressure near the 0.00914 resistance and may test lower support if the move continues.",
+      "market_context": "BTC is up 2.36% and the broader market is broadly positive (66.7% green), providing an overall bullish backdrop while WOOUSDT remains in",
+      "result": "PENDING"
     }
   ]
 }
