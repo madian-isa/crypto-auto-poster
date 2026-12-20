@@ -104506,6 +104506,23 @@
       "technical_analysis": "MACD is bullish with the line (0.00077) above its signal (0.00034) and a positive histogram. All EMA tiers (9‑21‑50‑200) sit below the current price, confirming an uptrend. RSI (78) and Stochastic (81/80) signal overbought conditions, but ADX (25) shows a still‑strengthening trend. Price sits near the 1H/4H resistance at 0.05197, with support at 0.04492.",
       "market_context": "BTC is mixed on the 4h chart but bearish on the daily, down 1.5% today, while overall market breadth is broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 6148,
+      "created_at": "2026-12-20T08:31:15.986236+00:00",
+      "symbol": "FETUSDT",
+      "direction": "SHORT",
+      "title": "$FET Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 0.0855,
+      "entry_high": 0.0859,
+      "stop_loss": 0.0896,
+      "take_profit": 0.0779,
+      "support": 0.0832,
+      "resistance": 0.0896,
+      "news_line": "",
+      "technical_analysis": "FET is trading beneath its 9, 21, 50 and 200 EMA, with MACD line under the signal and a negative histogram. RSI at 38 and Stochastic K under 30 signal weakening momentum, while ADX below 25 shows a soft trend. The bias leans short toward the nearby resistance around 0.0896 level.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, with the broader market broadly negative and 83% of assets red.",
+      "result": "PENDING"
     }
   ]
 }
