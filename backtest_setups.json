@@ -104710,6 +104710,23 @@
       "technical_analysis": "RSI at 27.5 and Stochastic K under 20 signal oversold conditions, but the prevailing downtrend and strong bid‑side orderbook imbalance support a short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down about 2% with a broadly negative market breadth, reinforcing the downside sentiment",
       "result": "PENDING"
+    },
+    {
+      "id": 6160,
+      "created_at": "2026-12-20T16:31:02.399715+00:00",
+      "symbol": "LUNAUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $LUNA",
+      "entry_low": 0.0278,
+      "entry_high": 0.0282,
+      "stop_loss": 0.0268,
+      "take_profit": 0.0304,
+      "support": 0.02759,
+      "resistance": 0.0355,
+      "news_line": "",
+      "technical_analysis": "Momentum indicators are bullish: price is above the 9, 21 and 50 EMA, MACD histogram is positive and stochastic is over 50. RSI is high at 71 but not extreme. LUNA respects 1‑hour support near 0.0276 and faces resistance around 0.0355, favoring a long bias. ADX reads 23, showing a modest trend, and volume has surged, confirming interest.",
+      "market_context": "BTC is down 1.6% on a broadly negative market, with 90% of assets in red territory.",
+      "result": "PENDING"
     }
   ]
 }
