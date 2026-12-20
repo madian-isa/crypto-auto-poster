@@ -104897,6 +104897,23 @@
       "technical_analysis": "RSI at 40 and volume up 23 % support the upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is down 1.53% over 24 h in a bearish trend, while market breadth is broadly negative with 89.4% of assets red.",
       "result": "PENDING"
+    },
+    {
+      "id": 6171,
+      "created_at": "2026-12-20T22:30:56.642974+00:00",
+      "symbol": "UNIUSDT",
+      "direction": "SHORT",
+      "title": "$UNI Prepares for Breakdown: Downside Risk Escalates",
+      "entry_low": 4.426,
+      "entry_high": 4.444,
+      "stop_loss": 4.603,
+      "take_profit": 4.099,
+      "support": 3.958,
+      "resistance": 4.45,
+      "news_line": "",
+      "technical_analysis": "The 9‑ and 21‑EMA sit above price, while MACD remains below its signal and the histogram is negative, indicating bearish momentum. Stochastic is deep in oversold territory, but ADX is weak, suggesting no strong trend. Order‑book imbalance favors bids, yet price is near the 4.45 resistance, supporting a short bias.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, with a 1.98% drop and overall market breadth showing 90% red assets, reinforcing",
+      "result": "PENDING"
     }
   ]
 }
