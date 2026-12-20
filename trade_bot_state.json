@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "count": 23,
+  "count": 24,
   "posted_symbols_today": [
     "WOOUSDT",
     "LISTAUSDT",
@@ -24,6 +24,7 @@
     "ZILUSDT",
     "SKYUSDT",
     "NEARUSDT",
-    "GENIUSUSDT"
+    "GENIUSUSDT",
+    "FRAXUSDT"
   ]
 }
