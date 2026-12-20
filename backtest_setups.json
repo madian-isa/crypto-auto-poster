@@ -104863,6 +104863,23 @@
       "technical_analysis": "The short‑term EMAs (9‑ and 21‑period) sit above price while the 50‑EMA remains below, indicating bearish pressure. RSI at 45.5 and a bearish MACD histogram support downside bias. Stochastic is low at 27, showing momentum loss. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC is in a bearish daily trend despite a bullish 4‑hour outlook, and the overall market breadth is broadly negative with 85%",
       "result": "PENDING"
+    },
+    {
+      "id": 6169,
+      "created_at": "2026-12-20T21:41:10.392665+00:00",
+      "symbol": "TAOUSDT",
+      "direction": "SHORT",
+      "title": "High Volume Selling Sweep Breaks $TAO Market Structure",
+      "entry_low": 172.0,
+      "entry_high": 172.3,
+      "stop_loss": 179.036,
+      "take_profit": 158.378,
+      "support": 170.4,
+      "resistance": 176.4,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, while EMA9, EMA21 and EMA50 are all above the current price. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is bearish on the daily chart, down 1.7%, and the overall market is broadly negative with 89.5% of assets in the",
+      "result": "PENDING"
     }
   ]
 }
