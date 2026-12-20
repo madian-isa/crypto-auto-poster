@@ -104642,6 +104642,23 @@
       "technical_analysis": "MACD sits negative with a bearish histogram, and the price is trading below the EMA9, EMA21 and EMA50, confirming downward pressure. RSI at 36 and an extreme Stochastic K of 3.3 signal oversold conditions but the EMA hierarchy dominates. The pair is near the 1‑hour resistance at 0.04634, supporting a short bias.",
       "market_context": "BTC is in a bearish daily trend and mixed 4‑hour trend, while overall market breadth is broadly negative (87% red). The environment",
       "result": "PENDING"
+    },
+    {
+      "id": 6156,
+      "created_at": "2026-12-20T13:01:10.283675+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "SHORT",
+      "title": "$NEAR Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 2.386,
+      "entry_high": 2.388,
+      "stop_loss": 2.471,
+      "take_profit": 2.219,
+      "support": 2.36,
+      "resistance": 2.388,
+      "news_line": "",
+      "technical_analysis": "NEAR is trading below its EMA9, EMA21 and EMA50, keeping price under the short‑term trend line. Stochastic is in oversold territory, but the order‑book shows a modest bid bias. Overall the indicators point to short‑term downside pressure momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 4H trend and a daily downtrend, with a 1.44% drop and market breadth broadly negative, supporting risk‑off",
+      "result": "PENDING"
     }
   ]
 }
