@@ -104540,6 +104540,23 @@
       "technical_analysis": "The pair is testing the 1‑hour resistance at 0.5987, indicating bearish momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is in a bearish daily trend and mixed on the 4‑hour chart, while overall market breadth is broadly negative with 85.6%",
       "result": "PENDING"
+    },
+    {
+      "id": 6150,
+      "created_at": "2026-12-20T09:41:05.268518+00:00",
+      "symbol": "FFUSDT",
+      "direction": "SHORT",
+      "title": "$FF Distribution Phase Ends: Downside Target Zone Set",
+      "entry_low": 0.052,
+      "entry_high": 0.0525,
+      "stop_loss": 0.05434,
+      "take_profit": 0.04807,
+      "support": 0.04664,
+      "resistance": 0.05336,
+      "news_line": "",
+      "technical_analysis": "The MACD histogram is negative and the line sits below its signal, while price trades under the EMA9, EMA21 and EMA50, confirming bearish momentum. Order‑book shows a bid‑side imbalance, but overall indicators favor a short bias near the 0.0533 resistance level. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish",
+      "market_context": "BTC is bearish on the daily chart, down about 1% in 24 h, and the broader market is broadly negative with 85%",
+      "result": "PENDING"
     }
   ]
 }
