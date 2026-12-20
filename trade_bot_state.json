@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "count": 18,
+  "count": 19,
   "posted_symbols_today": [
     "WOOUSDT",
     "LISTAUSDT",
@@ -19,6 +19,7 @@
     "SUIUSDT",
     "FFUSDT",
     "BTCUSDT",
-    "ETHUSDT"
+    "ETHUSDT",
+    "XRPUSDT"
   ]
 }
