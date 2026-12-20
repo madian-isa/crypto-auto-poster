@@ -104795,6 +104795,23 @@
       "technical_analysis": "SOL sits just below its 1‑hour resistance at 60.5, holding above all key EMAs (9, 21, 50, 200). MACD line remains positive over its signal, and the stochastic is rising above its trigger. RSI sits in the mid‑50s, indicating modest buying pressure. The setup points to upward momentum toward the next resistance.",
       "market_context": "BTC shows a bullish 4‑hour trend but a bearish daily outlook, and the overall market is broadly negative with roughly 80% of",
       "result": "PENDING"
+    },
+    {
+      "id": 6165,
+      "created_at": "2026-12-20T19:41:12.144265+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "Smart Money Distribution Visible on $ZEC On-Chain Data",
+      "entry_low": 673.5,
+      "entry_high": 674.3,
+      "stop_loss": 697.5,
+      "take_profit": 626.7,
+      "support": 666.5,
+      "resistance": 674.3,
+      "news_line": "",
+      "technical_analysis": "MACD sits below its signal with a negative histogram, and price trades under the 9‑, 21‑ and 50‑EMA, indicating bearish momentum. RSI is near neutral at 48, while Stochastic is deep in oversold territory (~18). ADX at 22 shows a weak trend. The 1H swing range sits between 666.5 and 674.3, supporting a short bias.",
+      "market_context": "BTC is down 0.4% on the 24‑hour chart, showing a bearish daily trend while the broader crypto market is 82% red, indicating",
+      "result": "PENDING"
     }
   ]
 }
