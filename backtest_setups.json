@@ -104829,6 +104829,23 @@
       "technical_analysis": "MACD histogram is positive and MACD line sits above its signal, confirming bullish momentum. EMA9‑21‑50‑200 are all below price, showing an uptrend. ADX at 29 indicates a strong trend. Despite RSI and Stochastic being overbought, the price remains above the upper Bollinger band, supporting a continued rise toward the 0.0291 resistance.",
       "market_context": "BTC shows a bullish 4‑hour trend but a bearish daily outlook, while overall market breadth is broadly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 6167,
+      "created_at": "2026-12-20T20:41:01.306942+00:00",
+      "symbol": "牛来USDT",
+      "direction": "SHORT",
+      "title": "$牛来 Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.0375,
+      "entry_high": 0.0378,
+      "stop_loss": 0.0392,
+      "take_profit": 0.03455,
+      "support": 0.03491,
+      "resistance": 0.03801,
+      "news_line": "",
+      "technical_analysis": "RSI at 70.5 and Stochastic K/D in the high‑80s indicate overbought pressure, while price sits above the Bollinger upper band. With 1‑hour resistance at 0.03801, the indicators collectively favor a short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 4‑hour trend and a broader daily bearish stance, with the overall market showing a largely negative breadth.",
+      "result": "PENDING"
     }
   ]
 }
