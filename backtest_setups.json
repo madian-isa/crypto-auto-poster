@@ -104302,6 +104302,23 @@
       "technical_analysis": "The price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD histogram is negative and ADX at 34.6 signals a strong bearish momentum. Stochastic K is near 2, and order‑book shows a 16.7% sell‑side imbalance. These factors point to short pressure near the 0.00914 resistance and may test lower support if the move continues.",
       "market_context": "BTC is up 2.36% and the broader market is broadly positive (66.7% green), providing an overall bullish backdrop while WOOUSDT remains in",
       "result": "PENDING"
+    },
+    {
+      "id": 6136,
+      "created_at": "2026-12-20T00:20:55.426675+00:00",
+      "symbol": "LISTAUSDT",
+      "direction": "SHORT",
+      "title": "$LISTA Loses Key Demand Zone: Next Support Level Unprotected",
+      "entry_low": 0.097,
+      "entry_high": 0.098,
+      "stop_loss": 0.1015,
+      "take_profit": 0.0895,
+      "support": 0.0933,
+      "resistance": 0.1123,
+      "news_line": "",
+      "technical_analysis": "Short bias is supported by a negative MACD histogram, price sitting below the 9‑ and 21‑period EMAs, and a sub‑50 RSI at 42.3. Stochastic is deep in oversold territory (23.7). While the order book shows a bid‑side tilt, the prevailing momentum and overall trend point to further downside toward the 0.0933 support.",
+      "market_context": "BTC is up 2.35% in 24 h, keeping the broader market broadly positive with 66 % green assets. This bullish backdrop contrasts",
+      "result": "PENDING"
     }
   ]
 }
