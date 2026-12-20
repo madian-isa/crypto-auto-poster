@@ -104659,6 +104659,23 @@
       "technical_analysis": "NEAR is trading below its EMA9, EMA21 and EMA50, keeping price under the short‑term trend line. Stochastic is in oversold territory, but the order‑book shows a modest bid bias. Overall the indicators point to short‑term downside pressure momentum. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC is in a bearish 4H trend and a daily downtrend, with a 1.44% drop and market breadth broadly negative, supporting risk‑off",
       "result": "PENDING"
+    },
+    {
+      "id": 6157,
+      "created_at": "2026-12-20T14:41:09.332159+00:00",
+      "symbol": "GENIUSUSDT",
+      "direction": "SHORT",
+      "title": "Strong Rejection at Trendline Resistance: $GENIUS Short Entry",
+      "entry_low": 0.2295,
+      "entry_high": 0.2298,
+      "stop_loss": 0.238,
+      "take_profit": 0.21295,
+      "support": 0.2061,
+      "resistance": 0.2439,
+      "news_line": "",
+      "technical_analysis": "RSI at 30.4 and Stochastic around 20 signal oversold conditions, but price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD histogram is negative and ADX 43 shows a strong trend. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish daily trend, down 2.2% with mixed 4‑hour EMA alignment, while overall market breadth is 86.6% red, reinforcing",
+      "result": "PENDING"
     }
   ]
 }
