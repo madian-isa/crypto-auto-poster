@@ -105441,6 +105441,23 @@
       "technical_analysis": "MACD is negative and below its signal line, while price sits under EMA9, EMA21, EMA50 and EMA200, confirming bearish momentum. RSI at 41.7 and Stochastic K below 40 reinforce downside pressure. ADX at 39 indicates a strong trend. The 1H/4H resistance at 442.7 marks the nearest ceiling. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC remains in a bearish 4H and 1D trend, with broader market breadth showing 74% red. The overall environment is broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 6203,
+      "created_at": "2026-12-21T22:51:12.944761+00:00",
+      "symbol": "SAPIENUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Divergence Spotted on $SAPIEN: Downside Targets Ahead",
+      "entry_low": 0.03985,
+      "entry_high": 0.04005,
+      "stop_loss": 0.0415,
+      "take_profit": 0.03685,
+      "support": 0.03952,
+      "resistance": 0.0411,
+      "news_line": "",
+      "technical_analysis": "MACD is below its signal with a negative histogram, and price sits under the EMA9 (0.04020) and EMA21 (0.03992), indicating bearish momentum. ADX at 31.7 confirms a strong trend. Stochastic K at 44 is below 50, and order‑book imbalance of –9 % shows sell pressure. Resistance sits near 0.03991, support around 0.03952.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 1.75% in 24 h, and the broader market is broadly negative with",
+      "result": "PENDING"
     }
   ]
 }
