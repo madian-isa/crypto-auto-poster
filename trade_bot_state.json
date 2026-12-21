@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "count": 9,
+  "count": 10,
   "posted_symbols_today": [
     "STRKUSDT",
     "MMTUSDT",
@@ -10,6 +10,7 @@
     "INITUSDT",
     "FRAXUSDT",
     "DODOUSDT",
-    "EIGENUSDT"
+    "EIGENUSDT",
+    "EGLDUSDT"
   ]
 }
