@@ -104931,6 +104931,23 @@
       "technical_analysis": "RSI at 13 and Stochastic K near 5 signal deep oversold, while MACD sits below its signal line and ADX at 47 confirms a strong trend. Price sits under all EMAs and below the lower Bollinger band, pressing near the 0.03491 support. Indicators collectively point to bearish pressure. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is down 1.7% on the 4‑hour chart, while the broader market is broadly negative with only 10.8% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6173,
+      "created_at": "2026-12-21T00:01:27.218549+00:00",
+      "symbol": "STRKUSDT",
+      "direction": "LONG",
+      "title": "$STRK Holds Moving Average Support: High Probability Long Setup",
+      "entry_low": 0.0525,
+      "entry_high": 0.0535,
+      "stop_loss": 0.0506,
+      "take_profit": 0.0578,
+      "support": 0.05202,
+      "resistance": 0.05544,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive and the line sits above its signal, while price trades above the EMA9/21/50/200 cluster, confirming upward momentum. ADX at 44 shows a strong trend. RSI at 68 and Stochastic K 76 indicate overbought but still rising. The pair respects 0.05202 support and heads toward the 0.05544 ceiling.",
+      "market_context": "BTC is bullish on the 4‑hour chart but bearish on the daily, while the broader market shows a largely negative breadth.",
+      "result": "PENDING"
     }
   ]
 }
