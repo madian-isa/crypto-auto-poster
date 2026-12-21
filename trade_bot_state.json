@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "count": 18,
+  "count": 19,
   "posted_symbols_today": [
     "STRKUSDT",
     "MMTUSDT",
@@ -19,6 +19,7 @@
     "NEARUSDT",
     "BTCUSDT",
     "ALGOUSDT",
-    "SOLUSDT"
+    "SOLUSDT",
+    "KATUSDT"
   ]
 }
