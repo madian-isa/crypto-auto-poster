@@ -104999,6 +104999,23 @@
       "technical_analysis": "Short bias dominates. Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD line remains under its signal with a negative histogram, while ADX at 41 signals a strong trend. RSI and Stochastic are oversold, but broader market pressure is bearish, keeping downside momentum in focus presently overall.",
       "market_context": "BTC is down 1.15% on the 4‑hour chart, with a mixed short‑term trend and a bearish daily outlook. The overall crypto market",
       "result": "PENDING"
+    },
+    {
+      "id": 6177,
+      "created_at": "2026-12-21T03:41:04.318538+00:00",
+      "symbol": "EDENUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $EDEN 4-Hour Timeframe",
+      "entry_low": 0.0639,
+      "entry_high": 0.0642,
+      "stop_loss": 0.0617,
+      "take_profit": 0.06875,
+      "support": 0.06391,
+      "resistance": 0.0657,
+      "news_line": "",
+      "technical_analysis": "Order‑book shows a 19% bid imbalance, and ADX above 30 confirms a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 1.7% over 24 h, and the broader market shows a largely negative",
+      "result": "PENDING"
     }
   ]
 }
