@@ -105254,6 +105254,23 @@
       "technical_analysis": "MACD is bullish with the line above signal and a positive histogram, while price sits above the 9‑, 21‑ and 50‑EMA cluster, confirming upward momentum. Order‑book shows a 24% bid‑side imbalance and price trades just above the upper Bollinger band. RSI is overbought, but the MACD‑EMA alignment and buying pressure favor upside toward the 0.00265 resistance.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down ~4.5% on the day, and the overall market breadth is broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 6192,
+      "created_at": "2026-12-21T14:11:02.356476+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "$ZEC Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 650.0,
+      "entry_high": 652.0,
+      "stop_loss": 676.0,
+      "take_profit": 601.0,
+      "support": 640.9,
+      "resistance": 652.4,
+      "news_line": "",
+      "technical_analysis": "ZEC is trading beneath the 9‑, 21‑, 50‑ and 200‑EMA, confirming a downtrend. MACD is negative and under its signal line, with a bearish histogram. RSI at 38 and Stochastic K around 14 show oversold conditions, but the EMA hierarchy and weak ADX (14) keep momentum to the downside. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a bearish 4‑h and daily trend, down 3 % today, while the broader crypto market is broadly negative with",
+      "result": "PENDING"
     }
   ]
 }
