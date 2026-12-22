@@ -105509,6 +105509,23 @@
       "technical_analysis": "ADX at 48.7 confirms a strong trend, while RSI at 64 shows healthy momentum. Order‑book shows a 10% bid imbalance supporting upside. Price sits near the 0.00637 support, eyeing the 0.00686 resistance level. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.56% over 24 h, while the broader market shows 76% red assets",
       "result": "PENDING"
+    },
+    {
+      "id": 6207,
+      "created_at": "2026-12-22T00:51:12.039128+00:00",
+      "symbol": "INITUSDT",
+      "direction": "SHORT",
+      "title": "$INIT Volume Decreases on Rally: Weak Buyers Exposed",
+      "entry_low": 0.2365,
+      "entry_high": 0.2372,
+      "stop_loss": 0.2455,
+      "take_profit": 0.21955,
+      "support": 0.218,
+      "resistance": 0.29193,
+      "news_line": "",
+      "technical_analysis": "MACD is below its signal line and the histogram is negative, confirming bearish momentum. RSI at 38 and Stochastic K/D in the low teens show the asset is oversold yet trending down. Price sits beneath EMA9, EMA21, EMA50 and EMA200, reinforcing a downtrend. ADX around 25 signals a moderate trend strength, and order‑book imbalance heavily favors asks.",
+      "market_context": "BTC is in a bearish phase on both 4‑hour and daily charts, with price below key EMAs and overall market breadth showing",
+      "result": "PENDING"
     }
   ]
 }
