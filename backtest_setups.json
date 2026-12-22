@@ -105662,6 +105662,23 @@
       "technical_analysis": "The MACD remains in negative territory with the line beneath the signal, and price sits under the 9‑, 21‑ and 50‑EMA, indicating short‑term bearish momentum. RSI at 40 and a low Stochastic K around 22 suggest the market is nearing oversold levels but still trending down. Resistance sits near 44.5, support at 41.2.",
       "market_context": "BTC stays in a bearish trend on 4‑h and daily charts despite a modest 0.5% rise, while the broader market shows predominantly",
       "result": "PENDING"
+    },
+    {
+      "id": 6216,
+      "created_at": "2026-12-22T05:41:09.929909+00:00",
+      "symbol": "BMTUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $BMT",
+      "entry_low": 0.0156,
+      "entry_high": 0.0159,
+      "stop_loss": 0.015,
+      "take_profit": 0.01725,
+      "support": 0.01349,
+      "resistance": 0.01788,
+      "news_line": "",
+      "technical_analysis": "Price sits at 0.01564, comfortably above the 9‑, 21‑, 50‑ and 200‑EMA, confirming an uptrend currently. MACD line is above its signal with a positive histogram, and ADX at 40 signals a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC remains bearish on lower timeframes, with a downtrend on both 4‑hour and daily charts, and the broader market is broadly negative",
+      "result": "PENDING"
     }
   ]
 }
