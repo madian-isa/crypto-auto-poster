@@ -105730,6 +105730,23 @@
       "technical_analysis": "Price sits below all EMA lines (9‑21‑50‑200), confirming downtrend. MACD is negative with histogram below zero, reinforcing bearish momentum. RSI at 35.6 and Stochastic K at 7 % show oversold conditions but still trending lower. Bollinger lower band is hugging price, and 1‑hour resistance sits at 0.00599. Indicators collectively favor a short bias.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down 2.37% today, with market breadth showing 84% red. The overall crypto environment",
       "result": "PENDING"
+    },
+    {
+      "id": 6220,
+      "created_at": "2026-12-22T07:11:02.527655+00:00",
+      "symbol": "SOXSBUSDT",
+      "direction": "SHORT",
+      "title": "Smart Money Distribution Visible on $SOXSB On-Chain Data",
+      "entry_low": 36.1,
+      "entry_high": 36.3,
+      "stop_loss": 37.6,
+      "take_profit": 33.4,
+      "support": 33.27,
+      "resistance": 36.79,
+      "news_line": "",
+      "technical_analysis": "The pair is capped at the 1‑hour resistance of 36.79, while order‑book imbalance is strongly negative. Momentum therefore leans toward a short move toward the 33.27 support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, with the broader market showing 83.7% red assets and a broadly negative breadth.",
+      "result": "PENDING"
     }
   ]
 }
