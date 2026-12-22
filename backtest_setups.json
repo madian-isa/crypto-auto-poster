@@ -105645,6 +105645,23 @@
       "technical_analysis": "MACD shows a bullish crossover with a positive 0.46 histogram, while stochastic K (37) sits above D (28), indicating upward momentum. RSI at 37.9 suggests oversold conditions. ADX above 30 confirms a strong trend, and the order book is bid‑heavy with a 21% imbalance. Together these signals favor a long bias near the 618‑620 zone.",
       "market_context": "BTC is up 0.47% over 24h, but market breadth is broadly negative (71.3% red). ZEC trades near its 1‑hour support 617.7 and",
       "result": "PENDING"
+    },
+    {
+      "id": 6215,
+      "created_at": "2026-12-22T04:11:11.323019+00:00",
+      "symbol": "SOXLBUSDT",
+      "direction": "SHORT",
+      "title": "$SOXLB Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 42.5,
+      "entry_high": 42.62,
+      "stop_loss": 44.49,
+      "take_profit": 38.7,
+      "support": 41.19,
+      "resistance": 44.49,
+      "news_line": "",
+      "technical_analysis": "The MACD remains in negative territory with the line beneath the signal, and price sits under the 9‑, 21‑ and 50‑EMA, indicating short‑term bearish momentum. RSI at 40 and a low Stochastic K around 22 suggest the market is nearing oversold levels but still trending down. Resistance sits near 44.5, support at 41.2.",
+      "market_context": "BTC stays in a bearish trend on 4‑h and daily charts despite a modest 0.5% rise, while the broader market shows predominantly",
+      "result": "PENDING"
     }
   ]
 }
