@@ -105747,6 +105747,23 @@
       "technical_analysis": "The pair is capped at the 1‑hour resistance of 36.79, while order‑book imbalance is strongly negative. Momentum therefore leans toward a short move toward the 33.27 support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, with the broader market showing 83.7% red assets and a broadly negative breadth.",
       "result": "PENDING"
+    },
+    {
+      "id": 6221,
+      "created_at": "2026-12-22T08:31:17.623468+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "SHORT",
+      "title": "$NEAR Resistance Test Fails: Bearish Momentum Building Fast",
+      "entry_low": 2.094,
+      "entry_high": 2.095,
+      "stop_loss": 2.185,
+      "take_profit": 1.9135,
+      "support": 2.078,
+      "resistance": 2.185,
+      "news_line": "",
+      "technical_analysis": "RSI at 20 and stochastic K at 13 signal strong oversold conditions, but ADX 41 confirms a firm downtrend. Price sits below EMA9, EMA21, EMA50 and EMA200, aligning with bearish momentum. Order‑book shows a 13.9% bid‑side imbalance. The pair is trading near the 1H resistance 2.185, suggesting further downside pressure.",
+      "market_context": "BTC remains in a bearish 4‑hour and daily trend, with price below its EMA20 and EMA50, and the broader market is broadly",
+      "result": "PENDING"
     }
   ]
 }
