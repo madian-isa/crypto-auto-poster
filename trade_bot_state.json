@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "count": 28,
+  "count": 29,
   "posted_symbols_today": [
     "HOMEUSDT",
     "INITUSDT",
@@ -29,6 +29,7 @@
     "SNDKBUSDT",
     "FFUSDT",
     "LAYERUSDT",
-    "BTCUSDT"
+    "BTCUSDT",
+    "SOLUSDT"
   ]
 }
