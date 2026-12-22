@@ -106087,6 +106087,23 @@
       "technical_analysis": "Momentum favors a long bias. Price sits above the 9‑, 21‑ and 200‑EMA, while MACD shows a positive histogram and the signal line is below zero, confirming bullish pressure. ADX above 30 signals a strong trend, and the order‑book shows a 61 % bid imbalance. Support sits near 0.000579; resistance at 0.000829.",
       "market_context": "BTC is up 7.45% and the broader market is broadly positive, supporting overall bullish sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6241,
+      "created_at": "2026-12-22T22:51:26.143673+00:00",
+      "symbol": "ALGOUSDT",
+      "direction": "SHORT",
+      "title": "Overbought Indicators Signal Impending Correction for $ALGO",
+      "entry_low": 0.1085,
+      "entry_high": 0.1089,
+      "stop_loss": 0.113048,
+      "take_profit": 0.100004,
+      "support": 0.1059,
+      "resistance": 0.1096,
+      "news_line": "",
+      "technical_analysis": "RSI at 72.7 and Stochastic K at 94 signal strong overbought conditions, while the order‑book shows a 37 % ask‑side imbalance. Price sits just below the 1H resistance (0.1096) after breaking above all short‑term EMAs, suggesting a likely pull‑back toward the 0.1059 support and could test the lower band of the Bollinger range.",
+      "market_context": "BTC is up 7.8 % in 24 h, keeping the broader market broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
