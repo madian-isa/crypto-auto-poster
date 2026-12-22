@@ -106104,6 +106104,23 @@
       "technical_analysis": "RSI at 72.7 and Stochastic K at 94 signal strong overbought conditions, while the order‑book shows a 37 % ask‑side imbalance. Price sits just below the 1H resistance (0.1096) after breaking above all short‑term EMAs, suggesting a likely pull‑back toward the 0.1059 support and could test the lower band of the Bollinger range.",
       "market_context": "BTC is up 7.8 % in 24 h, keeping the broader market broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 6242,
+      "created_at": "2026-12-22T23:41:10.453530+00:00",
+      "symbol": "BNBUSDT",
+      "direction": "LONG",
+      "title": "High R-Multiple Long Trade Setup Forming on $BNB",
+      "entry_low": 462.0,
+      "entry_high": 466.5,
+      "stop_loss": 446.0,
+      "take_profit": 500.75,
+      "support": 445.3,
+      "resistance": 472.3,
+      "news_line": "",
+      "technical_analysis": "MACD histogram (+2.6) and a strong EMA alignment (price above EMA9/21/50/200) show bullish momentum. RSI 77 and Stoch 84 indicate overbought but not yet reversed. ADX 23 confirms an active trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC rose 6.7% over 24 h, keeping a bullish tone while overall market breadth is broadly positive (75 % green).",
+      "result": "PENDING"
     }
   ]
 }
