@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "count": 21,
+  "count": 22,
   "posted_symbols_today": [
     "HOMEUSDT",
     "INITUSDT",
@@ -22,6 +22,7 @@
     "MMTUSDT",
     "BANKUSDT",
     "WLDUSDT",
-    "NVDABUSDT"
+    "NVDABUSDT",
+    "MIRAUSDT"
   ]
 }
