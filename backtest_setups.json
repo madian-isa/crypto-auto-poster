@@ -105764,6 +105764,23 @@
       "technical_analysis": "RSI at 20 and stochastic K at 13 signal strong oversold conditions, but ADX 41 confirms a firm downtrend. Price sits below EMA9, EMA21, EMA50 and EMA200, aligning with bearish momentum. Order‑book shows a 13.9% bid‑side imbalance. The pair is trading near the 1H resistance 2.185, suggesting further downside pressure.",
       "market_context": "BTC remains in a bearish 4‑hour and daily trend, with price below its EMA20 and EMA50, and the broader market is broadly",
       "result": "PENDING"
+    },
+    {
+      "id": 6222,
+      "created_at": "2026-12-22T09:01:30.935537+00:00",
+      "symbol": "FOGOUSDT",
+      "direction": "LONG",
+      "title": "Bullish Divergence Flashed on $FOGO Daily Chart Structure",
+      "entry_low": 0.0013,
+      "entry_high": 0.00134,
+      "stop_loss": 0.00127,
+      "take_profit": 0.00142,
+      "support": 0.00124,
+      "resistance": 0.00136,
+      "news_line": "",
+      "technical_analysis": "FOGO is trading just above its 1‑hour support at 0.00124 and beneath the 0.00136 resistance. Price sits above the EMA9, EMA21, EMA50 and EMA200, while the MACD line remains above its signal and the histogram is positive. RSI at 63 and a strong ADX of 25 confirm upward momentum, supporting a long bias.",
+      "market_context": "BTC is up 0.5% over 24 h, but the broader market remains broadly negative with 66.5% red assets.",
+      "result": "PENDING"
     }
   ]
 }
