@@ -105492,6 +105492,23 @@
       "technical_analysis": "RSI at 56.6 and a bullish MACD histogram signal momentum upward. Price sits above the EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. Order‑book pressure leans slightly to the bid side. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "Bitcoin is in a bearish 4‑hour and daily trend, with the broader market showing 76% red assets and a negative breadth, underscoring",
       "result": "PENDING"
+    },
+    {
+      "id": 6206,
+      "created_at": "2026-12-22T00:41:16.352677+00:00",
+      "symbol": "HOMEUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $HOME as Volume Spikes Upward",
+      "entry_low": 0.00638,
+      "entry_high": 0.0065,
+      "stop_loss": 0.0061824,
+      "take_profit": 0.0069552,
+      "support": 0.00314,
+      "resistance": 0.00797,
+      "news_line": "",
+      "technical_analysis": "ADX at 48.7 confirms a strong trend, while RSI at 64 shows healthy momentum. Order‑book shows a 10% bid imbalance supporting upside. Price sits near the 0.00637 support, eyeing the 0.00686 resistance level. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 2.56% over 24 h, while the broader market shows 76% red assets",
+      "result": "PENDING"
     }
   ]
 }
