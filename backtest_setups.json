@@ -106512,6 +106512,23 @@
       "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, while the MACD line remains above its signal and the histogram is positive. RSI at 57.5 and Stochastic K/D in the 60/55 zone confirm bullish momentum. ADX above 25 shows a firm trend. With support at 0.1409 and resistance near 0.1611, the setup favors a long move.",
       "market_context": "BTC is in a 4‑hour bullish swing above its 20‑ and 50‑EMA, while the daily chart shows a bearish bias. Overall market",
       "result": "PENDING"
+    },
+    {
+      "id": 6266,
+      "created_at": "2026-12-23T13:31:14.842080+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "Key Support Holds Firm: $NEAR Bullish Continuation Setup Active",
+      "entry_low": 2.168,
+      "entry_high": 2.174,
+      "stop_loss": 2.092,
+      "take_profit": 2.329,
+      "support": 2.158,
+      "resistance": 2.185,
+      "news_line": "",
+      "technical_analysis": "MACD histogram remains positive (+0.0014) and the MACD line sits above its signal, indicating bullish momentum. Stochastic K at 30 suggests the pair is near oversold. Order‑book shows a 10 % bid bias, supporting a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is bullish on the 4‑hour chart but bearish on the daily chart, while overall crypto market breadth is broadly positive with",
+      "result": "PENDING"
     }
   ]
 }
