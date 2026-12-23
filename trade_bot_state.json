@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "count": 20,
+  "count": 21,
   "posted_symbols_today": [
     "ZECUSDT",
     "MIRAUSDT",
@@ -21,6 +21,7 @@
     "XRPUSDT",
     "FLUXUSDT",
     "MEMEUSDT",
-    "WLFIUSDT"
+    "WLFIUSDT",
+    "MONUSDT"
   ]
 }
