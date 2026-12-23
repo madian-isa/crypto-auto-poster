@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "count": 8,
+  "count": 9,
   "posted_symbols_today": [
     "ZECUSDT",
     "MIRAUSDT",
@@ -9,6 +9,7 @@
     "TOWNSUSDT",
     "STRKUSDT",
     "SOXLBUSDT",
-    "ALGOUSDT"
+    "ALGOUSDT",
+    "BMTUSDT"
   ]
 }
