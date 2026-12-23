@@ -106138,6 +106138,23 @@
       "technical_analysis": "RSI at 74 and Stochastic K above 80 show overbought conditions, but MACD histogram is positive and MACD line sits above its signal, confirming bullish momentum. EMA9‑200 are all below price, and ADX 28 signals a strong trend. With price holding above the 1H support 0.1505 and below resistance 0.1631, the indicators favor a long bias.",
       "market_context": "BTC is up 6.4% in 24h, keeping the broader market broadly positive with about three‑quarters of assets in green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6244,
+      "created_at": "2026-12-23T00:01:24.126145+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $ZEC",
+      "entry_low": 776.5,
+      "entry_high": 782.0,
+      "stop_loss": 749.0,
+      "take_profit": 839.75,
+      "support": 660.8,
+      "resistance": 845.0,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive at 23.3 and the MACD line sits above its signal, showing bullish momentum. Price sits above the 9, 21, 50 and 200 EMA, confirming an uptrend. ADX at 35 signals a strong trend; RSI 77 is overbought but not yet reversing. Bollinger bands place price near the upper edge, supporting a rise toward the 845 resistance.",
+      "market_context": "BTC is up 6.9% on the day, keeping a bullish 4‑hour trend, while overall market shows 75% green symbols and broadly positive",
+      "result": "PENDING"
     }
   ]
 }
