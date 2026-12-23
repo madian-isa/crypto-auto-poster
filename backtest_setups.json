@@ -106631,6 +106631,23 @@
       "technical_analysis": "Price sits above the 9‑, 21‑ and 50‑EMA while the MACD line stays above its signal, producing a positive histogram. ADX at 29 signals a firm trend, and the orderbook shows a 15 % bid‑side imbalance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC up 3.86% in 24 h, overall market breadth is broadly positive (87 % green), while BTC’s 4 h trend is bullish",
       "result": "PENDING"
+    },
+    {
+      "id": 6273,
+      "created_at": "2026-12-23T18:21:03.226859+00:00",
+      "symbol": "HYPEUSDT",
+      "direction": "LONG",
+      "title": "$HYPE Outperformance Signal: Buying Momentum Beats Broader Market",
+      "entry_low": 68.95,
+      "entry_high": 68.96,
+      "stop_loss": 65.89,
+      "take_profit": 75.085,
+      "support": 65.89,
+      "resistance": 68.14,
+      "news_line": "",
+      "technical_analysis": "RSI at 62.5 and Stochastic K near 95 signal strong upward momentum. MACD line sits above its signal with a positive histogram, confirming bullish bias. Price trades above EMA9, EMA21, EMA50 and EMA200, reinforcing the uptrend. Order‑book shows a 51% bid imbalance, and the pair sits near its 1‑hour resistance at 68.14, supporting a long outlook.",
+      "market_context": "BTC is in a bullish 4‑hour trend while the daily chart shows a bearish bias, yet overall market breadth is broadly positive",
+      "result": "PENDING"
     }
   ]
 }
