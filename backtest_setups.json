@@ -106716,6 +106716,23 @@
       "technical_analysis": "MACD histogram is strongly positive (+0.75) and the MACD line sits well above its signal, indicating bullish momentum. EMA9‑200 are all below price, confirming an uptrend. RSI at 69 and Stochastic near 95 show overbought but not exhausted. Price holds just above the 1‑hour support 140.78, suggesting a potential bounce toward the 142.44 resistance.",
       "market_context": "BTC 4h bullish, 1d bearish; market breadth mixed with 55.8% green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6278,
+      "created_at": "2026-12-23T21:51:12.140723+00:00",
+      "symbol": "BNBUSDT",
+      "direction": "LONG",
+      "title": "$BNB Outperformance Signal: Buying Momentum Beats Broader Market",
+      "entry_low": 454.5,
+      "entry_high": 455.5,
+      "stop_loss": 436.8,
+      "take_profit": 491.4,
+      "support": 448.0,
+      "resistance": 472.3,
+      "news_line": "",
+      "technical_analysis": "BNB is trading above its EMA cluster (9‑200) and the MACD line sits comfortably over its signal, giving a clear bullish tilt. RSI at 60 supports momentum, while the stochastic is in overbought territory but still rising. Bollinger’s upper band is breached, indicating strength. The 1H swing places resistance at 472.3 and support at 448, framing a long bias.",
+      "market_context": "BTC is down 1.97% over 24 h, showing bearish pressure, while the overall market breadth is mixed with slightly more red than",
+      "result": "PENDING"
     }
   ]
 }
