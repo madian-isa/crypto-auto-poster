@@ -106529,6 +106529,23 @@
       "technical_analysis": "MACD histogram remains positive (+0.0014) and the MACD line sits above its signal, indicating bullish momentum. Stochastic K at 30 suggests the pair is near oversold. Order‑book shows a 10 % bid bias, supporting a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is bullish on the 4‑hour chart but bearish on the daily chart, while overall crypto market breadth is broadly positive with",
       "result": "PENDING"
+    },
+    {
+      "id": 6267,
+      "created_at": "2026-12-23T14:41:10.503343+00:00",
+      "symbol": "RVNUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Divergence Spotted on $RVN: Downside Targets Ahead",
+      "entry_low": 0.0007,
+      "entry_high": 0.000715,
+      "stop_loss": 0.00074,
+      "take_profit": 0.0006425,
+      "support": 0.000548,
+      "resistance": 0.000734,
+      "news_line": "",
+      "technical_analysis": "The supplied indicators show a bearish structure for this market. Together, they favor SHORT continuation, with momentum pointing toward support and resistance framing the current price structure. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC up 2.1% and market breadth 71.8% green, indicating a broadly positive environment, but RVN shows overbought pressure.",
+      "result": "PENDING"
     }
   ]
 }
