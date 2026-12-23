@@ -106563,6 +106563,23 @@
       "technical_analysis": "RSI at 28.21 and Stochastic K at 16 indicate the pair is oversold, while price sits just above the Bollinger lower band and the 0.1335 support zone. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a bullish 4‑hour trend while the daily chart shows bearish pressure. Overall crypto market breadth is broadly positive with",
       "result": "PENDING"
+    },
+    {
+      "id": 6269,
+      "created_at": "2026-12-23T16:21:09.062022+00:00",
+      "symbol": "ANTBUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $ANTB Higher Timeframes",
+      "entry_low": 148.5,
+      "entry_high": 149.0,
+      "stop_loss": 143.3,
+      "take_profit": 159.65,
+      "support": 146.17,
+      "resistance": 152.71,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive and the MACD line sits well above its signal, while price sits above the 9‑, 21‑, 50‑ and 200‑EMA cluster, confirming bullish alignment. RSI at 70 and Stochastic above 80 show overbought but momentum remains strong. Bollinger band upper is breached, supporting upward pressure near the 152.7 resistance.",
+      "market_context": "BTC is up about 3% on the 4‑hour chart, while overall market breadth is broadly positive with nearly 85% of assets in",
+      "result": "PENDING"
     }
   ]
 }
