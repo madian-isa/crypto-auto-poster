@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "count": 31,
+  "count": 32,
   "posted_symbols_today": [
     "ZECUSDT",
     "MIRAUSDT",
@@ -32,6 +32,7 @@
     "ENAUSDT",
     "XPLUSDT",
     "HYPEUSDT",
-    "PUMPUSDT"
+    "PUMPUSDT",
+    "TLMUSDT"
   ]
 }

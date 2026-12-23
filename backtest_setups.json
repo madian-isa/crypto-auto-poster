@@ -106665,6 +106665,23 @@
       "technical_analysis": "Price sits above all EMA lines and the MACD histogram is positive, while RSI at 64 and Stochastic K at 93 signal strong upward momentum. The pair trades near the upper Bollinger band but still respects the 1‑hour support at 0.002586 and resistance at 0.002795. Order‑book imbalance shows buying pressure.",
       "market_context": "BTC is up 3.58% on the day, keeping the broader market bullish, with 86.5% of assets in green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6275,
+      "created_at": "2026-12-23T20:01:21.985415+00:00",
+      "symbol": "TLMUSDT",
+      "direction": "LONG",
+      "title": "Spot Inflows Surge for $TLM as Futures Open Interest Rises",
+      "entry_low": 0.00076,
+      "entry_high": 0.000775,
+      "stop_loss": 0.000735,
+      "take_profit": 0.0008325,
+      "support": 0.000683,
+      "resistance": 0.000852,
+      "news_line": "",
+      "technical_analysis": "Price sits above all key EMAs (9‑21‑50‑200), confirming bullish trend. MACD histogram stays positive and ADX at 39 signals strong momentum. RSI is overbought but EMA alignment dominates. Current price 0.000772 trades just above 1‑hour support (0.000683), with resistance near 0.000852. Volume surged 322% in the last hour, reinforcing the upward bias.",
+      "market_context": "BTC is up 3.7% on the day, showing a bullish 4‑hour trend, while the broader market is broadly positive with 86.7% of",
+      "result": "PENDING"
     }
   ]
 }
