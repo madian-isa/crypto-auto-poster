@@ -106172,6 +106172,23 @@
       "technical_analysis": "The 9‑EMA sits above the 21‑EMA, 50‑EMA and 200‑EMA, showing a bullish slope. RSI at 52.7 is just above neutral, while ADX at 38.9 confirms a strong trend. Order‑book pressure is slightly bid‑heavy and price rests on the 0.02731 support, favoring a long bias. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 5.4% in 24 h, keeping the market broadly positive, which supports risk‑on sentiment for altcoins.",
       "result": "PENDING"
+    },
+    {
+      "id": 6246,
+      "created_at": "2026-12-23T01:51:15.405534+00:00",
+      "symbol": "INITUSDT",
+      "direction": "LONG",
+      "title": "$INIT Breakout Confirmation: Bulls Target Next Supply Zone",
+      "entry_low": 0.2675,
+      "entry_high": 0.2705,
+      "stop_loss": 0.25824,
+      "take_profit": 0.29052,
+      "support": 0.24704,
+      "resistance": 0.27479,
+      "news_line": "",
+      "technical_analysis": "INIT is trading at 0.2703, comfortably above the EMA9 (0.2601), EMA21 (0.2558) and EMA50 (0.2630), indicating bullish bias. MACD shows a positive histogram (0.00336) with the line above its signal, reinforcing upward momentum. RSI sits at 57 and Stochastic K at 71, supporting continued strength. The 1‑hour swing places resistance near 0.2748, with support around 0.2470.",
+      "market_context": "BTC is up 4.58% on the day, keeping the broader market broadly positive with 67.2% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
