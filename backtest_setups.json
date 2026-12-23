@@ -106597,6 +106597,23 @@
       "technical_analysis": "Momentum is bullish: price sits above EMA9, EMA21, EMA50 and EMA200, MACD histogram is positive and RSI near 60. Stochastic is overbought but its D line hovers around 60, supporting upward bias. ADX at 22 indicates a moderate trend, with 1‑hour support at 0.2427 and resistance near 0.2571. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is bullish on the 4‑hour chart while daily sentiment is bearish; overall crypto market is broadly positive with 83.6% green assets",
       "result": "PENDING"
+    },
+    {
+      "id": 6271,
+      "created_at": "2026-12-23T17:01:27.128124+00:00",
+      "symbol": "ENAUSDT",
+      "direction": "LONG",
+      "title": "Spot Inflows Surge for $ENA as Futures Open Interest Rises",
+      "entry_low": 0.1215,
+      "entry_high": 0.1225,
+      "stop_loss": 0.1175,
+      "take_profit": 0.131,
+      "support": 0.1213,
+      "resistance": 0.1232,
+      "news_line": "",
+      "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. MACD line is positive with a healthy histogram, while RSI at 59.7 signals moderate strength. Stochastic K at 81 shows strong momentum, and a 9.4% bid‑side order‑book imbalance adds bullish pressure near the 0.1213 support zone. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is up 3.1% on the day, and the broader market is broadly positive with 84.3% of assets in green, supporting the",
+      "result": "PENDING"
     }
   ]
 }
