@@ -107379,6 +107379,23 @@
       "technical_analysis": "Stochastic is deep in oversold at ~20 while RSI sits near 49, suggesting upside. Price holds above the 50‑EMA (7.77) and the 200‑EMA, and the order book shows a 15.9 % bid imbalance, supporting buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is up 3.2 % in 24 h, keeping the market broadly positive with 70 % green assets, which adds supportive sentiment",
       "result": "PENDING"
+    },
+    {
+      "id": 6317,
+      "created_at": "2026-12-24T22:01:15.109224+00:00",
+      "symbol": "HYPEUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $HYPE Preparing to Surge Higher",
+      "entry_low": 68.71,
+      "entry_high": 68.85,
+      "stop_loss": 66.3,
+      "take_profit": 73.74,
+      "support": 68.71,
+      "resistance": 69.85,
+      "news_line": "",
+      "technical_analysis": "EMA9, EMA21, EMA50 and EMA200 are aligned bullish, with price sitting above all of them. RSI at 59 shows room for upside, while Stochastic K (77) remains above D, indicating bullish momentum. Together they favor a long bias near the 68.71‑69.85 zone. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is in a bullish 4‑hour trend and the broader market is broadly positive, supporting upside potential for risk‑on assets like HYPE.",
+      "result": "PENDING"
     }
   ]
 }
