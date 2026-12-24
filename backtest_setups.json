@@ -106886,6 +106886,23 @@
       "technical_analysis": "Price sits above the 9, 21, 50 and 200 EMA, confirming an uptrend. MACD line is above its signal with a positive histogram, while ADX at 51 signals a strong trend. RSI at 66 and Stochastic around 54 indicate momentum still on the upside. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is modestly down 0.4% on the 24‑hour chart, while the broader crypto market shows a broadly positive breadth.",
       "result": "PENDING"
+    },
+    {
+      "id": 6288,
+      "created_at": "2026-12-24T04:40:57.967721+00:00",
+      "symbol": "TOWNSUSDT",
+      "direction": "SHORT",
+      "title": "$TOWNS Distribution Phase Ends: Downside Target Zone Set",
+      "entry_low": 0.00066,
+      "entry_high": 0.000662,
+      "stop_loss": 0.000685,
+      "take_profit": 0.000613,
+      "support": 0.000638,
+      "resistance": 0.000724,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, showing bearish momentum. Price is under the 9‑ and 21‑EMA but above the 50‑EMA, indicating short‑term weakness. RSI at 47 is neutral, while Stochastic K around 27 suggests oversold pressure. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "Bitcoin is modestly bearish, down 0.2% over 24 h, while overall market breadth stays broadly positive with 63 % of assets in",
+      "result": "PENDING"
     }
   ]
 }
