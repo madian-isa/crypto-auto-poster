@@ -107158,6 +107158,23 @@
       "technical_analysis": "RSI at 83 and Stochastic K at 86 place BABY deep in overbought territory, while price sits above the Bollinger upper band. The pair is testing the 0.0052 resistance, suggesting downside pressure toward the 0.00478 support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "Bitcoin rose 3.4% on the day and 87% of the market is green, showing broad bullish sentiment, yet BABY’s extreme overbought readings",
       "result": "PENDING"
+    },
+    {
+      "id": 6304,
+      "created_at": "2026-12-24T14:41:11.154802+00:00",
+      "symbol": "XRPUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $XRP",
+      "entry_low": 0.7895,
+      "entry_high": 0.7915,
+      "stop_loss": 0.7613,
+      "take_profit": 0.8489,
+      "support": 0.784,
+      "resistance": 0.8013,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9, 21, 50 and 200 EMA, confirming an uptrend. MACD line stays above its signal with a positive histogram, while ADX above 30 signals strong momentum. RSI and Stochastic are near overbought but order‑book shows slight bid dominance. The pair respects the 0.784 support and aims toward the 0.8013 resistance.",
+      "market_context": "BTC is in a bullish 4‑hour trend and the broader market shows 89 % green assets, supporting upside bias for XRP.",
+      "result": "PENDING"
     }
   ]
 }

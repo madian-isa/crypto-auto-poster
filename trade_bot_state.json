@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "count": 22,
+  "count": 23,
   "posted_symbols_today": [
     "DIAUSDT",
     "HOMEUSDT",
@@ -23,6 +23,7 @@
     "PLUMEUSDT",
     "ARPAUSDT",
     "BTCUSDT",
-    "BABYUSDT"
+    "BABYUSDT",
+    "XRPUSDT"
   ]
 }
