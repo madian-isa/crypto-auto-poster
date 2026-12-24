@@ -106801,6 +106801,23 @@
       "technical_analysis": "Price sits above the EMA9, EMA21 and EMA50, showing a clear bullish EMA hierarchy. RSI at 57 reinforces moderate upside momentum, while ADX above 35 confirms a strong trend. Support at 0.1958 holds near current levels. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is bearish on the daily (-2.1%) while the broader market shows a mixed breadth, providing a neutral backdrop for DIAUSDT.",
       "result": "PENDING"
+    },
+    {
+      "id": 6283,
+      "created_at": "2026-12-24T00:11:15.131240+00:00",
+      "symbol": "HOMEUSDT",
+      "direction": "LONG",
+      "title": "Bullish Divergence Flashed on $HOME Daily Chart Structure",
+      "entry_low": 0.0079,
+      "entry_high": 0.00807,
+      "stop_loss": 0.0077,
+      "take_profit": 0.008555,
+      "support": 0.00783,
+      "resistance": 0.00837,
+      "news_line": "",
+      "technical_analysis": "EMA21, EMA50 and EMA200 sit well below price while EMA9 is just above, indicating an overall uptrend. RSI at 58.9 shows room to rise, ADX at 47 confirms a strong trend, and the order‑book shows a modest buy‑side imbalance. Momentum favors a long move toward the 0.00837 resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is down 1.7% over 24 h, adding bearish pressure to the broader market, which is slightly more red than green.",
+      "result": "PENDING"
     }
   ]
 }
