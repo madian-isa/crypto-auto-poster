@@ -106852,6 +106852,23 @@
       "technical_analysis": "Price sits just below the 1‑hour resistance at 0.001078, holding above all EMA levels (9‑200) and trading with a bullish MACD histogram. ADX at 58 signals a strong trend, while order‑book shows a 16 % bid imbalance. Momentum indicators (RSI 74, Stoch K 79) are overbought but still support upward pressure overall view.",
       "market_context": "BTC shows bullish momentum on the 4‑hour chart while the daily trend is bearish; overall market breadth is broadly positive with 80",
       "result": "PENDING"
+    },
+    {
+      "id": 6286,
+      "created_at": "2026-12-24T03:01:14.895620+00:00",
+      "symbol": "RVNUSDT",
+      "direction": "LONG",
+      "title": "$RVN Holds Moving Average Support: High Probability Long Setup",
+      "entry_low": 0.000603,
+      "entry_high": 0.000607,
+      "stop_loss": 0.0005808,
+      "take_profit": 0.0006534,
+      "support": 0.000577,
+      "resistance": 0.000734,
+      "news_line": "",
+      "technical_analysis": "RVNUSDT is trading above all key EMAs and the MACD histogram is positive, indicating bullish momentum. RSI at 60.9 supports an upward bias, while ADX above 45 confirms a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is slightly down 0.6% on the 24‑hour chart, while overall market breadth remains broadly positive (71% green).",
+      "result": "PENDING"
     }
   ]
 }
