@@ -106920,6 +106920,23 @@
       "technical_analysis": "MACD is bullish with line above signal and a positive histogram. Price sits above EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. ADX at 40+ signals a strong trend. RSI at 69 indicates momentum is high but not yet overbought. The 1‑hour support at 152.93 and resistance near 156.57 frame the move.",
       "market_context": "BTC shows bullish momentum on the 4‑hour chart while the overall crypto market is broadly positive, with about 80 % of assets",
       "result": "PENDING"
+    },
+    {
+      "id": 6290,
+      "created_at": "2026-12-24T05:51:09.545736+00:00",
+      "symbol": "SOXLBUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $SOXLB Higher Timeframes",
+      "entry_low": 39.3,
+      "entry_high": 39.45,
+      "stop_loss": 37.9,
+      "take_profit": 42.325,
+      "support": 38.79,
+      "resistance": 40.76,
+      "news_line": "",
+      "technical_analysis": "MACD is bullish with a positive histogram, and RSI sits at 54, indicating modest upward momentum. ADX at 21 suggests a weak but intact trend, favoring a long bias near the 39.27 support zone. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is up 0.96% on the 4‑hour chart, while the broader market shows 80.8% green symbols, reinforcing a generally positive environment.",
+      "result": "PENDING"
     }
   ]
 }
