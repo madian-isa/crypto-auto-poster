@@ -107396,6 +107396,23 @@
       "technical_analysis": "EMA9, EMA21, EMA50 and EMA200 are aligned bullish, with price sitting above all of them. RSI at 59 shows room for upside, while Stochastic K (77) remains above D, indicating bullish momentum. Together they favor a long bias near the 68.71‑69.85 zone. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is in a bullish 4‑hour trend and the broader market is broadly positive, supporting upside potential for risk‑on assets like HYPE.",
       "result": "PENDING"
+    },
+    {
+      "id": 6318,
+      "created_at": "2026-12-24T23:01:30.746548+00:00",
+      "symbol": "SUIUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $SUI Prepares for Next Wave Up",
+      "entry_low": 0.5805,
+      "entry_high": 0.5815,
+      "stop_loss": 0.5605,
+      "take_profit": 0.622,
+      "support": 0.5741,
+      "resistance": 0.5831,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑ and 50‑EMA, confirming an uptrend. RSI at 56.6 and Stochastic K (52) above its D line show modest buying pressure. Order‑book shows a 5.7% bid‑side tilt. With nearby support at 0.5741 and resistance near 0.5831, momentum leans bullish. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC holds a bullish 4‑hour trend around $49.1k, and the overall market is broadly positive with 78.9% green assets.",
+      "result": "PENDING"
     }
   ]
 }
