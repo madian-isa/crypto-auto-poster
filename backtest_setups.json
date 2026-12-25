@@ -107753,6 +107753,23 @@
       "technical_analysis": "CHIPUSDT sits near its upper Bollinger band at $0.01973, above the EMA9, EMA21, EMA50 and EMA200, confirming bullish trend alignment. MACD histogram is positive and ADX at 52.8 signals strong momentum. RSI 68 and Stochastic over 80 show near‑overbought but still upward pressure, while order‑book imbalance favors buyers. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is in a bullish 4‑hour trend, up 3.9% on the day, and the broader crypto market is broadly positive with 70.8%",
       "result": "PENDING"
+    },
+    {
+      "id": 6339,
+      "created_at": "2026-12-25T13:50:57.135160+00:00",
+      "symbol": "ATUSDT",
+      "direction": "LONG",
+      "title": "On-Chain Metrics Confirm Strong Whale Accumulation on $AT",
+      "entry_low": 0.045,
+      "entry_high": 0.0454,
+      "stop_loss": 0.0436,
+      "take_profit": 0.0484,
+      "support": 0.045,
+      "resistance": 0.0459,
+      "news_line": "",
+      "technical_analysis": "The 1‑hour EMA9 (0.04456) sits well below the current price (0.0456) and the MACD histogram is positive, confirming bullish momentum. ADX above 30 signals a strong trend, while the order‑book shows a 6.8 % bid imbalance. A break above could open further upside toward the 0.0512 1‑hour resistance. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is up 2.3 % on the day, and market breadth is broadly positive with 62 % green assets.",
+      "result": "PENDING"
     }
   ]
 }
