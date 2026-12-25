@@ -107498,6 +107498,23 @@
       "technical_analysis": "EMA9, EMA21, EMA50 and EMA200 are all below price, confirming an uptrend. MACD line sits above its signal with a positive histogram, indicating bullish momentum. ADX at 43 shows a strong trend. Although RSI and Stochastic are overbought, the aligned EMAs and MACD keep the bias bullish toward the nearest resistance.",
       "market_context": "BTC is up 5.15% in 24h and the broader market is broadly positive, supporting risk‑on sentiment for altcoins like ZEC.",
       "result": "PENDING"
+    },
+    {
+      "id": 6324,
+      "created_at": "2026-12-25T02:51:10.174447+00:00",
+      "symbol": "PUMPUSDT",
+      "direction": "SHORT",
+      "title": "$PUMP Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 0.00325,
+      "entry_high": 0.003275,
+      "stop_loss": 0.00338,
+      "take_profit": 0.0030275,
+      "support": 0.002982,
+      "resistance": 0.003275,
+      "news_line": "",
+      "technical_analysis": "RSI at 78.7 and Stochastic K near 79 signal strong overbought pressure. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "Bitcoin trades around $49,425 on a bullish 4‑hour outlook while the daily picture is mixed. Overall market breadth is broadly positive with",
+      "result": "PENDING"
     }
   ]
 }
