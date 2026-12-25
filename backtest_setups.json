@@ -107481,6 +107481,23 @@
       "technical_analysis": "MACD is negative with the line under the signal and a bearish histogram, while price sits below the 9‑, 21‑ and 50‑EMA bands, indicating short‑term down pressure. RSI is near 40 and stochastic is deep oversold, but the dominant signals point to a bearish bias toward the 0.161 support. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC shows a bullish 4‑hour trend and a mixed daily outlook, while the broader market is broadly positive with over 80% green",
       "result": "PENDING"
+    },
+    {
+      "id": 6323,
+      "created_at": "2026-12-25T01:51:11.357723+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "LONG",
+      "title": "Smart Money Flow Increases into $ZEC Ahead of Catalysts",
+      "entry_low": 802.8,
+      "entry_high": 807.2,
+      "stop_loss": 774.7,
+      "take_profit": 865.6,
+      "support": 747.6,
+      "resistance": 820.9,
+      "news_line": "",
+      "technical_analysis": "EMA9, EMA21, EMA50 and EMA200 are all below price, confirming an uptrend. MACD line sits above its signal with a positive histogram, indicating bullish momentum. ADX at 43 shows a strong trend. Although RSI and Stochastic are overbought, the aligned EMAs and MACD keep the bias bullish toward the nearest resistance.",
+      "market_context": "BTC is up 5.15% in 24h and the broader market is broadly positive, supporting risk‑on sentiment for altcoins like ZEC.",
+      "result": "PENDING"
     }
   ]
 }
