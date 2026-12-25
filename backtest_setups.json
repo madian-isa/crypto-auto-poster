@@ -107770,6 +107770,23 @@
       "technical_analysis": "The 1‑hour EMA9 (0.04456) sits well below the current price (0.0456) and the MACD histogram is positive, confirming bullish momentum. ADX above 30 signals a strong trend, while the order‑book shows a 6.8 % bid imbalance. A break above could open further upside toward the 0.0512 1‑hour resistance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 2.3 % on the day, and market breadth is broadly positive with 62 % green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6340,
+      "created_at": "2026-12-25T14:21:07.403758+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "LONG",
+      "title": "$ETH Higher Low Structure Confirmed: Long Entry Level Reached",
+      "entry_low": 1582.0,
+      "entry_high": 1588.0,
+      "stop_loss": 1526.7,
+      "take_profit": 1701.6,
+      "support": 1558.46,
+      "resistance": 1603.64,
+      "news_line": "",
+      "technical_analysis": "MACD is bullish with line above signal and a positive histogram, while ADX above 30 confirms a strong trend. RSI at 58 shows room above neutral. Key resistance sits near 1604, on the chart support near 1558. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is bullish on 4h and 1d, up 2.7% today. The broader market has 59.8% green coins, suggesting overall positive breadth.",
+      "result": "PENDING"
     }
   ]
 }
