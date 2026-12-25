@@ -107736,6 +107736,23 @@
       "technical_analysis": "EMAs (9, 21, 50, 200) are all beneath price, confirming bullish alignment. MACD line sits above its signal with a positive histogram, adding upward momentum. ADX around 24 shows a moderate trend, while price hugs the upper Bollinger band. Together these indicators favor a long bias near the 1‑hour resistance.",
       "market_context": "BTC is on a bullish 4‑hour trend and the broader market is broadly positive, with 72% of assets green and Bitcoin up",
       "result": "PENDING"
+    },
+    {
+      "id": 6338,
+      "created_at": "2026-12-25T12:41:08.531915+00:00",
+      "symbol": "CHIPUSDT",
+      "direction": "LONG",
+      "title": "Key Support Holds Firm: $CHIP Bullish Continuation Setup Active",
+      "entry_low": 0.01948,
+      "entry_high": 0.0196,
+      "stop_loss": 0.01881,
+      "take_profit": 0.021,
+      "support": 0.0185,
+      "resistance": 0.02068,
+      "news_line": "",
+      "technical_analysis": "CHIPUSDT sits near its upper Bollinger band at $0.01973, above the EMA9, EMA21, EMA50 and EMA200, confirming bullish trend alignment. MACD histogram is positive and ADX at 52.8 signals strong momentum. RSI 68 and Stochastic over 80 show near‑overbought but still upward pressure, while order‑book imbalance favors buyers. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is in a bullish 4‑hour trend, up 3.9% on the day, and the broader crypto market is broadly positive with 70.8%",
+      "result": "PENDING"
     }
   ]
 }
