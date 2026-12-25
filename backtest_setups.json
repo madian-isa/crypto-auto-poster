@@ -107600,6 +107600,23 @@
       "technical_analysis": "MACD shows a positive histogram (+0.00018) with the line above its signal, confirming bullish momentum. Price sits above EMA9, EMA21, EMA50 and EMA200, indicating a strong uptrend. ADX at 57.6 signals a very strong trend. Although RSI (86) and Stochastic (98) are overbought, they align with the upward bias overall.",
       "market_context": "BTC is in a bullish 4.3% gain on the 4‑hour chart, and the overall market shows a broadly positive bias with 77.7%",
       "result": "PENDING"
+    },
+    {
+      "id": 6330,
+      "created_at": "2026-12-25T07:41:11.329307+00:00",
+      "symbol": "ZILUSDT",
+      "direction": "SHORT",
+      "title": "$ZIL Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.00103,
+      "entry_high": 0.00104,
+      "stop_loss": 0.001075,
+      "take_profit": 0.000955,
+      "support": 0.001018,
+      "resistance": 0.001035,
+      "news_line": "",
+      "technical_analysis": "Price sits below EMA9 (0.001069) and EMA21 (0.001083), while MACD is under its signal and the histogram is negative, signaling bearish momentum. The setup favors a short move toward the near support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is bullish (+3.6% 24h) and the broader market is broadly positive, with 71.9% of assets in green, providing overall upside sentiment",
+      "result": "PENDING"
     }
   ]
 }
