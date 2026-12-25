@@ -107617,6 +107617,23 @@
       "technical_analysis": "Price sits below EMA9 (0.001069) and EMA21 (0.001083), while MACD is under its signal and the histogram is negative, signaling bearish momentum. The setup favors a short move toward the near support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC is bullish (+3.6% 24h) and the broader market is broadly positive, with 71.9% of assets in green, providing overall upside sentiment",
       "result": "PENDING"
+    },
+    {
+      "id": 6331,
+      "created_at": "2026-12-25T08:21:13.372765+00:00",
+      "symbol": "BTCUSDT",
+      "direction": "LONG",
+      "title": "Key Support Holds Firm: $BTC Bullish Continuation Setup Active",
+      "entry_low": 49600.0,
+      "entry_high": 49700.0,
+      "stop_loss": 47900.0,
+      "take_profit": 53150.0,
+      "support": 49200.82,
+      "resistance": 49649.99,
+      "news_line": "",
+      "technical_analysis": "BTC is trading above its 9, 21, 50 and 200‑EMA, with MACD histogram +10 confirming bullish momentum. ADX at 36 shows a strong trend. RSI at 69 hints near overbought but still supportive. Stochastic is slightly mixed, while order‑book shows modest ask pressure. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is up 3.35% in the last 24 hours and the broader market is broadly positive, with 71.4% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
