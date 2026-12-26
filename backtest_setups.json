@@ -108195,6 +108195,23 @@
       "technical_analysis": "EMA9 and EMA21 sit above price while MACD histogram is negative, indicating bearish momentum. RSI at 43 and ADX 16 show weak downtrend. Price is near the 0.1285 resistance, supporting a short bias. The 1H/4H swing sets resistance at 0.1285 and support at 0.1266, framing the Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish 4‑hour trend and the broader market is broadly negative, with more red than green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6365,
+      "created_at": "2026-12-26T06:20:55.691007+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "SHORT",
+      "title": "$SOL Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 60.5,
+      "entry_high": 60.6,
+      "stop_loss": 62.72,
+      "take_profit": 56.21,
+      "support": 59.59,
+      "resistance": 60.64,
+      "news_line": "",
+      "technical_analysis": "Short bias dominates: price sits below the 9‑, 21‑ and 50‑EMA and MACD histogram is firmly negative, indicating bearish momentum. RSI at 33 and Stochastic K at 16 signal oversold conditions but do not outweigh the downtrend. The 1H resistance at 60.64 acts as a ceiling, with support near 59.59.",
+      "market_context": "BTC is down 1.5% over 24 h and market breadth is broadly negative (71.9% red), adding pressure on SOL.",
+      "result": "PENDING"
     }
   ]
 }
