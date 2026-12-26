@@ -108348,6 +108348,23 @@
       "technical_analysis": "Short bias dominates SUI. MACD sits below its signal with a negative histogram, and price trades beneath the EMA9, EMA21 and EMA50, confirming downtrend. RSI at 36 and Stochastic K at 13 indicate oversold conditions, while ADX at 23 shows weak momentum. The 1‑hour swing places resistance at 0.579, supporting the short setup.",
       "market_context": "BTC is in a short‑term bearish phase, down 0.55% on 24h, while the broader market shows 70.8% red assets and broadly negative",
       "result": "PENDING"
+    },
+    {
+      "id": 6374,
+      "created_at": "2026-12-26T14:21:05.523673+00:00",
+      "symbol": "DOGEUSDT",
+      "direction": "SHORT",
+      "title": "Overbought Indicators Signal Impending Correction for $DOGE",
+      "entry_low": 0.04935,
+      "entry_high": 0.04945,
+      "stop_loss": 0.0512,
+      "take_profit": 0.0458,
+      "support": 0.04908,
+      "resistance": 0.04953,
+      "news_line": "",
+      "technical_analysis": "MACD sits below its signal with a negative histogram, while RSI at 42.6 and Stochastic K/D in the high‑20s point to weakening momentum. Price is under the EMA21 and EMA50, and ADX around 28 confirms a moderate trend. The pair respects a 1‑hour resistance near 0.04953 and support at 0.04908, suggesting short bias.",
+      "market_context": "Bitcoin’s 4‑hour chart remains bullish, trading above its EMA20/50, yet the 24‑hour price slipped modestly and the broader market is broadly negative",
+      "result": "PENDING"
     }
   ]
 }
