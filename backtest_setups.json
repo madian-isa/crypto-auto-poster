@@ -108416,6 +108416,23 @@
       "technical_analysis": "Price sits above EMA9, EMA21, EMA50 and EMA200, indicating bullish alignment. The orderbook shows a bid‑side imbalance (55% bids), supporting upward pressure. Overall momentum leans higher. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is down 0.285% on the day, with market breadth broadly negative (60.2% red).",
       "result": "PENDING"
+    },
+    {
+      "id": 6378,
+      "created_at": "2026-12-26T17:50:52.272233+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "LONG",
+      "title": "Smart Money Flow Increases into $ETH Ahead of Catalysts",
+      "entry_low": 1574.0,
+      "entry_high": 1575.0,
+      "stop_loss": 1511.52,
+      "take_profit": 1700.46,
+      "support": 1572.64,
+      "resistance": 1582.25,
+      "news_line": "",
+      "technical_analysis": "MACD shows a positive histogram (+0.68) with the line above the signal, while Stochastic K at 83 signals strong upward momentum. RSI sits near 53, and a modest bid‑side order‑book imbalance supports the upside. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC 4h trend remains bullish above its 20‑EMA, while the 1d view is mixed; BTC price slipped 0.06% over 24h and market",
+      "result": "PENDING"
     }
   ]
 }
