@@ -1,10 +1,11 @@
 {
   "date": "2026-12-26",
-  "count": 4,
+  "count": 5,
   "posted_symbols_today": [
     "CATIUSDT",
     "ATUSDT",
     "MOVEUSDT",
-    "SUPERUSDT"
+    "SUPERUSDT",
+    "MEUSDT"
   ]
 }
