@@ -108144,6 +108144,23 @@
       "technical_analysis": "MACD histogram is negative, Stochastic K sits below its D line, and price is under the 9‑ and 21‑period EMAs, all pointing bearish. The pair is testing a tight resistance around 0.06181, suggesting short bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC shows a bullish 4‑hour trend while the daily picture is mixed. BTC is up 0.144 % in 24 h, with market",
       "result": "PENDING"
+    },
+    {
+      "id": 6362,
+      "created_at": "2026-12-26T04:31:12.106357+00:00",
+      "symbol": "BMTUSDT",
+      "direction": "SHORT",
+      "title": "$BMT Derivative Data Shows Heavy Long Liquidations Incoming",
+      "entry_low": 0.0162,
+      "entry_high": 0.01626,
+      "stop_loss": 0.0168792,
+      "take_profit": 0.0149316,
+      "support": 0.01569,
+      "resistance": 0.01626,
+      "news_line": "",
+      "technical_analysis": "Indicators point to downside pressure. Price sits under EMA9, EMA21 and EMA50, while MACD line is below its signal and the histogram is negative, confirming bearish momentum. ADX at 35 shows a strong trend. Stochastic K/D are in the low single digits, and price is below the lower Bollinger Band, suggesting further downside.",
+      "market_context": "BTC is down 0.8% over 24 h, with a bearish price action and the broader market showing 71.5% red, indicating overall negative",
+      "result": "PENDING"
     }
   ]
 }
