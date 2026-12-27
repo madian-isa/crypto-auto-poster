@@ -109079,6 +109079,23 @@
       "technical_analysis": "CFG is trading just above its 9‑, 21‑ and 50‑EMA, keeping the price in an upward EMA ladder while ADX at 45 confirms a strong trend. RSI sits at 54, indicating neutral‑to‑bullish momentum. The setup favors a long bias. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC remains bullish on the 4‑hour chart, trading near $49.9k, while the daily picture is mixed. Overall market breadth is roughly balanced",
       "result": "PENDING"
+    },
+    {
+      "id": 6417,
+      "created_at": "2026-12-27T21:01:23.290840+00:00",
+      "symbol": "XRPUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Continuation Pattern Confirmed on $XRP Chart Structure",
+      "entry_low": 0.8035,
+      "entry_high": 0.8055,
+      "stop_loss": 0.834,
+      "take_profit": 0.7455,
+      "support": 0.7995,
+      "resistance": 0.8065,
+      "news_line": "",
+      "technical_analysis": "Price sits below the 9‑, 21‑ and 50‑EMA, confirming a short‑term downtrend. MACD remains negative with a bearish histogram, while the stochastic K (34.9) is under its D line (62.2), indicating weakening momentum. RSI at 42 is neutral. Despite a modest bid‑side order‑book imbalance, the combined signals favor a short bias.",
+      "market_context": "BTC shows a bullish 4‑hour trend while the daily picture is mixed, with a modest 0.84% rise and near‑even market breadth.",
+      "result": "PENDING"
     }
   ]
 }
