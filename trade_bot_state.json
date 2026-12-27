@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "count": 34,
+  "count": 35,
   "posted_symbols_today": [
     "MOVEUSDT",
     "CATIUSDT",
@@ -35,6 +35,7 @@
     "XRPUSDT",
     "NEARUSDT",
     "FFUSDT",
-    "ZILUSDT"
+    "ZILUSDT",
+    "LTCUSDT"
   ]
 }
