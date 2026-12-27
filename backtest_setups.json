@@ -108994,6 +108994,23 @@
       "technical_analysis": "MACD line sits just above its signal with a small positive histogram, and Stochastic K/D are in the mid‑60s, both indicating upward momentum. ADX above 30 confirms a strong trend. Price is holding just above the 1‑hour support at 0.04823 and below the near‑term resistance at 0.04869, suggesting a modest bullish bias.",
       "market_context": "BTC is in a bullish 4‑hour trend and up 1.08% on the day, while overall market breadth is slightly green (55.4% up).",
       "result": "PENDING"
+    },
+    {
+      "id": 6412,
+      "created_at": "2026-12-27T17:01:25.598449+00:00",
+      "symbol": "THEUSDT",
+      "direction": "SHORT",
+      "title": "Bearish Continuation Pattern Confirmed on $THE Chart Structure",
+      "entry_low": 0.0272,
+      "entry_high": 0.0274,
+      "stop_loss": 0.0285,
+      "take_profit": 0.0249,
+      "support": 0.0205,
+      "resistance": 0.0275,
+      "news_line": "",
+      "technical_analysis": "All signs point to a short bias. RSI sits at 94.2 and Stochastic K at 100, indicating extreme overbought conditions. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
+      "market_context": "BTC is bullish on the 4‑hour chart, trading near $49,885, while the broader market shows a slight green bias (55 % up).",
+      "result": "PENDING"
     }
   ]
 }
