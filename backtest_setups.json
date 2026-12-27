@@ -109045,6 +109045,23 @@
       "technical_analysis": "Stochastic K at 5.9 shows deep oversold pressure, and the order‑book reveals a 40% bid‑side imbalance, suggesting buying interest. Price sits just above the lower Bollinger band and near the 1‑hour support of 0.0499. EMA9/21/50 sit above the market while EMA200 is below, supporting a near‑term long bias. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is in a bullish 4‑hour trend, and the broader market is broadly positive with 67.4% green assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6415,
+      "created_at": "2026-12-27T19:41:14.571444+00:00",
+      "symbol": "ENAUSDT",
+      "direction": "LONG",
+      "title": "$ENA Buying Pressure Rises as Bulls Test Key Resistance",
+      "entry_low": 0.1307,
+      "entry_high": 0.131,
+      "stop_loss": 0.126,
+      "take_profit": 0.14055,
+      "support": 0.1279,
+      "resistance": 0.1318,
+      "news_line": "",
+      "technical_analysis": "The price sits above the EMA9, EMA21 and EMA200, while the MACD histogram is positive and the RSI is in the mid‑55s, indicating bullish momentum. With support near 0.1279 and resistance at 0.1318, the setup leans long. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a bullish 4‑hour trend, up 1.5% on the day, and overall market breadth is broadly positive (63% green).",
+      "result": "PENDING"
     }
   ]
 }
