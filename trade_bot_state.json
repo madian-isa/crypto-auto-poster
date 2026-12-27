@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "count": 7,
+  "count": 8,
   "posted_symbols_today": [
     "MOVEUSDT",
     "CATIUSDT",
@@ -8,6 +8,7 @@
     "SAHARAUSDT",
     "BIGTIMEUSDT",
     "MEUSDT",
-    "DYMUSDT"
+    "DYMUSDT",
+    "HOMEUSDT"
   ]
 }
