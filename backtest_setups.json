@@ -109130,6 +109130,23 @@
       "technical_analysis": "RSI at 14.27 and Stochastic K/D around 6 signal deep oversold conditions, while price sits below the lower Bollinger Band. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a bullish 4‑hour trend, while the broader market shows mixed sentiment with 37.4% green and 62.6% red, indicating overall",
       "result": "PENDING"
+    },
+    {
+      "id": 6420,
+      "created_at": "2026-12-27T22:51:07.208809+00:00",
+      "symbol": "ZILUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $ZIL Higher Timeframes",
+      "entry_low": 0.001084,
+      "entry_high": 0.001092,
+      "stop_loss": 0.00104448,
+      "take_profit": 0.00117504,
+      "support": 0.001084,
+      "resistance": 0.001131,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9, 21, 50 and 200 EMA lines and the MACD histogram is positive, showing clear bullish momentum. RSI is near 69, indicating strength, while ADX around 24 points to a modest trend. With 1‑hour support at 0.001084 and resistance at 0.001131, the bias is long. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is modestly bullish (+0.6%) but overall market breadth is negative, with 36% green versus 64% red, suggesting a cautiously optimistic backdrop",
+      "result": "PENDING"
     }
   ]
 }
