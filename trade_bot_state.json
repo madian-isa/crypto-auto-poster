@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "count": 20,
+  "count": 21,
   "posted_symbols_today": [
     "MOVEUSDT",
     "CATIUSDT",
@@ -21,6 +21,7 @@
     "PIXELUSDT",
     "PROMUSDT",
     "ETHUSDT",
-    "BTCUSDT"
+    "BTCUSDT",
+    "ZECUSDT"
   ]
 }
