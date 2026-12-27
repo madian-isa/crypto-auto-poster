@@ -109164,6 +109164,23 @@
       "technical_analysis": "Current price sits below EMA9, EMA21, EMA50 and EMA200, confirming bearish alignment. MACD histogram remains negative and the orderbook shows a 4.8 % sell‑side imbalance, reinforcing downside pressure. Although RSI (35) and Stochastic (K 5) are in oversold territory, the prevailing signals favor a short setup near the 1‑hour resistance of 42.25.",
       "market_context": "BTC is in a bearish 24‑hour move and overall market breadth is broadly negative, with 65.4 % red assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6422,
+      "created_at": "2026-12-27T23:51:02.338368+00:00",
+      "symbol": "WLDUSDT",
+      "direction": "SHORT",
+      "title": "$WLD Open Interest Drops Rapidly: Long Squeeze Underway",
+      "entry_low": 0.25,
+      "entry_high": 0.253,
+      "stop_loss": 0.262,
+      "take_profit": 0.2305,
+      "support": 0.2444,
+      "resistance": 0.2563,
+      "news_line": "",
+      "technical_analysis": "MACD is below its signal with a negative histogram, and price sits under the EMA9/21/50, indicating bearish momentum. RSI at 38 and Stochastic K around 24 show the market nearing oversold levels, but the lower Bollinger band also suggests a short‑term floor. The 1‑hour swing high at 0.2563 and low at 0.2444 frame the trade.",
+      "market_context": "BTC is in a bullish 4‑hour trend while overall market breadth is broadly negative, with 78% of assets down. This backdrop supports",
+      "result": "PENDING"
     }
   ]
 }
