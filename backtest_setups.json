@@ -109011,6 +109011,23 @@
       "technical_analysis": "All signs point to a short bias. RSI sits at 94.2 and Stochastic K at 100, indicating extreme overbought conditions. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure. The nearby resistance and support levels frame the current market structure.",
       "market_context": "BTC is bullish on the 4‑hour chart, trading near $49,885, while the broader market shows a slight green bias (55 % up).",
       "result": "PENDING"
+    },
+    {
+      "id": 6413,
+      "created_at": "2026-12-27T17:51:15.245709+00:00",
+      "symbol": "BNBUSDT",
+      "direction": "LONG",
+      "title": "Technical Signals Turn Positive as Market Momentum Builds",
+      "entry_low": 468.8,
+      "entry_high": 469.2,
+      "stop_loss": 452.0,
+      "take_profit": 503.0,
+      "support": 468.5,
+      "resistance": 470.5,
+      "news_line": "",
+      "technical_analysis": "The EMA series (9,21,50,200) are all below price, confirming an uptrend. MACD line sits above its signal with a positive histogram, adding bullish momentum. RSI at 59 supports continued buying, while Stochastic at 80/73.75 shows overbought but still upward pressure. Price holds near the 1‑hour resistance at 470.5, suggesting a long bias.",
+      "market_context": "BTC shows bullish momentum on the 4‑hour chart and mixed on the daily, while overall spot market remains 59 % green, providing",
+      "result": "PENDING"
     }
   ]
 }
