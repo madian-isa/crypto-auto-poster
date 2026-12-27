@@ -108875,6 +108875,23 @@
       "technical_analysis": "PROM is trading below the 4‑hour resistance at 4.174, but several bullish signals dominate. The MACD line sits above its signal with a positive 0.029 histogram, and price rests above the EMA9, EMA21, EMA50 and EMA200, confirming an uptrend. ADX at 41 shows a strong trend, RSI at 67 adds pressure, and the order‑book shows a 15% bid‑side imbalance.",
       "market_context": "BTC is marginally bullish on the 4‑hour chart, up 0.89% in 24 h, while the broader market shows mixed breadth with 56%",
       "result": "PENDING"
+    },
+    {
+      "id": 6405,
+      "created_at": "2026-12-27T11:31:07.937637+00:00",
+      "symbol": "ETHUSDT",
+      "direction": "LONG",
+      "title": "$ETH Reclaims Key Resistance Level: Flip to Support Complete",
+      "entry_low": 1588.0,
+      "entry_high": 1590.0,
+      "stop_loss": 1533.0,
+      "take_profit": 1701.0,
+      "support": 1574.16,
+      "resistance": 1592.0,
+      "news_line": "",
+      "technical_analysis": "ETH is trading above its EMA9, EMA21, EMA50 and EMA200, confirming an upward bias. MACD shows a positive histogram (1.73) with the line above the signal, while RSI sits at 60.7, indicating solid momentum. Order‑book pressure favors bids (13.8% imbalance). The price respects the 1‑hour support around 1,574 and faces resistance near 1,592.",
+      "market_context": "BTC remains bullish on the 4‑hour chart, up 0.98% in 24 h, while broader market shows a slight green bias (54.7% up).",
+      "result": "PENDING"
     }
   ]
 }
