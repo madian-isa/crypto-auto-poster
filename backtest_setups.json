@@ -108705,6 +108705,23 @@
       "technical_analysis": "HOME is trading below its short‑term EMAs (9,21,50) while staying above the 200 EMA, indicating bearish pressure. RSI at 37 and Stochastic K/D in the low 20s signal oversold momentum turning down. MACD line sits under its signal with a negative histogram. The price sits near the 0.00766 resistance, supporting a short bias.",
       "market_context": "BTC is bullish on the 4‑hour chart but mixed on the daily; the broader crypto market shows 41.9% green and 58.1% red",
       "result": "PENDING"
+    },
+    {
+      "id": 6395,
+      "created_at": "2026-12-27T05:41:00.283473+00:00",
+      "symbol": "FOGOUSDT",
+      "direction": "SHORT",
+      "title": "$FOGO Loses Key Demand Zone: Next Support Level Unprotected",
+      "entry_low": 0.00128,
+      "entry_high": 0.001285,
+      "stop_loss": 0.00133,
+      "take_profit": 0.0011875,
+      "support": 0.00125,
+      "resistance": 0.00129,
+      "news_line": "",
+      "technical_analysis": "The short‑term EMA9, EMA21 and EMA50 all sit above the current price, confirming a downtrend. RSI at 34 and Stochastic K/D in the mid‑teens signal oversold momentum but still below neutral, while MACD histogram remains negative. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bullish 4‑hour trend while the overall market shows mixed breadth, with 40.7 % green and 59.3 % red.",
+      "result": "PENDING"
     }
   ]
 }
