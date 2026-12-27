@@ -108892,6 +108892,23 @@
       "technical_analysis": "ETH is trading above its EMA9, EMA21, EMA50 and EMA200, confirming an upward bias. MACD shows a positive histogram (1.73) with the line above the signal, while RSI sits at 60.7, indicating solid momentum. Order‑book pressure favors bids (13.8% imbalance). The price respects the 1‑hour support around 1,574 and faces resistance near 1,592.",
       "market_context": "BTC remains bullish on the 4‑hour chart, up 0.98% in 24 h, while broader market shows a slight green bias (54.7% up).",
       "result": "PENDING"
+    },
+    {
+      "id": 6406,
+      "created_at": "2026-12-27T12:41:12.441251+00:00",
+      "symbol": "BTCUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $BTC as Volume Spikes Upward",
+      "entry_low": 50000.0,
+      "entry_high": 50044.73,
+      "stop_loss": 48000.0,
+      "take_profit": 54067.095,
+      "support": 49277.1,
+      "resistance": 50143.45,
+      "news_line": "",
+      "technical_analysis": "RSI at 66 and Stochastic above 80 show strong upward momentum. MACD histogram is solidly positive, and the MACD line sits well above its signal. EMA9‑21‑50‑200 all sit below price, confirming an uptrend. Order‑book shows a 23% bid imbalance, and price is trading just above the Bollinger upper band, with key support at ~49,277 and resistance near 50,144.",
+      "market_context": "BTC is up 1.09% in the last 24 h and market breadth shows 56.8% green, indicating overall bullish sentiment.",
+      "result": "PENDING"
     }
   ]
 }
