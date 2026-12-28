@@ -109640,6 +109640,23 @@
       "technical_analysis": "MACD shows a bullish crossover with the line above the signal and a positive histogram. ADX at 34.8 confirms a strong trend. Order‑book imbalance favors bids (+8.8%). RSI at 38 suggests modest upside potential. With price holding above the 1‑hour support (0.04682) and near the 0.0475 resistance, momentum leans upward.",
       "market_context": "BTC is in a bearish 4‑hour and daily trend, down 3% on the day, while the broader market is broadly negative with",
       "result": "PENDING"
+    },
+    {
+      "id": 6450,
+      "created_at": "2026-12-28T19:31:19.000786+00:00",
+      "symbol": "BANANAUSDT",
+      "direction": "LONG",
+      "title": "$BANANA Holds Moving Average Support: High Probability Long Setup",
+      "entry_low": 2.376,
+      "entry_high": 2.399,
+      "stop_loss": 2.293,
+      "take_profit": 2.5765,
+      "support": 2.399,
+      "resistance": 3.38,
+      "news_line": "",
+      "technical_analysis": "Price sits above all EMA lines and EMA200, RSI at 67, MACD histogram positive, ADX 54 indicating strong trend, stochastic K above D. Order‑book shows a 19% bid imbalance. The price is also just above the upper Bollinger Band, confirming upward pressure. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is bearish on the 1‑day chart, down 3.44% and showing a mixed 4‑hour trend, while overall market breadth is 87.9% red",
+      "result": "PENDING"
     }
   ]
 }
