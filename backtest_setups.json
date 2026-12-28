@@ -109691,6 +109691,23 @@
       "technical_analysis": "Price sits below EMA9, EMA21, EMA50 and EMA200, confirming a downtrend. MACD line remains under its signal, and ADX at 31.7 shows a strong trend. RSI 26.6 and Stochastic K 11.3 signal oversold conditions, but the bearish EMA and MACD bias favor a short setup near the 0.04525 resistance. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish daily trend with a 2.3% drop, and the broader market is broadly negative, with only 14% of",
       "result": "PENDING"
+    },
+    {
+      "id": 6453,
+      "created_at": "2026-12-28T21:10:57.333242+00:00",
+      "symbol": "LINKUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $LINK 4-Hour Timeframe",
+      "entry_low": 7.45,
+      "entry_high": 7.458,
+      "stop_loss": 7.19,
+      "take_profit": 7.982,
+      "support": 7.445,
+      "resistance": 7.548,
+      "news_line": "",
+      "technical_analysis": "Price sits at the 1‑hour support zone while RSI is near oversold at 32 and the stochastic is low, suggesting upward bias. MACD line sits above its signal, offering a bullish cue. ADX above 38 confirms a strong trend, and the order‑book shows a ~19% bid imbalance. Together these signals favor a potential bounce.",
+      "market_context": "BTC is in a bearish 1‑day trend and the broader market is broadly negative, with 85% of assets in red.",
+      "result": "PENDING"
     }
   ]
 }
