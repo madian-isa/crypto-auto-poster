@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "count": 18,
+  "count": 19,
   "posted_symbols_today": [
     "HOMEUSDT",
     "THEUSDT",
@@ -19,6 +19,7 @@
     "ETHUSDT",
     "BTCUSDT",
     "HOLOUSDT",
-    "LTCUSDT"
+    "LTCUSDT",
+    "DYMUSDT"
   ]
 }
