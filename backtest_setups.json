@@ -109334,6 +109334,23 @@
       "technical_analysis": "RSI at 25 and Stochastic K below 10 signal deep oversold conditions, but MACD is negative and the price sits beneath the 9, 21, 50 and 200 EMA lines, confirming bearish momentum. ADX above 45 shows a strong trend, and the order‑book imbalance favors sellers, pointing to a short bias.",
       "market_context": "BTC is down 2.06% on the 4‑hour chart, with mixed short‑term trend but a bearish daily outlook, and the broader market is",
       "result": "PENDING"
+    },
+    {
+      "id": 6432,
+      "created_at": "2026-12-28T07:01:25.054384+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "SHORT",
+      "title": "$NEAR Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 2.14,
+      "entry_high": 2.155,
+      "stop_loss": 2.225,
+      "take_profit": 1.9925,
+      "support": 2.108,
+      "resistance": 2.218,
+      "news_line": "",
+      "technical_analysis": "The EMA series (9‑21‑50‑200) sit above price, confirming a downtrend. MACD histogram stays negative and ADX at 32 signals a strong bearish trend. Although RSI (27.8) and Stochastic (9.8) are oversold, the prevailing trend favors shorts near the 2.218 resistance. Volume surged 120% and the order book shows a 10.9% bid‑side imbalance, adding downside pressure.",
+      "market_context": "BTC is bearish on daily and 4‑hour charts, and the broader crypto market is broadly negative with 88.7% of assets red, reinforcing",
+      "result": "PENDING"
     }
   ]
 }
