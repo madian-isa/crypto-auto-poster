@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "count": 7,
+  "count": 8,
   "posted_symbols_today": [
     "HOMEUSDT",
     "THEUSDT",
@@ -8,6 +8,7 @@
     "BIGTIMEUSDT",
     "FFUSDT",
     "ATUSDT",
-    "STRKUSDT"
+    "STRKUSDT",
+    "SAHARAUSDT"
   ]
 }
