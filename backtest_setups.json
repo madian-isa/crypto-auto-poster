@@ -109351,6 +109351,23 @@
       "technical_analysis": "The EMA series (9‑21‑50‑200) sit above price, confirming a downtrend. MACD histogram stays negative and ADX at 32 signals a strong bearish trend. Although RSI (27.8) and Stochastic (9.8) are oversold, the prevailing trend favors shorts near the 2.218 resistance. Volume surged 120% and the order book shows a 10.9% bid‑side imbalance, adding downside pressure.",
       "market_context": "BTC is bearish on daily and 4‑hour charts, and the broader crypto market is broadly negative with 88.7% of assets red, reinforcing",
       "result": "PENDING"
+    },
+    {
+      "id": 6433,
+      "created_at": "2026-12-28T07:11:13.202687+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "Strong Rejection at Trendline Resistance: $ZEC Short Entry",
+      "entry_low": 785.0,
+      "entry_high": 788.0,
+      "stop_loss": 817.96,
+      "take_profit": 723.58,
+      "support": 768.1,
+      "resistance": 808.2,
+      "news_line": "",
+      "technical_analysis": "RSI at 34.5 and Stochastic K/D below 12 signal oversold conditions, but MACD is deep in negative territory and sits beneath its signal line, confirming bearish momentum. Price is under EMA9, EMA21 and EMA50, while ADX at 13 shows a weak trend. The 1H/4H resistance at 808.2 frames the short bias.",
+      "market_context": "BTC is in a bearish daily trend and the broader market is broadly negative, with 90% of assets down. This backdrop supports",
+      "result": "PENDING"
     }
   ]
 }
