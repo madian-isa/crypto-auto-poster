@@ -110201,6 +110201,23 @@
       "technical_analysis": "RSI at 20.7 and stochastic K at 8.4 signal oversold conditions, while MACD remains negative and price sits below EMA9‑200 and the lower Bollinger Band. Combined bearish momentum and a clear resistance near 68.5 make the short side the stronger bias. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish",
       "market_context": "BTC shows bearish momentum on the daily chart and mixed signals on the 4‑hour timeframe, aligning with overall market weakness.",
       "result": "PENDING"
+    },
+    {
+      "id": 6483,
+      "created_at": "2026-12-29T20:11:02.968603+00:00",
+      "symbol": "ZRXUSDT",
+      "direction": "LONG",
+      "title": "$ZRX Buying Pressure Rises as Bulls Test Key Resistance",
+      "entry_low": 0.0657,
+      "entry_high": 0.066,
+      "stop_loss": 0.063216,
+      "take_profit": 0.071118,
+      "support": 0.0634,
+      "resistance": 0.0855,
+      "news_line": "",
+      "technical_analysis": "ZRX is trading above its EMA9, EMA21, EMA50 and EMA200, showing a clear bullish alignment. ADX at 53 signals a strong trend, while the Stochastic K at ~30 hints at upward reversal. RSI sits near 55, supporting moderate buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is down 1.65% over 24 h, indicating bearish momentum, while overall market breadth is mixed with 47.2% green and 52.8% red",
+      "result": "PENDING"
     }
   ]
 }
