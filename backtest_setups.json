@@ -110048,6 +110048,23 @@
       "technical_analysis": "MACD histogram is positive and the line sits above its signal, confirming bullish momentum. The price trades above the 9‑, 21‑ and 50‑EMA, showing an uptrend. ADX at 34 indicates a strong trend. Although RSI (79.5) and Stochastic (99.6) signal overbought conditions, the market respects the 0.003256 support and heads toward the 0.003564 resistance.",
       "market_context": "Bitcoin is modestly bullish, up 0.099% on the 4‑hour frame, while the overall market shows a broadly positive breadth with 66.6% green",
       "result": "PENDING"
+    },
+    {
+      "id": 6474,
+      "created_at": "2026-12-29T13:21:12.967504+00:00",
+      "symbol": "UNIUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $UNI Prepares for Next Wave Up",
+      "entry_low": 4.621,
+      "entry_high": 4.653,
+      "stop_loss": 4.44,
+      "take_profit": 5.031,
+      "support": 4.621,
+      "resistance": 4.659,
+      "news_line": "",
+      "technical_analysis": "The price sits just above the EMA9 (4.661) and EMA21 (4.623), while RSI at 56 signals mild bullish momentum. ADX at 29 confirms a strong trend, and order‑book imbalance shows 44% buying pressure. With support at 4.621 and resistance near 4.659, indicators favor a long bias. Current volume contraction suggests a pause, but the overall setup remains intact.",
+      "market_context": "BTC is slightly bearish, down 0.4% on the 24h chart, while the broader crypto market shows a broadly positive breadth with 64%",
+      "result": "PENDING"
     }
   ]
 }
