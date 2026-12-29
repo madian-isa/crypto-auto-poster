@@ -110133,6 +110133,23 @@
       "technical_analysis": "CETUS is showing strong bullish bias. Order‑book imbalance favors bids (≈26% more buying). Together these signals point to upward momentum toward the 0.01656 resistance level. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is in a mixed 4‑hour trend but daily remains bearish, with price near $48.3k, adding slight pressure to risk assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6479,
+      "created_at": "2026-12-29T16:31:07.166483+00:00",
+      "symbol": "YBUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $YB Preparing to Surge Higher",
+      "entry_low": 0.0535,
+      "entry_high": 0.0545,
+      "stop_loss": 0.051,
+      "take_profit": 0.06,
+      "support": 0.0512,
+      "resistance": 0.0608,
+      "news_line": "",
+      "technical_analysis": "MACD shows a bullish crossover with a positive histogram, and price sits above the 9, 21, 50 and 200 EMA lines, confirming upward momentum. ADX at 49 signals a strong trend. Overall bias remains bullish. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a mild 24‑hour decline of 0.4% and shows a bearish trend on both 4‑hour and daily charts, while the",
+      "result": "PENDING"
     }
   ]
 }
