@@ -110065,6 +110065,23 @@
       "technical_analysis": "The price sits just above the EMA9 (4.661) and EMA21 (4.623), while RSI at 56 signals mild bullish momentum. ADX at 29 confirms a strong trend, and order‑book imbalance shows 44% buying pressure. With support at 4.621 and resistance near 4.659, indicators favor a long bias. Current volume contraction suggests a pause, but the overall setup remains intact.",
       "market_context": "BTC is slightly bearish, down 0.4% on the 24h chart, while the broader crypto market shows a broadly positive breadth with 64%",
       "result": "PENDING"
+    },
+    {
+      "id": 6475,
+      "created_at": "2026-12-29T13:31:20.047845+00:00",
+      "symbol": "ZROUSDT",
+      "direction": "SHORT",
+      "title": "$ZRO Volume Decreases on Rally: Weak Buyers Exposed",
+      "entry_low": 0.518,
+      "entry_high": 0.523,
+      "stop_loss": 0.545,
+      "take_profit": 0.4715,
+      "support": 0.507,
+      "resistance": 0.565,
+      "news_line": "",
+      "technical_analysis": "RSI at 28 and Stochastic K near 13 signal oversold conditions, while MACD histogram remains negative, confirming bearish momentum. ADX above 32 shows a strong trend, and price sits below EMA9, EMA21, EMA50 and EMA200. The pair is testing the 0.52 resistance, favoring a short bias on the current chart.",
+      "market_context": "Bitcoin slipped 0.6% in 24h, showing mixed 4‑hour signals, while overall market breadth remains broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
