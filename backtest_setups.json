@@ -109929,6 +109929,23 @@
       "technical_analysis": "Price sits above the EMA9, EMA21, EMA50 and EMA200, confirming a bullish trend. MACD shows a positive histogram and the line is above its signal, while ADX at 45 signals strong momentum. RSI and Stochastic are overbought, yet order‑book imbalance favors bids, supporting upward pressure near the 0.000424 resistance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 1.8% in 24 h, with mixed 4‑hour and daily trends, while overall market breadth is broadly positive (77.6% green).",
       "result": "PENDING"
+    },
+    {
+      "id": 6467,
+      "created_at": "2026-12-29T08:11:14.408187+00:00",
+      "symbol": "EDENUSDT",
+      "direction": "LONG",
+      "title": "Bullish Momentum Is Building: Can $EDEN Continue Its Breakout?",
+      "entry_low": 0.0502,
+      "entry_high": 0.0505,
+      "stop_loss": 0.0484,
+      "take_profit": 0.05425,
+      "support": 0.05018,
+      "resistance": 0.05694,
+      "news_line": "",
+      "technical_analysis": "RSI at 74 and Stoch near 100 flag overbought, but ADX 27 shows a still‑strong trend. Price holds above 1‑hour support 0.05018, favoring a long move toward 0.05694 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is up 0.8% in 24 h, market breadth is broadly positive with 75 % green tickers, supporting overall bullish sentiment.",
+      "result": "PENDING"
     }
   ]
 }
