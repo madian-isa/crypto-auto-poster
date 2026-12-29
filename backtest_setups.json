@@ -109759,6 +109759,23 @@
       "technical_analysis": "The price sits above EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. MACD histogram is positive and MACD line exceeds its signal, while ADX at 71 shows very strong momentum. Stochastic is above 60 and RSI near 74, indicating bullish pressure near the 0.01431 resistance on the 1H chart and aligns with the 4H swing structure.",
       "market_context": "BTC is down 0.5% on the 24‑hour chart, keeping the broader market broadly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 6457,
+      "created_at": "2026-12-29T01:21:06.716730+00:00",
+      "symbol": "FRAXUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $FRAX Preparing to Surge Higher",
+      "entry_low": 0.459,
+      "entry_high": 0.462,
+      "stop_loss": 0.444,
+      "take_profit": 0.4935,
+      "support": 0.4586,
+      "resistance": 0.4698,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is positive, indicating bullish momentum. RSI at 52.9 is neutral‑slightly bullish, and the pair currently respects a support around 0.4586 and resistance near 0.4698. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
+      "market_context": "BTC is slightly bearish over the past 24 hours (-0.11%) and the overall market is broadly negative, with about 70% of assets",
+      "result": "PENDING"
     }
   ]
 }
