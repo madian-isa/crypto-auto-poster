@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "count": 26,
+  "count": 27,
   "posted_symbols_today": [
     "HOMEUSDT",
     "FRAXUSDT",
@@ -27,6 +27,7 @@
     "CETUSUSDT",
     "YBUSDT",
     "BTCUSDT",
-    "ALGOUSDT"
+    "ALGOUSDT",
+    "HYPEUSDT"
   ]
 }
