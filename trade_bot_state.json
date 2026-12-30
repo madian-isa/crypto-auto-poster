@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "count": 16,
+  "count": 17,
   "posted_symbols_today": [
     "BANANAUSDT",
     "FRAXUSDT",
@@ -17,6 +17,7 @@
     "DIAUSDT",
     "REDUSDT",
     "ZAMAUSDT",
-    "SUPERUSDT"
+    "SUPERUSDT",
+    "NEARUSDT"
   ]
 }

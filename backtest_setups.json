@@ -110575,6 +110575,23 @@
       "technical_analysis": "MACD shows a strong positive histogram and the MACD line sits well above its signal, confirming bullish momentum. EMA9, EMA21, EMA50 and EMA200 are all below price, indicating an uptrend. ADX at 32 signals a firm trend, while RSI and Stochastic are overbought but not yet reversing. The price respects the 0.0915 support and aims toward the 0.1203 resistance.",
       "market_context": "BTC is bullish on the 4‑hour chart but bearish on the daily, while the broader market is broadly positive with 71.5% green",
       "result": "PENDING"
+    },
+    {
+      "id": 6505,
+      "created_at": "2026-12-30T11:21:01.634765+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "Strong Accumulation Detected: $NEAR Prepares for Next Wave Up",
+      "entry_low": 2.3,
+      "entry_high": 2.35,
+      "stop_loss": 2.2,
+      "take_profit": 2.575,
+      "support": 2.24,
+      "resistance": 2.442,
+      "news_line": "",
+      "technical_analysis": "NEAR is trading at 2.422, above all EMA lines (9‑200) and the MACD histogram is positive, confirming bullish momentum. RSI at 69.4 and ADX 38 indicate strong uptrend, while stochastic is overbought but not yet reversing. Price sits near the 1‑hour resistance at 2.442, with solid bid‑side order‑book imbalance overall.",
+      "market_context": "BTC is in a bullish 4‑hour trend, up 1.3% today, and the broader market shows 74% green, supporting risk‑on sentiment.",
+      "result": "PENDING"
     }
   ]
 }
