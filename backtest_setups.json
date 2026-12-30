@@ -110779,6 +110779,23 @@
       "technical_analysis": "The price sits above all EMA lines (9‑200) and the MACD histogram is positive, confirming upward momentum. RSI near 60 and ADX above 30 show a strong, still‑neutral‑to‑bullish trend. Order‑book imbalance favors bids, while the nearest support at 4.688 holds. Resistance lies near 4.855. Overall, the setup leans long and may test the next ceiling.",
       "market_context": "BTC is modestly bullish (+0.8%) with a mixed 4‑hour trend and overall market breadth is broadly positive.",
       "result": "PENDING"
+    },
+    {
+      "id": 6517,
+      "created_at": "2026-12-30T21:01:23.915756+00:00",
+      "symbol": "ZENUSDT",
+      "direction": "LONG",
+      "title": "$ZEN Outperformance Signal: Buying Momentum Beats Broader Market",
+      "entry_low": 3.505,
+      "entry_high": 3.525,
+      "stop_loss": 3.38,
+      "take_profit": 3.785,
+      "support": 3.501,
+      "resistance": 3.643,
+      "news_line": "",
+      "technical_analysis": "The price sits above EMA9, EMA21, EMA50 and EMA200, while RSI at 63.6 indicates solid bullish momentum. ADX at 51 confirms a strong trend. With support near 3.50 and resistance around 3.64, the setup favors a long bias and could push higher. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "BTC is slightly bullish (+0.57%) with mixed 4‑hour trend, while overall market shows a modest green majority.",
+      "result": "PENDING"
     }
   ]
 }
