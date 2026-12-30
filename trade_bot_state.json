@@ -1,10 +1,11 @@
 {
   "date": "2026-12-30",
-  "count": 4,
+  "count": 5,
   "posted_symbols_today": [
     "BANANAUSDT",
     "FRAXUSDT",
     "HOMEUSDT",
-    "EDENUSDT"
+    "EDENUSDT",
+    "CETUSUSDT"
   ]
 }
