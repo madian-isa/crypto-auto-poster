@@ -110456,6 +110456,23 @@
       "technical_analysis": "MACD histogram is positive and above its signal, EMA9‑EMA200 are in bullish order, and ADX at 64 shows a strong trend. RSI and Stochastic are overbought, but price sits just below the 1‑hour resistance at 0.0767. Momentum favors a continuation higher toward the resistance zone. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is down 0.53% on the 24‑hour chart, showing a bearish tilt, while the overall market breadth is mixed with a slight",
       "result": "PENDING"
+    },
+    {
+      "id": 6498,
+      "created_at": "2026-12-30T06:41:10.799218+00:00",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "title": "$ZEC Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 938.0,
+      "entry_high": 942.0,
+      "stop_loss": 975.0,
+      "take_profit": 870.0,
+      "support": 866.3,
+      "resistance": 944.6,
+      "news_line": "",
+      "technical_analysis": "Yet RSI 81 and Stochastic 93 place it deep in overbought territory, and price is above the Bollinger upper band near the 944.6 resistance. The confluence favors a short‑term pull‑back. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is down 0.8% on the 24h, showing a bearish daily trend while the overall market breadth is mixed (43.3% green, 56.7%",
+      "result": "PENDING"
     }
   ]
 }
