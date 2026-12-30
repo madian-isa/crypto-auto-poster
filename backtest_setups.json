@@ -110762,6 +110762,23 @@
       "technical_analysis": "MACD sits below its signal line with a negative histogram, and Stochastic K is under 30, both pointing bearish. Short‑term EMAs (9, 21, 50) sit above price, while ADX around 27 confirms a moderate trend. Price rests at the top of the 1‑hour range, favoring a short bias. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "Bitcoin shows a 1‑hour mixed trend but a daily bearish stance, while the broader market is 57.4% green. The order book shows",
       "result": "PENDING"
+    },
+    {
+      "id": 6516,
+      "created_at": "2026-12-30T20:41:14.355973+00:00",
+      "symbol": "UNIUSDT",
+      "direction": "LONG",
+      "title": "High R-Multiple Long Trade Setup Forming on $UNI",
+      "entry_low": 4.744,
+      "entry_high": 4.758,
+      "stop_loss": 4.55,
+      "take_profit": 5.153,
+      "support": 4.688,
+      "resistance": 4.855,
+      "news_line": "",
+      "technical_analysis": "The price sits above all EMA lines (9‑200) and the MACD histogram is positive, confirming upward momentum. RSI near 60 and ADX above 30 show a strong, still‑neutral‑to‑bullish trend. Order‑book imbalance favors bids, while the nearest support at 4.688 holds. Resistance lies near 4.855. Overall, the setup leans long and may test the next ceiling.",
+      "market_context": "BTC is modestly bullish (+0.8%) with a mixed 4‑hour trend and overall market breadth is broadly positive.",
+      "result": "PENDING"
     }
   ]
 }
