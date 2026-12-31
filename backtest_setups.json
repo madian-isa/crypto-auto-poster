@@ -111000,6 +111000,23 @@
       "technical_analysis": "The ADX at 41.9 signals a strong trend, while the Stochastic K/D around 24/15 points to oversold conditions and upside potential. Price sits above EMA50/200 and EMA9, confirming bullish bias, and the order‑book shows a 15.5% bid‑side imbalance. Together these factors favor a long move toward the next resistance. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 5.4% in 24 h, maintaining a bullish stance, and the broader market is 67.7% green, indicating overall positive sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6530,
+      "created_at": "2026-12-31T05:51:12.756353+00:00",
+      "symbol": "ZAMAUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $ZAMA as Volume Spikes Upward",
+      "entry_low": 0.0385,
+      "entry_high": 0.039,
+      "stop_loss": 0.0372,
+      "take_profit": 0.04185,
+      "support": 0.03503,
+      "resistance": 0.04197,
+      "news_line": "",
+      "technical_analysis": "ZAMA is trading above its 9, 21, 50 and 200 EMA, confirming an uptrend. MACD line sits above the signal with a positive histogram, while ADX at 58 signals a strong trend. RSI and Stochastic are in overbought territory, but the bullish EMA and MACD bias keep momentum to the upside.",
+      "market_context": "BTC remains bullish on the 4‑hour chart and the broader market is broadly positive, supporting risk‑on sentiment.",
+      "result": "PENDING"
     }
   ]
 }
