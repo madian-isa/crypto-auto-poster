@@ -111374,6 +111374,23 @@
       "technical_analysis": "C98USDT is holding above its EMA9, EMA21, EMA50 and EMA200, while RSI at 67 and MACD histogram positive confirm bullish momentum. Stochastic K (68) sits above D (40) and ADX at 39 shows a strong trend. Price sits near the 0.00783 resistance, with support at 0.00737, suggesting upside bias. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "BTC is up 1.1% on the 4‑hour chart, keeping the broader market bullish, while overall green assets are 47% of the market.",
       "result": "PENDING"
+    },
+    {
+      "id": 6552,
+      "created_at": "2026-12-31T22:01:19.368510+00:00",
+      "symbol": "XRPUSDT",
+      "direction": "SHORT",
+      "title": "$XRP Fakeout Confirmed: Bulls Trapped at Local Highs",
+      "entry_low": 0.751,
+      "entry_high": 0.753,
+      "stop_loss": 0.78,
+      "take_profit": 0.696,
+      "support": 0.7396,
+      "resistance": 0.7536,
+      "news_line": "",
+      "technical_analysis": "The MACD histogram is negative and the MACD line sits below its signal, confirming bearish momentum. Price is under the EMA9, EMA21, EMA50 and EMA200, reinforcing a downtrend. ADX around 28 signals a moderate trend, favoring a short bias near the 0.7536 resistance. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is bullish on the 4‑hour chart, trading near $49.4k above its 20‑EMA, while the daily view is mixed. Overall crypto market",
+      "result": "PENDING"
     }
   ]
 }
