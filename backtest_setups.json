@@ -111323,6 +111323,23 @@
       "technical_analysis": "Price sits below all key EMAs and MACD is negative, signaling down‑trend pressure. RSI at 38 and Stochastic near 3 show oversold conditions, but the order‑book shows a 41 % bid imbalance supporting a near‑term pull‑back. The 1‑hour swing places resistance at 59.68 and support at 59.32, framing a short bias.",
       "market_context": "BTC is up 1.9 % on the day with a mixed 4‑hour trend, providing broader bullish sentiment but limited impact on SOL's",
       "result": "PENDING"
+    },
+    {
+      "id": 6549,
+      "created_at": "2026-12-31T19:51:04.757387+00:00",
+      "symbol": "CKBUSDT",
+      "direction": "SHORT",
+      "title": "$CKB Volume Decreases on Rally: Weak Buyers Exposed",
+      "entry_low": 0.00124,
+      "entry_high": 0.00125,
+      "stop_loss": 0.001295,
+      "take_profit": 0.001145,
+      "support": 0.001217,
+      "resistance": 0.001267,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the line sits below its signal, indicating bearish momentum. Price sits under the 9‑ and 21‑period EMAs while remaining above the 50‑EMA, reinforcing a downtrend bias. ADX above 30 shows a strong trend, and order‑book imbalance is negative, all pointing to short pressure near the 0.001267 resistance.",
+      "market_context": "BTC is up about 2% on the day, keeping overall market sentiment slightly bullish despite mixed breadth.",
+      "result": "PENDING"
     }
   ]
 }
