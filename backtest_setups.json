@@ -110966,6 +110966,23 @@
       "technical_analysis": "MACD histogram is positive and MACD line sits above its signal, EMA9‑21‑50‑200 are all below price, and ADX at 48 shows a strong trend. RSI and Stochastic are overbought but momentum remains bullish. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bullish 4‑hour trend and the broader market is broadly positive, with 76.6 % of assets green, supporting risk‑on",
       "result": "PENDING"
+    },
+    {
+      "id": 6528,
+      "created_at": "2026-12-31T04:11:18.106092+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "Major Breakout Signals Emerge on $NEAR Higher Timeframes",
+      "entry_low": 2.61,
+      "entry_high": 2.64,
+      "stop_loss": 2.52,
+      "take_profit": 2.835,
+      "support": 2.399,
+      "resistance": 2.681,
+      "news_line": "",
+      "technical_analysis": "NEAR is showing strong bullish momentum with RSI near 80 and ADX above 50, confirming a powerful trend. The MACD histogram is positive, and price is holding above key EMAs. Support at 2.399 remains the major structural floor, while resistance at 2.681 caps immediate upside. The market is favoring continuations given the strong relative strength.",
+      "market_context": "BTC is up 7.36% over 24 hours, supporting a broadly positive market breadth with 78.3% of assets rising.",
+      "result": "PENDING"
     }
   ]
 }
