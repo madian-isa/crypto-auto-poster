@@ -111153,6 +111153,23 @@
       "technical_analysis": "BTCUSDT sits just above the 9‑EMA (50871), with price at 50904, while all longer EMAs remain below, confirming an uptrend. RSI at 64 and a positive MACD histogram (+27) show overall bullish momentum. ADX above 45 signals a strong trend, and the 1‑hour support at 50680 holds near current price.",
       "market_context": "BTC is up 4.85% over 24 h, with 56 % of the market in green, reinforcing the bullish backdrop.",
       "result": "PENDING"
+    },
+    {
+      "id": 6539,
+      "created_at": "2026-12-31T12:51:09.139461+00:00",
+      "symbol": "PUMPUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $PUMP as Volume Spikes Upward",
+      "entry_low": 0.00365,
+      "entry_high": 0.00368,
+      "stop_loss": 0.00353,
+      "take_profit": 0.003935,
+      "support": 0.003557,
+      "resistance": 0.003886,
+      "news_line": "",
+      "technical_analysis": "Price sits above the EMA9, EMA21, EMA50 and EMA200, confirming a strong uptrend. MACD line is above its signal and the histogram is positive. RSI at 62 and Stochastic K at 73 show solid momentum, while ADX above 25 signals a firm trend. Order‑book imbalance favors bids, supporting bullish bias.",
+      "market_context": "BTC is bullish on the 4‑hour chart and up 4.8% in 24 h, while overall market breadth remains green at 58.3%.",
+      "result": "PENDING"
     }
   ]
 }
