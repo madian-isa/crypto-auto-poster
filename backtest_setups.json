@@ -111408,6 +111408,23 @@
       "technical_analysis": "MACD shows a negative histogram and the line remains below its signal, adding bearish pressure. RSI at 43 and a low Stochastic (~22) suggest modest weakness, while price respects the 1‑hour resistance around 0.1236 and finds support near 0.1206. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC is bullish on the 4‑hour chart, yet the broader market breadth is negative with 66.5% of assets red.",
       "result": "PENDING"
+    },
+    {
+      "id": 6554,
+      "created_at": "2026-12-31T23:01:17.891037+00:00",
+      "symbol": "PEPEUSDT",
+      "direction": "SHORT",
+      "title": "$PEPE Breaks Below Critical Support: Further Drop Expected",
+      "entry_low": 3.75e-06,
+      "entry_high": 3.76e-06,
+      "stop_loss": 3.89e-06,
+      "take_profit": 3.49e-06,
+      "support": 3.73e-06,
+      "resistance": 3.76e-06,
+      "news_line": "",
+      "technical_analysis": "All signs point short. RSI at 34.9 and Stochastic K at 16 show oversold momentum turning down, while MACD sits below its signal with a negative histogram. Price sits beneath the 9‑,21‑ and 50‑EMA cluster, confirming bearish bias. ADX around 27 indicates a firm trend, and order‑book imbalance favors sellers overall.",
+      "market_context": "BTC 4h bullish near $49.6k, 1d mixed, but overall market breadth is broadly negative with 63.9% red, BTC down 0.41%.",
+      "result": "PENDING"
     }
   ]
 }
