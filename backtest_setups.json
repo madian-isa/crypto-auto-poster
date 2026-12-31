@@ -111102,6 +111102,23 @@
       "technical_analysis": "EMA9 sits above EMA21, EMA50 and EMA200, confirming an uptrend. MACD line (1.15) stays above its signal (0.76) with a positive histogram, adding bullish momentum. ADX at 35.7 signals a strong trend. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bullish 4‑hour trend and the broader market shows a slight green bias (55.8 % up).",
       "result": "PENDING"
+    },
+    {
+      "id": 6536,
+      "created_at": "2026-12-31T10:01:27.340659+00:00",
+      "symbol": "COWUSDT",
+      "direction": "LONG",
+      "title": "Golden Cross Formation Confirmed on $COW 4-Hour Timeframe",
+      "entry_low": 0.1335,
+      "entry_high": 0.1355,
+      "stop_loss": 0.1295,
+      "take_profit": 0.1445,
+      "support": 0.1334,
+      "resistance": 0.1456,
+      "news_line": "",
+      "technical_analysis": "Price sits above the 9‑, 21‑, 50‑ and 200‑EMA, while RSI at 64.8 and MACD histogram positive confirm bullish momentum. ADX at 48 shows a strong trend, and order‑book imbalance favors buyers. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is in a bullish 4‑hour trend, providing broader upside bias for altcoins.",
+      "result": "PENDING"
     }
   ]
 }
