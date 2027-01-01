@@ -111986,6 +111986,23 @@
       "technical_analysis": "The EMA series (9,21,50,200) sit well above price, confirming a downtrend. MACD remains negative and below its signal, while the histogram is still below zero. RSI at 39.9 and Stochastic K below 30 signal oversold conditions but momentum stays bearish. Price is near the 153.7 resistance, with support at 152.3.",
       "market_context": "BTC is down ~3% on the 4‑hour chart, with a mixed short‑term trend and a bearish daily outlook, while overall crypto market",
       "result": "PENDING"
+    },
+    {
+      "id": 6588,
+      "created_at": "2027-01-01T21:51:06.345766+00:00",
+      "symbol": "DOGEUSDT",
+      "direction": "SHORT",
+      "title": "$DOGE Volume Decreases on Rally: Weak Buyers Exposed",
+      "entry_low": 0.0459,
+      "entry_high": 0.0462,
+      "stop_loss": 0.0478,
+      "take_profit": 0.04255,
+      "support": 0.04404,
+      "resistance": 0.04635,
+      "news_line": "",
+      "technical_analysis": "MACD remains negative with the line under its signal, and price sits beneath the 9‑, 21‑, 50‑ and 200‑EMA chain, confirming bearish bias. RSI at 38.6 and a low ADX (14) show weak momentum, while the stochastic K at 15 indicates oversold conditions. The pair respects the 0.04635 resistance, supporting a short outlook.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 3.7% over 24 h, and overall market breadth is broadly negative (78.7%",
+      "result": "PENDING"
     }
   ]
 }
