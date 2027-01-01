@@ -111799,6 +111799,23 @@
       "technical_analysis": "MACD shows a positive histogram (0.11) with the line above its signal, while RSI at 55.6 stays modestly bullish. Stochastic remains high (~77), indicating continued momentum. The price respects the 1‑hour support at 60.33 and eyes the 60.92 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is bearish on the 24‑hour chart, with a 2.8% drop, contributing to a broadly negative market environment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6577,
+      "created_at": "2027-01-01T14:21:01.565870+00:00",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "title": "Technical Signals Turn Positive as Market Momentum Builds",
+      "entry_low": 2.605,
+      "entry_high": 2.691,
+      "stop_loss": 2.514,
+      "take_profit": 2.916,
+      "support": 2.605,
+      "resistance": 2.701,
+      "news_line": "",
+      "technical_analysis": "NEAR is trading just below the 1‑hour resistance at $2.70, holding above all key EMAs (9, 21, 50, 200) and the MACD line sits comfortably above its signal with a positive histogram. ADX at 33 confirms a strong trend, volume is up 16%, and the order book shows a 12.7% bid bias. Momentum points to a near‑term upside.",
+      "market_context": "BTC is down 2.9% over 24 h, with market breadth broadly negative (72% red assets).",
+      "result": "PENDING"
     }
   ]
 }
