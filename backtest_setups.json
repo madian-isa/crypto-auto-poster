@@ -111765,6 +111765,23 @@
       "technical_analysis": "BNB is trading just below its 9‑, 21‑ and 50‑period EMAs, with RSI at 45.7 and Stochastic K (34.8) under D (55.9), signaling downward momentum. The order‑book shows a 10 % ask‑side imbalance and volume has dropped 35 %. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
       "market_context": "BTC shows a bullish 4‑hour trend yet is down 2.96 % over 24 h, with overall market breadth turning negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 6575,
+      "created_at": "2027-01-01T12:41:14.603756+00:00",
+      "symbol": "HEMIUSDT",
+      "direction": "LONG",
+      "title": "Critical Resistance Test: $HEMI Preparing to Surge Higher",
+      "entry_low": 0.0022,
+      "entry_high": 0.0023,
+      "stop_loss": 0.00217,
+      "take_profit": 0.00241,
+      "support": 0.00214,
+      "resistance": 0.00268,
+      "news_line": "",
+      "technical_analysis": "HEMI is trading above its 9‑, 21‑, 50‑ and 200‑EMA, and the MACD histogram remains positive, signalling bullish momentum. RSI at 79 indicates overbought conditions but the ADX of 27 confirms a firm trend. Price sits just above the upper Bollinger band, with clear resistance around 0.0025 and support near 0.00214.",
+      "market_context": "BTC is down 3.1% on the day, with a bearish overall market breadth (74.9% red). The 4‑hour BTC trend is bullish, but",
+      "result": "PENDING"
     }
   ]
 }
