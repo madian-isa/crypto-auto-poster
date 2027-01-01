@@ -111782,6 +111782,23 @@
       "technical_analysis": "HEMI is trading above its 9‑, 21‑, 50‑ and 200‑EMA, and the MACD histogram remains positive, signalling bullish momentum. RSI at 79 indicates overbought conditions but the ADX of 27 confirms a firm trend. Price sits just above the upper Bollinger band, with clear resistance around 0.0025 and support near 0.00214.",
       "market_context": "BTC is down 3.1% on the day, with a bearish overall market breadth (74.9% red). The 4‑hour BTC trend is bullish, but",
       "result": "PENDING"
+    },
+    {
+      "id": 6576,
+      "created_at": "2027-01-01T13:11:03.690722+00:00",
+      "symbol": "SOLUSDT",
+      "direction": "LONG",
+      "title": "$SOL Breakout Confirmation: Bulls Target Next Supply Zone",
+      "entry_low": 60.33,
+      "entry_high": 60.71,
+      "stop_loss": 58.0992,
+      "take_profit": 65.3616,
+      "support": 60.33,
+      "resistance": 60.92,
+      "news_line": "",
+      "technical_analysis": "MACD shows a positive histogram (0.11) with the line above its signal, while RSI at 55.6 stays modestly bullish. Stochastic remains high (~77), indicating continued momentum. The price respects the 1‑hour support at 60.33 and eyes the 60.92 resistance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
+      "market_context": "BTC is bearish on the 24‑hour chart, with a 2.8% drop, contributing to a broadly negative market environment.",
+      "result": "PENDING"
     }
   ]
 }
