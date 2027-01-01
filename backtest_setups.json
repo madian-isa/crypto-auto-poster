@@ -111969,6 +111969,23 @@
       "technical_analysis": "TSTUSDT favors a long bias as price holds above the rising 200 EMA while RSI stabilizes near 50. A positive MACD histogram signals improving momentum, and an ADX of 35 confirms a strengthening trend. The orderbook shows bid support outweighing asks, reinforcing confidence near the 0.00982 swing low. Together, these indicators favor LONG continuation toward resistance.",
       "market_context": "Bitcoin is mixed with a slight bearish 24h move, but broad market sentiment remains positive with 75% of assets green.",
       "result": "PENDING"
+    },
+    {
+      "id": 6587,
+      "created_at": "2027-01-01T21:20:59.656794+00:00",
+      "symbol": "TAOUSDT",
+      "direction": "SHORT",
+      "title": "Smart Money Distribution Visible on $TAO On-Chain Data",
+      "entry_low": 153.5,
+      "entry_high": 153.7,
+      "stop_loss": 159.1,
+      "take_profit": 142.6,
+      "support": 152.3,
+      "resistance": 153.7,
+      "news_line": "",
+      "technical_analysis": "The EMA series (9,21,50,200) sit well above price, confirming a downtrend. MACD remains negative and below its signal, while the histogram is still below zero. RSI at 39.9 and Stochastic K below 30 signal oversold conditions but momentum stays bearish. Price is near the 153.7 resistance, with support at 152.3.",
+      "market_context": "BTC is down ~3% on the 4‑hour chart, with a mixed short‑term trend and a bearish daily outlook, while overall crypto market",
+      "result": "PENDING"
     }
   ]
 }
