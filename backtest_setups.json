@@ -111476,6 +111476,23 @@
       "technical_analysis": "Indicators point to short bias: price sits under EMA9, EMA21 and EMA50, MACD line stays below its signal with a negative histogram, and ADX above 50 confirms a strong trend. RSI at 42 shows room below 50, while the 1‑hour orderbook shows modest bid pressure. Resistance sits near 0.103, support around 0.1022.",
       "market_context": "BTC is down 4.6% on the day, with a mixed 4‑hour trend and overall market breadth showing 85% red assets, underscoring the",
       "result": "PENDING"
+    },
+    {
+      "id": 6558,
+      "created_at": "2027-01-01T02:40:57.888452+00:00",
+      "symbol": "C98USDT",
+      "direction": "LONG",
+      "title": "Buyers Defend Key Demand Zone: $C98 Ready for Extension",
+      "entry_low": 0.0088,
+      "entry_high": 0.009,
+      "stop_loss": 0.00855,
+      "take_profit": 0.0096,
+      "support": 0.00876,
+      "resistance": 0.0092,
+      "news_line": "",
+      "technical_analysis": "MACD shows a positive histogram and the line sits above its signal, confirming bullish momentum. Price sits above the EMA9, EMA21, EMA50 and EMA200, indicating a clear uptrend. ADX at 55 signals a strong trend, while RSI at 65 supports continued buying pressure. Order‑book imbalance favors bids and suggests further upside.",
+      "market_context": "BTC is down 3.2% on the day, market breadth is broadly negative with 81.7% red assets, indicating a risk‑off environment.",
+      "result": "PENDING"
     }
   ]
 }
