@@ -111816,6 +111816,23 @@
       "technical_analysis": "NEAR is trading just below the 1‑hour resistance at $2.70, holding above all key EMAs (9, 21, 50, 200) and the MACD line sits comfortably above its signal with a positive histogram. ADX at 33 confirms a strong trend, volume is up 16%, and the order book shows a 12.7% bid bias. Momentum points to a near‑term upside.",
       "market_context": "BTC is down 2.9% over 24 h, with market breadth broadly negative (72% red assets).",
       "result": "PENDING"
+    },
+    {
+      "id": 6578,
+      "created_at": "2027-01-01T14:50:54.112366+00:00",
+      "symbol": "PEPEUSDT",
+      "direction": "SHORT",
+      "title": "$PEPE Resistance Test Fails: Bearish Momentum Building Fast",
+      "entry_low": 3.73e-06,
+      "entry_high": 3.75e-06,
+      "stop_loss": 3.88125e-06,
+      "take_profit": 3.46e-06,
+      "support": 3.61e-06,
+      "resistance": 3.75e-06,
+      "news_line": "",
+      "technical_analysis": "Price sits just below the 1‑hour resistance at 3.75 µ, while all EMAs (9‑200) lie higher, indicating a downtrend. RSI at 43.5 and ADX 22 show weak momentum. The indicators favor a short bias toward the 3.61 µ support. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is down 3.7% with a bearish daily trend and the broader market is broadly negative, reinforcing the short outlook.",
+      "result": "PENDING"
     }
   ]
 }
