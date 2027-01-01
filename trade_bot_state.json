@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "count": 11,
+  "count": 12,
   "posted_symbols_today": [
     "HOMEUSDT",
     "BANANAUSDT",
@@ -12,6 +12,7 @@
     "REDUSDT",
     "ENJUSDT",
     "ZAMAUSDT",
-    "BICOUSDT"
+    "BICOUSDT",
+    "SPELLUSDT"
   ]
 }
