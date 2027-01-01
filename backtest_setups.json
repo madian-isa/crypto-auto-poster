@@ -111578,6 +111578,23 @@
       "technical_analysis": "ADX above 25 confirms a trending market, and the order‑book shows a modest bid‑side imbalance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "Bitcoin is in a bearish 24‑hour frame and overall market breadth is broadly negative, reinforcing caution while ENJ shows its own bullish",
       "result": "PENDING"
+    },
+    {
+      "id": 6564,
+      "created_at": "2027-01-01T06:10:51.838411+00:00",
+      "symbol": "ZAMAUSDT",
+      "direction": "SHORT",
+      "title": "Panic Selling Risk Increases as $ZAMA Tests Critical Floor",
+      "entry_low": 0.0392,
+      "entry_high": 0.0395,
+      "stop_loss": 0.04088,
+      "take_profit": 0.03629,
+      "support": 0.03839,
+      "resistance": 0.0395,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative, price sits beneath EMA9 and EMA21, and stochastic %K is under 50, all pointing to bearish momentum. ADX above 30 confirms a strong trend, while RSI hovers near neutral. The pair respects the 0.0395 swing‑high resistance, supporting a short bias. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a bearish 24‑hour frame, with the broader market showing a largely negative breadth. This down‑trend backdrop adds pressure on",
+      "result": "PENDING"
     }
   ]
 }
