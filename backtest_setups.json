@@ -111952,6 +111952,23 @@
       "technical_analysis": "MACD is firmly bullish (histogram +0.78) and price sits above the 9‑, 21‑, 50‑ and 200‑EMA cluster, confirming upward momentum. Order‑book shows a 15% bid imbalance, adding buying pressure. Despite an overbought RSI (78) and price above the Bollinger upper band, the dominant signals favor a continued rise toward the 128.76 resistance.",
       "market_context": "BTC is slightly bearish (‑0.39%) while overall market breadth remains broadly positive, providing a supportive backdrop for risk assets.",
       "result": "PENDING"
+    },
+    {
+      "id": 6586,
+      "created_at": "2027-01-01T20:01:06.724323+00:00",
+      "symbol": "TSTUSDT",
+      "direction": "LONG",
+      "title": "Trend Reversal Confirmed for $TST as Volume Spikes Upward",
+      "entry_low": 0.00982,
+      "entry_high": 0.00988,
+      "stop_loss": 0.009456,
+      "take_profit": 0.010638,
+      "support": 0.00982,
+      "resistance": 0.00996,
+      "news_line": "",
+      "technical_analysis": "TSTUSDT favors a long bias as price holds above the rising 200 EMA while RSI stabilizes near 50. A positive MACD histogram signals improving momentum, and an ADX of 35 confirms a strengthening trend. The orderbook shows bid support outweighing asks, reinforcing confidence near the 0.00982 swing low. Together, these indicators favor LONG continuation toward resistance.",
+      "market_context": "Bitcoin is mixed with a slight bearish 24h move, but broad market sentiment remains positive with 75% of assets green.",
+      "result": "PENDING"
     }
   ]
 }
