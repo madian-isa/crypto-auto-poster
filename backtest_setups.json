@@ -111459,6 +111459,23 @@
       "technical_analysis": "RSI at 62.8 and MACD histogram at +0.089 show solid upward momentum. Price sits above EMA9, EMA21, EMA50 and EMA200, confirming bullish trend, while ADX above 30 (31) indicates a strong trend, and the order‑book shows a 43% bid imbalance. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is in a bearish 4.2% 24‑h decline, with 85.3% of the market red and overall breadth broadly negative.",
       "result": "PENDING"
+    },
+    {
+      "id": 6557,
+      "created_at": "2027-01-01T01:21:08.638825+00:00",
+      "symbol": "PROVEUSDT",
+      "direction": "SHORT",
+      "title": "$PROVE Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.1029,
+      "entry_high": 0.1031,
+      "stop_loss": 0.1067,
+      "take_profit": 0.0956,
+      "support": 0.1022,
+      "resistance": 0.103,
+      "news_line": "",
+      "technical_analysis": "Indicators point to short bias: price sits under EMA9, EMA21 and EMA50, MACD line stays below its signal with a negative histogram, and ADX above 50 confirms a strong trend. RSI at 42 shows room below 50, while the 1‑hour orderbook shows modest bid pressure. Resistance sits near 0.103, support around 0.1022.",
+      "market_context": "BTC is down 4.6% on the day, with a mixed 4‑hour trend and overall market breadth showing 85% red assets, underscoring the",
+      "result": "PENDING"
     }
   ]
 }
