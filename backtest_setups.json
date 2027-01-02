@@ -112309,6 +112309,23 @@
       "technical_analysis": "RSI at 30.6 and Stochastic K at 4.2 signal oversold conditions, while the order book shows a 12.9 % bid‑side imbalance and price sits just above the lower Bollinger band, suggesting buying pressure. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure.",
       "market_context": "BTC is bearish, down 5.2 % over 24 h, and market breadth is broadly negative with 97 % of assets red, adding",
       "result": "PENDING"
+    },
+    {
+      "id": 6607,
+      "created_at": "2027-01-02T10:11:10.939400+00:00",
+      "symbol": "CVCUSDT",
+      "direction": "SHORT",
+      "title": "$CVC Breaks Ascending Support Line: Bearish Momentum Surge",
+      "entry_low": 0.0088,
+      "entry_high": 0.00886,
+      "stop_loss": 0.0092,
+      "take_profit": 0.00809,
+      "support": 0.00862,
+      "resistance": 0.00887,
+      "news_line": "",
+      "technical_analysis": "The price sits below all EMA averages, MACD is negative, and ADX shows a strong trend. RSI and Stochastic are deep in oversold territory, while the order book is heavily ask‑biased. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 1‑day trend and the broader market is broadly negative, with 96.4% of assets red.",
+      "result": "PENDING"
     }
   ]
 }

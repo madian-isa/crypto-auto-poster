@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "count": 15,
+  "count": 16,
   "posted_symbols_today": [
     "BICOUSDT",
     "TURBOUSDT",
@@ -16,6 +16,7 @@
     "GALAUSDT",
     "ENAUSDT",
     "STRKUSDT",
-    "NEARUSDT"
+    "NEARUSDT",
+    "CVCUSDT"
   ]
 }
