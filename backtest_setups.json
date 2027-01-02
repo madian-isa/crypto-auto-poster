@@ -112275,6 +112275,23 @@
       "technical_analysis": "RSI at 25.4 and Stochastic K near 1 indicate oversold conditions, but MACD remains negative with a widening histogram, confirming bearish momentum. Price sits below EMA9‑200, aligning with a strong ADX‑30 trend. Order‑book shows a modest bid bias, yet broader market pressure is down, supporting a short outlook overall. Together, these indicators favor SHORT continuation toward support.",
       "market_context": "BTC is in a bearish 4H and 1D trend, down about 5.2% with mixed short‑term signals, reflecting the broadly negative market sentiment.",
       "result": "PENDING"
+    },
+    {
+      "id": 6605,
+      "created_at": "2027-01-02T09:21:08.144931+00:00",
+      "symbol": "STRKUSDT",
+      "direction": "SHORT",
+      "title": "$STRK Rejection at Key Supply Zone: Short Setup Activated",
+      "entry_low": 0.07315,
+      "entry_high": 0.07326,
+      "stop_loss": 0.0775973,
+      "take_profit": 0.0644204,
+      "support": 0.07067,
+      "resistance": 0.07857,
+      "news_line": "",
+      "technical_analysis": "The EMA9, EMA21 and EMA50 sit above the current 0.07306 price, showing bearish bias. ADX’s weak 15.5 indicates a lack of strong trend, supporting a short outlook near the 0.073‑0.0733 resistance zone. Together, these indicators favor SHORT continuation toward support. Negative momentum and trend readings give this setup a clear bearish structure.",
+      "market_context": "BTC is in a bearish 4‑hour and daily trend, down 4.9% on the day, and the broader market is broadly negative with",
+      "result": "PENDING"
     }
   ]
 }
