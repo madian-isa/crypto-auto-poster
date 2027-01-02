@@ -112054,6 +112054,23 @@
       "technical_analysis": "LINK is trading beneath its 9‑, 21‑, 50‑ and 200‑EMA, confirming a bearish framework. The MACD sits negative with a bearish histogram, while RSI at 31 and Stochastic K under 10 signal oversold conditions but do not outweigh the downtrend. Bollinger lower band is breached, supporting short pressure near the 7.43 resistance.",
       "market_context": "BTC is down about 4% on the 24‑hour chart, with a mixed 4H trend and bearish daily bias, reflecting the broader negative",
       "result": "PENDING"
+    },
+    {
+      "id": 6592,
+      "created_at": "2027-01-02T00:41:20.163130+00:00",
+      "symbol": "BICOUSDT",
+      "direction": "SHORT",
+      "title": "Strong Rejection at Trendline Resistance: $BICO Short Entry",
+      "entry_low": 0.00904,
+      "entry_high": 0.00908,
+      "stop_loss": 0.0094,
+      "take_profit": 0.00838,
+      "support": 0.00685,
+      "resistance": 0.00908,
+      "news_line": "",
+      "technical_analysis": "MACD histogram is negative and the MACD line sits below its signal, pointing to bearish momentum. The 9‑period EMA sits above price while the 21‑, 50‑ and 200‑EMA remain below, confirming a short‑term downtrend. ADX at 39 shows a strong trend, and price is hugging the 0.00908 resistance level. Together, these indicators favor SHORT continuation toward support.",
+      "market_context": "BTC is in a bearish 24h move and the broader market is largely red, adding downside pressure to altcoins.",
+      "result": "PENDING"
     }
   ]
 }
