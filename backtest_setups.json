@@ -112241,6 +112241,23 @@
       "technical_analysis": "RSI at 38.9 and Stochastic K at 13 signal oversold conditions, while price sits near the lower Bollinger band. The setup leans toward a potential long. Together, these indicators favor LONG continuation toward resistance. Positive momentum and trend readings give this setup a clear bullish structure. The nearby support and resistance levels frame the current market structure.",
       "market_context": "BTC is down 4.9% in the last 24 h, and market breadth is broadly negative with 96.8% of assets red.",
       "result": "PENDING"
+    },
+    {
+      "id": 6603,
+      "created_at": "2027-01-02T08:01:15.516117+00:00",
+      "symbol": "GALAUSDT",
+      "direction": "SHORT",
+      "title": "Smart Money Distribution Visible on $GALA On-Chain Data",
+      "entry_low": 0.000718,
+      "entry_high": 0.00072,
+      "stop_loss": 0.00074776,
+      "take_profit": 0.00066148,
+      "support": 0.000684,
+      "resistance": 0.00072,
+      "news_line": "",
+      "technical_analysis": "RSI at 18.9 and Stochastic K at 4.9 signal deep oversold conditions, but MACD sits below its signal with a negative histogram, confirming bearish momentum. All EMAs (9‑200) sit above price, and ADX at 44 shows a strong trend. Price is trapped below the 0.00072 resistance, favoring a short bias.",
+      "market_context": "BTC is down 5.4% on the 24‑hour chart, with a mixed 4‑hour trend and bearish daily outlook. The broader market is broadly",
+      "result": "PENDING"
     }
   ]
 }
